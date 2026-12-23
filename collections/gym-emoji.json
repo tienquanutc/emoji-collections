@@ -1,0 +1,245 @@
+{
+  "slug": "gym-emoji",
+  "name": "Gym",
+  "group": "lifestyle",
+  "cover": "🏋️",
+  "description": "Gym emoji are made for workout life: weight lifting, flexed muscles, running, cycling, sweat, healthy meals and the trophy at the end. Whether you are starting a New Year fitness plan or chasing a new personal record, these symbols help you share every rep and every win.",
+  "emojis": [
+    "🏋️",
+    "🏋️‍♀️",
+    "🏋️‍♂️",
+    "💪",
+    "🦾",
+    "🦵",
+    "🦶",
+    "🥊",
+    "🥋",
+    "🤼",
+    "🤸",
+    "🧘",
+    "🧘‍♀️",
+    "🧗",
+    "⛹️",
+    "🏃",
+    "🏃‍♀️",
+    "🏃‍♂️",
+    "🚴",
+    "🚴‍♀️",
+    "🚵",
+    "🏊",
+    "🏊‍♀️",
+    "🚣",
+    "👟",
+    "🎽",
+    "🚲",
+    "🥽",
+    "⏱️",
+    "⏲️",
+    "🫀",
+    "🫁",
+    "💦",
+    "😰",
+    "😫",
+    "😩",
+    "😮‍💨",
+    "🥵",
+    "😵‍💫",
+    "💀",
+    "😣",
+    "😤",
+    "🔥",
+    "⚡",
+    "💥",
+    "💨",
+    "🥗",
+    "🥑",
+    "🥦",
+    "🥬",
+    "🍌",
+    "🍎",
+    "🫐",
+    "🥚",
+    "🍗",
+    "🥩",
+    "🐟",
+    "🍠",
+    "🍚",
+    "🫘",
+    "🥜",
+    "🥣",
+    "🥛",
+    "🥤",
+    "💧",
+    "🏆",
+    "🏅",
+    "🥇",
+    "🎯",
+    "💯",
+    "📈",
+    "🗓️",
+    "⏰",
+    "✅",
+    "📸",
+    "👑",
+    "🌟",
+    "🎉",
+    "😎",
+    "👍",
+    "👏"
+  ],
+  "sections": [
+    {
+      "title": "Strength Training",
+      "emojis": [
+        "🏋️",
+        "🏋️‍♀️",
+        "🏋️‍♂️",
+        "💪",
+        "🦾",
+        "🦵",
+        "🦶",
+        "🥊",
+        "🥋",
+        "🤼",
+        "🤸",
+        "🧘",
+        "🧘‍♀️",
+        "🧗",
+        "⛹️"
+      ]
+    },
+    {
+      "title": "Cardio",
+      "emojis": [
+        "🏃",
+        "🏃‍♀️",
+        "🏃‍♂️",
+        "🚴",
+        "🚴‍♀️",
+        "🚵",
+        "🏊",
+        "🏊‍♀️",
+        "🚣",
+        "👟",
+        "🎽",
+        "🚲",
+        "🥽",
+        "⏱️",
+        "⏲️",
+        "🫀",
+        "🫁"
+      ]
+    },
+    {
+      "title": "Sweat & Effort",
+      "emojis": [
+        "💦",
+        "😰",
+        "😫",
+        "😩",
+        "😮‍💨",
+        "🥵",
+        "😵‍💫",
+        "💀",
+        "😣",
+        "😤",
+        "🔥",
+        "⚡",
+        "💥",
+        "💨"
+      ]
+    },
+    {
+      "title": "Healthy Fuel",
+      "emojis": [
+        "🥗",
+        "🥑",
+        "🥦",
+        "🥬",
+        "🍌",
+        "🍎",
+        "🫐",
+        "🥚",
+        "🍗",
+        "🥩",
+        "🐟",
+        "🍠",
+        "🍚",
+        "🫘",
+        "🥜",
+        "🥣",
+        "🥛",
+        "🥤",
+        "💧"
+      ]
+    },
+    {
+      "title": "Goals & Wins",
+      "emojis": [
+        "🏆",
+        "🏅",
+        "🥇",
+        "🎯",
+        "💯",
+        "📈",
+        "🗓️",
+        "⏰",
+        "✅",
+        "📸",
+        "👑",
+        "🌟",
+        "🎉",
+        "😎",
+        "👍",
+        "👏"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🏋️💪🔥",
+      "title": "Beast mode"
+    },
+    {
+      "text": "🏃💨⏱️",
+      "title": "Morning run"
+    },
+    {
+      "text": "🥗🥑🥚💧",
+      "title": "Clean eating"
+    },
+    {
+      "text": "💪💦💯",
+      "title": "No pain no gain"
+    },
+    {
+      "text": "🦵💀💦",
+      "title": "Leg day"
+    },
+    {
+      "text": "🧘🌿✨",
+      "title": "Yoga time"
+    },
+    {
+      "text": "⏰👟🏋️",
+      "title": "Gym time"
+    },
+    {
+      "text": "🏆🥇💪",
+      "title": "New PR"
+    },
+    {
+      "text": "🚴⛰️⚡",
+      "title": "Bike ride"
+    },
+    {
+      "text": "🗓️✅🔥",
+      "title": "Workout streak"
+    },
+    {
+      "text": "🥊💥",
+      "title": "Knockout"
+    }
+  ],
+  "url": "https://emojiset.com/collection/gym-emoji"
+}

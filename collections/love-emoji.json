@@ -1,0 +1,243 @@
+{
+  "slug": "love-emoji",
+  "name": "Love",
+  "group": "feelings",
+  "cover": "❤️",
+  "description": "Love emojis cover every way to say you care: red and colored hearts ❤️, sparkling and beating hearts, kissing and heart-eyes faces, couples, hand hearts, love letters and roses. Find the right symbol for flirting, crushes, anniversaries, Valentine's Day or simply telling someone special that you love them.",
+  "emojis": [
+    "❤️",
+    "🧡",
+    "💛",
+    "💚",
+    "💙",
+    "🩵",
+    "💜",
+    "🩷",
+    "🤎",
+    "🖤",
+    "🩶",
+    "🤍",
+    "💖",
+    "💗",
+    "💓",
+    "💞",
+    "💕",
+    "💘",
+    "💝",
+    "💟",
+    "❣️",
+    "❤️‍🔥",
+    "❤️‍🩹",
+    "💔",
+    "♥️",
+    "💌",
+    "🥰",
+    "😍",
+    "😘",
+    "😚",
+    "😙",
+    "😗",
+    "🤩",
+    "😻",
+    "😽",
+    "💋",
+    "🫶",
+    "🤗",
+    "🫂",
+    "☺️",
+    "🥹",
+    "😳",
+    "🥺",
+    "💑",
+    "👩‍❤️‍👨",
+    "👩‍❤️‍👩",
+    "👨‍❤️‍👨",
+    "💏",
+    "👩‍❤️‍💋‍👨",
+    "👩‍❤️‍💋‍👩",
+    "👨‍❤️‍💋‍👨",
+    "💒",
+    "👰",
+    "🤵",
+    "💍",
+    "👫",
+    "👭",
+    "👬",
+    "💃",
+    "🕺",
+    "🌹",
+    "💐",
+    "🌷",
+    "🍫",
+    "🍓",
+    "🥂",
+    "🍷",
+    "🕯️",
+    "💎",
+    "🧸",
+    "🎀",
+    "🎁",
+    "🔐",
+    "🗝️",
+    "🦢",
+    "🌙",
+    "✨",
+    "🌅"
+  ],
+  "sections": [
+    {
+      "title": "Colored Hearts",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💛",
+        "💚",
+        "💙",
+        "🩵",
+        "💜",
+        "🩷",
+        "🤎",
+        "🖤",
+        "🩶",
+        "🤍"
+      ]
+    },
+    {
+      "title": "Heart Symbols",
+      "emojis": [
+        "💖",
+        "💗",
+        "💓",
+        "💞",
+        "💕",
+        "💘",
+        "💝",
+        "💟",
+        "❣️",
+        "❤️‍🔥",
+        "❤️‍🩹",
+        "💔",
+        "♥️",
+        "💌"
+      ]
+    },
+    {
+      "title": "Love Faces",
+      "emojis": [
+        "🥰",
+        "😍",
+        "😘",
+        "😚",
+        "😙",
+        "😗",
+        "🤩",
+        "😻",
+        "😽",
+        "💋",
+        "🫶",
+        "🤗",
+        "🫂",
+        "☺️",
+        "🥹",
+        "😳",
+        "🥺"
+      ]
+    },
+    {
+      "title": "Couples",
+      "emojis": [
+        "💑",
+        "👩‍❤️‍👨",
+        "👩‍❤️‍👩",
+        "👨‍❤️‍👨",
+        "💏",
+        "👩‍❤️‍💋‍👨",
+        "👩‍❤️‍💋‍👩",
+        "👨‍❤️‍💋‍👨",
+        "💒",
+        "👰",
+        "🤵",
+        "💍",
+        "👫",
+        "👭",
+        "👬",
+        "💃",
+        "🕺"
+      ]
+    },
+    {
+      "title": "Romantic Things",
+      "emojis": [
+        "🌹",
+        "💐",
+        "🌷",
+        "🍫",
+        "🍓",
+        "🥂",
+        "🍷",
+        "🕯️",
+        "💎",
+        "🧸",
+        "🎀",
+        "🎁",
+        "🔐",
+        "🗝️",
+        "🦢",
+        "🌙",
+        "✨",
+        "🌅"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💕✨🥰",
+      "title": "So in Love"
+    },
+    {
+      "text": "❤️🫶😘",
+      "title": "I Love You"
+    },
+    {
+      "text": "🌹💌💋",
+      "title": "Love Letter"
+    },
+    {
+      "text": "💑💍💒",
+      "title": "Forever Together"
+    },
+    {
+      "text": "🥺👉👈💕",
+      "title": "Shy Crush"
+    },
+    {
+      "text": "♡₊˚🩷🎀₊˚♡",
+      "title": "Soft Love Aesthetic"
+    },
+    {
+      "text": "❤️‍🔥😍🔥",
+      "title": "Madly in Love"
+    },
+    {
+      "text": "💔➡️❤️‍🩹",
+      "title": "Healing Heart"
+    },
+    {
+      "text": "🧸🍫🌹",
+      "title": "Sweet Gift"
+    },
+    {
+      "text": "🌙✨💞",
+      "title": "Love You to the Moon"
+    },
+    {
+      "text": "💛💚💙💜❤️",
+      "title": "Rainbow Hearts"
+    },
+    {
+      "text": "🔐🗝️💞",
+      "title": "You Have My Heart"
+    }
+  ],
+  "url": "https://emojiset.com/collection/love-emoji"
+}

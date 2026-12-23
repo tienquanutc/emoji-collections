@@ -1,0 +1,254 @@
+{
+  "slug": "birthday-emoji",
+  "name": "Birthday",
+  "group": "life",
+  "cover": "🎂",
+  "description": "Birthday emojis make any greeting feel like a party: cake with candles 🎂, balloons, gifts, confetti, cupcakes and the party face. Use this collection to find the perfect symbols for birthday wishes to friends, family, coworkers or your partner, from cute and simple to loud and celebratory.",
+  "emojis": [
+    "🎂",
+    "🍰",
+    "🧁",
+    "🕯️",
+    "🍫",
+    "🍩",
+    "🍪",
+    "🍦",
+    "🍨",
+    "🍭",
+    "🍬",
+    "🥧",
+    "🍓",
+    "🍒",
+    "🍕",
+    "🥤",
+    "🍾",
+    "🥂",
+    "🎉",
+    "🎊",
+    "🥳",
+    "🎈",
+    "🪅",
+    "🪩",
+    "🎶",
+    "🎵",
+    "🎤",
+    "💃",
+    "🕺",
+    "🪇",
+    "🎺",
+    "📸",
+    "🎆",
+    "🎇",
+    "✨",
+    "🎁",
+    "🎀",
+    "💝",
+    "💌",
+    "📦",
+    "🛍️",
+    "🌠",
+    "⭐",
+    "🌟",
+    "💫",
+    "🙌",
+    "👏",
+    "🤞",
+    "🙏",
+    "💐",
+    "🌹",
+    "🌷",
+    "👑",
+    "❤️",
+    "🧡",
+    "💛",
+    "💚",
+    "💙",
+    "💜",
+    "🩷",
+    "🤍",
+    "🫶",
+    "🤗",
+    "🫂",
+    "😘",
+    "🥰",
+    "😍",
+    "👯",
+    "👭",
+    "👬",
+    "👫",
+    "👨‍👩‍👧‍👦",
+    "😊",
+    "😄",
+    "😁",
+    "🤩",
+    "🥹",
+    "😂",
+    "😎",
+    "🤭",
+    "🙈",
+    "😋",
+    "😇",
+    "🙃",
+    "😜"
+  ],
+  "sections": [
+    {
+      "title": "Cake & Treats",
+      "emojis": [
+        "🎂",
+        "🍰",
+        "🧁",
+        "🕯️",
+        "🍫",
+        "🍩",
+        "🍪",
+        "🍦",
+        "🍨",
+        "🍭",
+        "🍬",
+        "🥧",
+        "🍓",
+        "🍒",
+        "🍕",
+        "🥤",
+        "🍾",
+        "🥂"
+      ]
+    },
+    {
+      "title": "Party Time",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🥳",
+        "🎈",
+        "🪅",
+        "🪩",
+        "🎶",
+        "🎵",
+        "🎤",
+        "💃",
+        "🕺",
+        "🪇",
+        "🎺",
+        "📸",
+        "🎆",
+        "🎇",
+        "✨"
+      ]
+    },
+    {
+      "title": "Gifts & Wishes",
+      "emojis": [
+        "🎁",
+        "🎀",
+        "💝",
+        "💌",
+        "📦",
+        "🛍️",
+        "🌠",
+        "⭐",
+        "🌟",
+        "💫",
+        "🙌",
+        "👏",
+        "🤞",
+        "🙏",
+        "💐",
+        "🌹",
+        "🌷",
+        "👑"
+      ]
+    },
+    {
+      "title": "Love & Friends",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💛",
+        "💚",
+        "💙",
+        "💜",
+        "🩷",
+        "🤍",
+        "🫶",
+        "🤗",
+        "🫂",
+        "😘",
+        "🥰",
+        "😍",
+        "👯",
+        "👭",
+        "👬",
+        "👫",
+        "👨‍👩‍👧‍👦"
+      ]
+    },
+    {
+      "title": "Birthday Moods",
+      "emojis": [
+        "🥳",
+        "😊",
+        "😄",
+        "😁",
+        "🤩",
+        "🥹",
+        "😂",
+        "😎",
+        "🤭",
+        "🙈",
+        "😋",
+        "😇",
+        "🙃",
+        "😜"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎂🎉🎁",
+      "title": "Happy Birthday"
+    },
+    {
+      "text": "🥳🎈🎊✨",
+      "title": "Let's Party"
+    },
+    {
+      "text": "🧁🕯️✨",
+      "title": "Make a Wish"
+    },
+    {
+      "text": "🎁💝🎀",
+      "title": "A Gift for You"
+    },
+    {
+      "text": "🎂❤️🥰",
+      "title": "Happy Birthday, My Love"
+    },
+    {
+      "text": "🎂👯🫶✨",
+      "title": "Happy Birthday, Bestie"
+    },
+    {
+      "text": "🎈🎂🎈",
+      "title": "Balloons & Cake"
+    },
+    {
+      "text": "୨୧🎂˚₊‧🎀",
+      "title": "Cute Birthday"
+    },
+    {
+      "text": "🎉🥂🍾",
+      "title": "Cheers to You"
+    },
+    {
+      "text": "👑🎂✨",
+      "title": "Birthday Royalty"
+    },
+    {
+      "text": "🎂👨‍👩‍👧‍👦❤️",
+      "title": "Family Birthday"
+    }
+  ],
+  "url": "https://emojiset.com/collection/birthday-emoji"
+}

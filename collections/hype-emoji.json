@@ -1,0 +1,210 @@
+{
+  "slug": "hype-emoji",
+  "name": "Hype",
+  "group": "feelings",
+  "cover": "🔥",
+  "description": "Hype emoji for when something is lit: fire, 100, a rocket, the star-struck face, flexed muscles, lightning, trophies, a crown, the GOAT and loud clapping. Copy them to cheer on friends, celebrate a big win, praise a killer outfit or hype up a new drop in the comments.",
+  "emojis": [
+    "🤩",
+    "😎",
+    "🥳",
+    "🤯",
+    "😱",
+    "😮",
+    "😁",
+    "😤",
+    "🤑",
+    "🤠",
+    "🫡",
+    "😜",
+    "🤪",
+    "😂",
+    "🔥",
+    "💯",
+    "⚡",
+    "💥",
+    "🚀",
+    "✨",
+    "🌟",
+    "⭐",
+    "🌠",
+    "💫",
+    "☄️",
+    "❤️‍🔥",
+    "🌋",
+    "💨",
+    "🎯",
+    "❗",
+    "‼️",
+    "🐐",
+    "🏆",
+    "🥇",
+    "🏅",
+    "👑",
+    "💎",
+    "💰",
+    "💸",
+    "🏁",
+    "🦁",
+    "🎉",
+    "📈",
+    "🔝",
+    "🆙",
+    "🆒",
+    "🆕",
+    "⬆️",
+    "👏",
+    "🙌",
+    "💪",
+    "👍",
+    "✊",
+    "👊",
+    "🤛",
+    "🤜",
+    "🤘",
+    "✌️",
+    "👌",
+    "🤙",
+    "🤝",
+    "📣",
+    "📢",
+    "👀"
+  ],
+  "sections": [
+    {
+      "title": "Hyped Faces",
+      "emojis": [
+        "🤩",
+        "😎",
+        "🥳",
+        "🤯",
+        "😱",
+        "😮",
+        "😁",
+        "😤",
+        "🤑",
+        "🤠",
+        "🫡",
+        "😜",
+        "🤪",
+        "😂"
+      ]
+    },
+    {
+      "title": "Fire & Energy",
+      "emojis": [
+        "🔥",
+        "💯",
+        "⚡",
+        "💥",
+        "🚀",
+        "✨",
+        "🌟",
+        "⭐",
+        "🌠",
+        "💫",
+        "☄️",
+        "❤️‍🔥",
+        "🌋",
+        "💨",
+        "🎯",
+        "❗",
+        "‼️"
+      ]
+    },
+    {
+      "title": "GOAT & Winning",
+      "emojis": [
+        "🐐",
+        "🏆",
+        "🥇",
+        "🏅",
+        "👑",
+        "💎",
+        "💰",
+        "💸",
+        "🏁",
+        "🦁",
+        "🎉",
+        "📈",
+        "🔝",
+        "🆙",
+        "🆒",
+        "🆕",
+        "⬆️"
+      ]
+    },
+    {
+      "title": "Cheers & Flex",
+      "emojis": [
+        "👏",
+        "🙌",
+        "💪",
+        "👍",
+        "✊",
+        "👊",
+        "🤛",
+        "🤜",
+        "🤘",
+        "✌️",
+        "👌",
+        "🤙",
+        "🤝",
+        "📣",
+        "📢",
+        "👀"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🔥🔥🔥",
+      "title": "It's lit"
+    },
+    {
+      "text": "💯🔥",
+      "title": "100% fire"
+    },
+    {
+      "text": "🚀🌕",
+      "title": "To the moon"
+    },
+    {
+      "text": "🤩✨",
+      "title": "Amazing"
+    },
+    {
+      "text": "💪😤",
+      "title": "Beast mode"
+    },
+    {
+      "text": "⚡💥",
+      "title": "Electric"
+    },
+    {
+      "text": "🐐👑",
+      "title": "The GOAT"
+    },
+    {
+      "text": "👏👏👏",
+      "title": "Applause"
+    },
+    {
+      "text": "🙌🔥🙌",
+      "title": "Let's go"
+    },
+    {
+      "text": "🏆🥇",
+      "title": "Champion"
+    },
+    {
+      "text": "📈🚀",
+      "title": "Going up"
+    },
+    {
+      "text": "˚₊‧🔥‧₊˚",
+      "title": "Hype aesthetic"
+    }
+  ],
+  "url": "https://emojiset.com/collection/hype-emoji"
+}

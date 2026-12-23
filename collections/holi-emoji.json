@@ -1,0 +1,210 @@
+{
+  "slug": "holi-emoji",
+  "name": "Holi",
+  "group": "regional",
+  "cover": "🎨",
+  "description": "Holi is the Hindu festival of colours, celebrated on the full moon of Phalguna in March to welcome spring and the victory of good over evil. People throw coloured powder and water, dance and share sweets, so this set is full of paint, rainbow, water splash, flower and dance emoji.",
+  "emojis": [
+    "🎨",
+    "🖌️",
+    "🌈",
+    "🔴",
+    "🟠",
+    "🟡",
+    "🟢",
+    "🔵",
+    "🟣",
+    "🟥",
+    "🟧",
+    "🟨",
+    "🟩",
+    "🟦",
+    "🟪",
+    "💗",
+    "💛",
+    "💚",
+    "💙",
+    "💜",
+    "🧡",
+    "💦",
+    "💧",
+    "🫧",
+    "🔫",
+    "🪣",
+    "🌊",
+    "☔",
+    "💃",
+    "🕺",
+    "👯",
+    "🥳",
+    "🎉",
+    "🎊",
+    "🥁",
+    "🪘",
+    "🪇",
+    "🎶",
+    "🎵",
+    "🎺",
+    "🪈",
+    "🥟",
+    "🍬",
+    "🍮",
+    "🥛",
+    "🥤",
+    "🧋",
+    "🍯",
+    "🥭",
+    "🍹",
+    "🌸",
+    "🌼",
+    "🌺",
+    "🏵️",
+    "🪷",
+    "🌷",
+    "🔥",
+    "🪔",
+    "🕉️",
+    "🙏",
+    "🌕",
+    "🐄",
+    "🦚",
+    "🇮🇳",
+    "✨"
+  ],
+  "sections": [
+    {
+      "title": "Colours",
+      "emojis": [
+        "🎨",
+        "🖌️",
+        "🌈",
+        "🔴",
+        "🟠",
+        "🟡",
+        "🟢",
+        "🔵",
+        "🟣",
+        "🟥",
+        "🟧",
+        "🟨",
+        "🟩",
+        "🟦",
+        "🟪",
+        "💗",
+        "💛",
+        "💚",
+        "💙",
+        "💜",
+        "🧡"
+      ]
+    },
+    {
+      "title": "Water Fun",
+      "emojis": [
+        "💦",
+        "💧",
+        "🫧",
+        "🔫",
+        "🪣",
+        "🌊",
+        "☔"
+      ]
+    },
+    {
+      "title": "Dance and Music",
+      "emojis": [
+        "💃",
+        "🕺",
+        "👯",
+        "🥳",
+        "🎉",
+        "🎊",
+        "🥁",
+        "🪘",
+        "🪇",
+        "🎶",
+        "🎵",
+        "🎺",
+        "🪈"
+      ]
+    },
+    {
+      "title": "Sweets and Drinks",
+      "emojis": [
+        "🥟",
+        "🍬",
+        "🍮",
+        "🥛",
+        "🥤",
+        "🧋",
+        "🍯",
+        "🥭",
+        "🍹"
+      ]
+    },
+    {
+      "title": "Spring and Spirit",
+      "emojis": [
+        "🌸",
+        "🌼",
+        "🌺",
+        "🏵️",
+        "🪷",
+        "🌷",
+        "🔥",
+        "🪔",
+        "🕉️",
+        "🙏",
+        "🌕",
+        "🐄",
+        "🦚",
+        "🪈",
+        "🇮🇳",
+        "✨"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎨🌈💦",
+      "title": "Happy Holi"
+    },
+    {
+      "text": "🔴🟡🟢🔵🟣",
+      "title": "Colour Splash"
+    },
+    {
+      "text": "💃🥁🎶",
+      "title": "Holi Party"
+    },
+    {
+      "text": "🔫💦😆",
+      "title": "Water Fight"
+    },
+    {
+      "text": "🌸˚₊‧🎨‧₊˚🌸",
+      "title": "Pastel Holi"
+    },
+    {
+      "text": "🔥🙏✨",
+      "title": "Holika Dahan"
+    },
+    {
+      "text": "🥟🥛🍬",
+      "title": "Holi Sweets"
+    },
+    {
+      "text": "🪈🦚💙",
+      "title": "Radha Krishna"
+    },
+    {
+      "text": "🌈💜💚💛🧡",
+      "title": "Rainbow Vibes"
+    },
+    {
+      "text": "🇮🇳🎨🪔",
+      "title": "Festival of Colours"
+    }
+  ],
+  "url": "https://emojiset.com/collection/holi-emoji"
+}

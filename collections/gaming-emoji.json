@@ -1,0 +1,278 @@
+{
+  "slug": "gaming-emoji",
+  "name": "Gaming",
+  "group": "lifestyle",
+  "cover": "🎮",
+  "description": "Gaming emoji are the language of players: game controllers, joysticks, pixel alien monsters, headsets, PCs, dice, puzzle pieces and the trophy after a clutch win. Whether you play console, PC, mobile or board games, these symbols capture every boss fight, loot drop and GG.",
+  "emojis": [
+    "🎮",
+    "🕹️",
+    "🖥️",
+    "💻",
+    "⌨️",
+    "🖱️",
+    "🖲️",
+    "🎧",
+    "🎙️",
+    "📺",
+    "📱",
+    "🔋",
+    "🪫",
+    "🔌",
+    "🛜",
+    "🌐",
+    "🎚️",
+    "🎛️",
+    "🔊",
+    "👾",
+    "👽",
+    "🤖",
+    "👻",
+    "💀",
+    "🥷",
+    "🧙",
+    "🦸",
+    "🦹",
+    "🧟",
+    "🧛",
+    "🧝",
+    "🐲",
+    "👹",
+    "👺",
+    "🍄",
+    "⚔️",
+    "🛡️",
+    "🏹",
+    "🗡️",
+    "💣",
+    "🔫",
+    "🪄",
+    "🧪",
+    "❤️",
+    "💎",
+    "🪙",
+    "💰",
+    "🪎",
+    "🗝️",
+    "🌟",
+    "👑",
+    "🎲",
+    "🧩",
+    "♟️",
+    "🃏",
+    "🎴",
+    "🀄",
+    "♠️",
+    "♥️",
+    "♦️",
+    "♣️",
+    "🎰",
+    "🎯",
+    "🎱",
+    "🎳",
+    "🪀",
+    "🏆",
+    "🥇",
+    "🔥",
+    "💯",
+    "💥",
+    "⚡",
+    "🎉",
+    "😎",
+    "🤓",
+    "😤",
+    "🤬",
+    "😭",
+    "🤯",
+    "🤡",
+    "🫡",
+    "🤝",
+    "🔴",
+    "📹",
+    "💬",
+    "👥",
+    "🍕",
+    "🍿",
+    "🍟",
+    "🥤",
+    "☕",
+    "🌙",
+    "🌃",
+    "🦉",
+    "⏰"
+  ],
+  "sections": [
+    {
+      "title": "Gaming Setup",
+      "emojis": [
+        "🎮",
+        "🕹️",
+        "🖥️",
+        "💻",
+        "⌨️",
+        "🖱️",
+        "🖲️",
+        "🎧",
+        "🎙️",
+        "📺",
+        "📱",
+        "🔋",
+        "🪫",
+        "🔌",
+        "🛜",
+        "🌐",
+        "🎚️",
+        "🎛️",
+        "🔊"
+      ]
+    },
+    {
+      "title": "Heroes & Monsters",
+      "emojis": [
+        "👾",
+        "👽",
+        "🤖",
+        "👻",
+        "💀",
+        "🥷",
+        "🧙",
+        "🦸",
+        "🦹",
+        "🧟",
+        "🧛",
+        "🧝",
+        "🐲",
+        "👹",
+        "👺",
+        "🍄"
+      ]
+    },
+    {
+      "title": "Weapons & Loot",
+      "emojis": [
+        "⚔️",
+        "🛡️",
+        "🏹",
+        "🗡️",
+        "💣",
+        "🔫",
+        "🪄",
+        "🧪",
+        "❤️",
+        "💎",
+        "🪙",
+        "💰",
+        "🪎",
+        "🗝️",
+        "🌟",
+        "👑"
+      ]
+    },
+    {
+      "title": "Tabletop & Puzzles",
+      "emojis": [
+        "🎲",
+        "🧩",
+        "♟️",
+        "🃏",
+        "🎴",
+        "🀄",
+        "♠️",
+        "♥️",
+        "♦️",
+        "♣️",
+        "🎰",
+        "🎯",
+        "🎱",
+        "🎳",
+        "🪀"
+      ]
+    },
+    {
+      "title": "Wins & Rage",
+      "emojis": [
+        "🏆",
+        "🥇",
+        "🔥",
+        "💯",
+        "💥",
+        "⚡",
+        "🎉",
+        "😎",
+        "🤓",
+        "😤",
+        "🤬",
+        "😭",
+        "🤯",
+        "🤡",
+        "🫡",
+        "🤝"
+      ]
+    },
+    {
+      "title": "Streams & Late Nights",
+      "emojis": [
+        "🔴",
+        "📹",
+        "💬",
+        "👥",
+        "🍕",
+        "🍿",
+        "🍟",
+        "🥤",
+        "☕",
+        "🌙",
+        "🌃",
+        "🦉",
+        "⏰"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎮🔥🏆",
+      "title": "Victory"
+    },
+    {
+      "text": "👾🕹️🌟",
+      "title": "Retro arcade"
+    },
+    {
+      "text": "🔴🎙️🎧",
+      "title": "Live now"
+    },
+    {
+      "text": "⚔️🛡️💥",
+      "title": "Boss fight"
+    },
+    {
+      "text": "🎲🧩♟️",
+      "title": "Game night"
+    },
+    {
+      "text": "💀🎮😭",
+      "title": "Game over"
+    },
+    {
+      "text": "🍕🥤🎮🌙",
+      "title": "All-nighter"
+    },
+    {
+      "text": "🤝🫡",
+      "title": "GG"
+    },
+    {
+      "text": "🪎💎🪙",
+      "title": "Epic loot"
+    },
+    {
+      "text": "👥🎧🕹️",
+      "title": "Squad up"
+    },
+    {
+      "text": "🤬⌨️💥",
+      "title": "Rage quit"
+    }
+  ],
+  "url": "https://emojiset.com/collection/gaming-emoji"
+}

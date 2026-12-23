@@ -1,0 +1,172 @@
+{
+  "slug": "flowers-emoji",
+  "name": "Flowers",
+  "group": "lifestyle",
+  "cover": "🌸",
+  "description": "Flower emoji for every bloom on your keyboard: 🌸 cherry blossom, 🌹 rose, 🌷 tulip, 🌻 sunflower, 🌼 daisy, 🪷 lotus, 🪻 hyacinth, plus 💐 bouquets and garden plants. Copy them in one click to send virtual flowers for birthdays, Women's Day on March 8, or just to brighten someone's day.",
+  "emojis": [
+    "🌸",
+    "💮",
+    "🏵️",
+    "🌹",
+    "🥀",
+    "🌺",
+    "🌻",
+    "🌼",
+    "🌷",
+    "🪷",
+    "🪻",
+    "💐",
+    "🎁",
+    "🎀",
+    "💝",
+    "💌",
+    "💖",
+    "🫶",
+    "🥰",
+    "🧺",
+    "👩",
+    "🪴",
+    "🌱",
+    "🌿",
+    "☘️",
+    "🍀",
+    "🍃",
+    "🌳",
+    "🧑‍🌾",
+    "🐝",
+    "🦋",
+    "🐞",
+    "🐛",
+    "🪺",
+    "☀️",
+    "🌈",
+    "🩷",
+    "💗",
+    "❤️",
+    "🧡",
+    "💛",
+    "💜",
+    "🩵",
+    "🤍",
+    "✨",
+    "🫧",
+    "🕊️"
+  ],
+  "sections": [
+    {
+      "title": "Flowers",
+      "emojis": [
+        "🌸",
+        "💮",
+        "🏵️",
+        "🌹",
+        "🥀",
+        "🌺",
+        "🌻",
+        "🌼",
+        "🌷",
+        "🪷",
+        "🪻"
+      ]
+    },
+    {
+      "title": "Bouquets & Gifts",
+      "emojis": [
+        "💐",
+        "🎁",
+        "🎀",
+        "💝",
+        "💌",
+        "💖",
+        "🫶",
+        "🥰",
+        "🧺",
+        "👩"
+      ]
+    },
+    {
+      "title": "Garden",
+      "emojis": [
+        "🪴",
+        "🌱",
+        "🌿",
+        "☘️",
+        "🍀",
+        "🍃",
+        "🌳",
+        "🧑‍🌾",
+        "🐝",
+        "🦋",
+        "🐞",
+        "🐛",
+        "🪺",
+        "☀️",
+        "🌈"
+      ]
+    },
+    {
+      "title": "Soft Colors",
+      "emojis": [
+        "🩷",
+        "💗",
+        "❤️",
+        "🧡",
+        "💛",
+        "💜",
+        "🩵",
+        "🤍",
+        "✨",
+        "🫧",
+        "🕊️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💐💖✨",
+      "title": "Flowers for you"
+    },
+    {
+      "text": "🌸🌷🌼🌻",
+      "title": "Flower garden"
+    },
+    {
+      "text": "🌹❤️💌",
+      "title": "With love"
+    },
+    {
+      "text": "🌷˚₊‧🦋‧₊˚🌷",
+      "title": "Butterfly garden"
+    },
+    {
+      "text": "🌸💮🌸",
+      "title": "Cherry blossoms"
+    },
+    {
+      "text": "🌻☀️😊",
+      "title": "Sunny days"
+    },
+    {
+      "text": "🪷🕊️✨",
+      "title": "Inner peace"
+    },
+    {
+      "text": "🌺🌴🌊",
+      "title": "Tropical vibes"
+    },
+    {
+      "text": "💐👩💝",
+      "title": "Happy Women's Day"
+    },
+    {
+      "text": "🥀💔",
+      "title": "Withered rose"
+    },
+    {
+      "text": "✿❀🌼❀✿",
+      "title": "Flower chain"
+    }
+  ],
+  "url": "https://emojiset.com/collection/flowers-emoji"
+}

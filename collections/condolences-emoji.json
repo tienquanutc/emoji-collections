@@ -1,0 +1,187 @@
+{
+  "slug": "condolences-emoji",
+  "name": "Condolences",
+  "group": "life",
+  "cover": "🕊️",
+  "description": "When words feel too small after a loss, a few quiet symbols can say that you care. This collection of condolences and RIP emoji brings together the dove 🕊️, candle, black and white hearts, wilted flower, praying hands and angel, chosen for a calm and respectful tone.",
+  "emojis": [
+    "🕊️",
+    "🙏",
+    "🤲",
+    "🕯️",
+    "👼",
+    "😇",
+    "🪽",
+    "☁️",
+    "🌅",
+    "🌙",
+    "⭐",
+    "✨",
+    "🪶",
+    "🖤",
+    "🤍",
+    "🩶",
+    "💔",
+    "❤️‍🩹",
+    "💜",
+    "🤎",
+    "🫶",
+    "🫂",
+    "💙",
+    "🥀",
+    "💐",
+    "🌹",
+    "🌷",
+    "🪷",
+    "🌸",
+    "🌼",
+    "🍂",
+    "🍃",
+    "🌿",
+    "🌾",
+    "😢",
+    "😭",
+    "😔",
+    "😞",
+    "🥺",
+    "😿",
+    "💧",
+    "🌧️",
+    "☔",
+    "🙇",
+    "🪦",
+    "⚱️",
+    "⚰️",
+    "✝️",
+    "☪️",
+    "☸️",
+    "🕉️",
+    "✡️",
+    "☮️",
+    "🏳️",
+    "🎗️",
+    "📿"
+  ],
+  "sections": [
+    {
+      "title": "Peace & Prayer",
+      "emojis": [
+        "🕊️",
+        "🙏",
+        "🤲",
+        "🕯️",
+        "👼",
+        "😇",
+        "🪽",
+        "☁️",
+        "🌅",
+        "🌙",
+        "⭐",
+        "✨",
+        "🪶"
+      ]
+    },
+    {
+      "title": "Remembrance Hearts",
+      "emojis": [
+        "🖤",
+        "🤍",
+        "🩶",
+        "💔",
+        "❤️‍🩹",
+        "💜",
+        "🤎",
+        "🫶",
+        "🫂",
+        "💙"
+      ]
+    },
+    {
+      "title": "Mourning Flowers",
+      "emojis": [
+        "🥀",
+        "💐",
+        "🌹",
+        "🌷",
+        "🪷",
+        "🌸",
+        "🌼",
+        "🍂",
+        "🍃",
+        "🌿",
+        "🌾"
+      ]
+    },
+    {
+      "title": "Grief & Tears",
+      "emojis": [
+        "😢",
+        "😭",
+        "😔",
+        "😞",
+        "🥺",
+        "😿",
+        "💧",
+        "🌧️",
+        "☔",
+        "🙇"
+      ]
+    },
+    {
+      "title": "Memorial Symbols",
+      "emojis": [
+        "🪦",
+        "⚱️",
+        "⚰️",
+        "✝️",
+        "☪️",
+        "☸️",
+        "🕉️",
+        "✡️",
+        "☮️",
+        "🏳️",
+        "🎗️",
+        "📿"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🕊️🤍",
+      "title": "Rest in peace"
+    },
+    {
+      "text": "🙏🕯️",
+      "title": "In our prayers"
+    },
+    {
+      "text": "🖤🥀",
+      "title": "With deepest sympathy"
+    },
+    {
+      "text": "🕯️🤍🕯️",
+      "title": "Candle of remembrance"
+    },
+    {
+      "text": "👼🪽☁️",
+      "title": "Forever an angel"
+    },
+    {
+      "text": "🫂🤍",
+      "title": "Thinking of you"
+    },
+    {
+      "text": "💐🕊️🙏",
+      "title": "Heartfelt condolences"
+    },
+    {
+      "text": "🌅🕊️✨",
+      "title": "Forever remembered"
+    },
+    {
+      "text": "🤲🌙🤍",
+      "title": "May they rest in peace"
+    }
+  ],
+  "url": "https://emojiset.com/collection/condolences-emoji"
+}

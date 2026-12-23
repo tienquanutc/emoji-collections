@@ -1,0 +1,239 @@
+{
+  "slug": "halloween-emoji",
+  "name": "Halloween",
+  "group": "holidays",
+  "cover": "🎃",
+  "description": "Halloween falls on October 31 and is all about pumpkins, ghosts, witches and a little harmless fright. This collection gathers the spookiest emoji — 🎃 jack-o'-lanterns, 👻 ghosts, bats, spiders, skulls, monsters and trick-or-treat candy — ready to copy and paste in one click.",
+  "emojis": [
+    "👻",
+    "💀",
+    "☠️",
+    "🧙‍♀️",
+    "🧙",
+    "🧙‍♂️",
+    "🧛",
+    "🧛‍♀️",
+    "🧛‍♂️",
+    "🧟",
+    "🧟‍♀️",
+    "🧟‍♂️",
+    "👹",
+    "👺",
+    "🧌",
+    "😈",
+    "👿",
+    "🤡",
+    "👽",
+    "👾",
+    "🤖",
+    "🦹",
+    "🎃",
+    "🌙",
+    "🌕",
+    "🌚",
+    "🌃",
+    "🏚️",
+    "🏰",
+    "🪾",
+    "🍂",
+    "🍁",
+    "🕯️",
+    "🔮",
+    "🪄",
+    "🧹",
+    "⚰️",
+    "🪦",
+    "🗡️",
+    "🩸",
+    "⛓️",
+    "🦴",
+    "👁️",
+    "🦇",
+    "🕷️",
+    "🕸️",
+    "🐈‍⬛",
+    "🦉",
+    "🐺",
+    "🐍",
+    "🐀",
+    "🦂",
+    "🐉",
+    "🐦‍⬛",
+    "🍬",
+    "🍭",
+    "🍫",
+    "🍪",
+    "🍎",
+    "🍿",
+    "🥧",
+    "🎭",
+    "🧚‍♀️",
+    "🦸",
+    "🧝‍♀️",
+    "🧜",
+    "🎩",
+    "👑",
+    "🎉",
+    "🎈",
+    "😱",
+    "😨",
+    "😧",
+    "😰",
+    "😬",
+    "🫣",
+    "🫢",
+    "🤪",
+    "😵",
+    "🙀"
+  ],
+  "sections": [
+    {
+      "title": "Spooky Characters",
+      "emojis": [
+        "👻",
+        "💀",
+        "☠️",
+        "🧙‍♀️",
+        "🧙",
+        "🧙‍♂️",
+        "🧛",
+        "🧛‍♀️",
+        "🧛‍♂️",
+        "🧟",
+        "🧟‍♀️",
+        "🧟‍♂️",
+        "👹",
+        "👺",
+        "🧌",
+        "😈",
+        "👿",
+        "🤡",
+        "👽",
+        "👾",
+        "🤖",
+        "🦹"
+      ]
+    },
+    {
+      "title": "Pumpkins & Spooky Night",
+      "emojis": [
+        "🎃",
+        "🌙",
+        "🌕",
+        "🌚",
+        "🌃",
+        "🏚️",
+        "🏰",
+        "🪾",
+        "🍂",
+        "🍁",
+        "🕯️",
+        "🔮",
+        "🪄",
+        "🧹",
+        "⚰️",
+        "🪦",
+        "🗡️",
+        "🩸",
+        "⛓️",
+        "🦴",
+        "👁️"
+      ]
+    },
+    {
+      "title": "Creepy Creatures",
+      "emojis": [
+        "🦇",
+        "🕷️",
+        "🕸️",
+        "🐈‍⬛",
+        "🦉",
+        "🐺",
+        "🐍",
+        "🐀",
+        "🦂",
+        "🐉",
+        "🐦‍⬛"
+      ]
+    },
+    {
+      "title": "Trick or Treat",
+      "emojis": [
+        "🍬",
+        "🍭",
+        "🍫",
+        "🍪",
+        "🍎",
+        "🍿",
+        "🥧",
+        "🎭",
+        "🧚‍♀️",
+        "🦸",
+        "🧝‍♀️",
+        "🧜",
+        "🎩",
+        "👑",
+        "🎉",
+        "🎈"
+      ]
+    },
+    {
+      "title": "Scared Faces",
+      "emojis": [
+        "😱",
+        "😨",
+        "😧",
+        "😰",
+        "😬",
+        "🫣",
+        "🫢",
+        "🤪",
+        "😵",
+        "🙀"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎃👻🦇",
+      "title": "Happy Halloween"
+    },
+    {
+      "text": "👻🕸️🕷️",
+      "title": "Spooky Vibes"
+    },
+    {
+      "text": "🍬🍭🍫🎃",
+      "title": "Trick or Treat"
+    },
+    {
+      "text": "🧙‍♀️🔮🪄🌙",
+      "title": "Witchy Night"
+    },
+    {
+      "text": "🦇🌕🏚️",
+      "title": "Haunted House"
+    },
+    {
+      "text": "🧛🩸🦇",
+      "title": "Vampire Mode"
+    },
+    {
+      "text": "⋆˚🎃˚⋆",
+      "title": "Pumpkin Aesthetic"
+    },
+    {
+      "text": "🐈‍⬛🧹🌙",
+      "title": "Black Cat & Broom"
+    },
+    {
+      "text": "💀⚰️🪦",
+      "title": "Graveyard"
+    },
+    {
+      "text": "🍂🎃🕯️",
+      "title": "Cozy Autumn"
+    }
+  ],
+  "url": "https://emojiset.com/collection/halloween-emoji"
+}

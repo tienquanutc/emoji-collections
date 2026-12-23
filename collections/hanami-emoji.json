@@ -1,0 +1,191 @@
+{
+  "slug": "hanami-emoji",
+  "name": "Hanami",
+  "group": "regional",
+  "cover": "🌸",
+  "description": "Hanami is the Japanese custom of enjoying cherry blossoms, peaking from late March to early April. Friends and families spread picnic sheets under the sakura trees with bento, dango and sake, and many parks stay lit for night viewing. These blossom, picnic and Japan emoji bring that pink springtime mood to your chats.",
+  "emojis": [
+    "🌸",
+    "💮",
+    "🌷",
+    "🌺",
+    "🏵️",
+    "🌼",
+    "🌳",
+    "🌱",
+    "🍃",
+    "🦋",
+    "🐝",
+    "🐦",
+    "🍡",
+    "🍙",
+    "🍱",
+    "🍘",
+    "🍥",
+    "🍢",
+    "🥪",
+    "🍓",
+    "🧃",
+    "🍵",
+    "🍶",
+    "🍺",
+    "🥤",
+    "🧺",
+    "☀️",
+    "🌤️",
+    "🏞️",
+    "🌂",
+    "📸",
+    "📷",
+    "🚶",
+    "🌈",
+    "🥰",
+    "🫶",
+    "🎶",
+    "🏮",
+    "🌙",
+    "🌃",
+    "✨",
+    "🌌",
+    "🌠",
+    "🌕",
+    "🗾",
+    "🇯🇵",
+    "🏯",
+    "⛩️",
+    "🎎",
+    "👘",
+    "🎏",
+    "🗻",
+    "🎐",
+    "🍣",
+    "🪭",
+    "🎌"
+  ],
+  "sections": [
+    {
+      "title": "Cherry Blossoms",
+      "emojis": [
+        "🌸",
+        "💮",
+        "🌷",
+        "🌺",
+        "🏵️",
+        "🌼",
+        "🌳",
+        "🌱",
+        "🍃",
+        "🦋",
+        "🐝",
+        "🐦"
+      ]
+    },
+    {
+      "title": "Picnic Food",
+      "emojis": [
+        "🍡",
+        "🍙",
+        "🍱",
+        "🍘",
+        "🍥",
+        "🍢",
+        "🥪",
+        "🍓",
+        "🧃",
+        "🍵",
+        "🍶",
+        "🍺",
+        "🥤"
+      ]
+    },
+    {
+      "title": "Spring Outing",
+      "emojis": [
+        "🧺",
+        "☀️",
+        "🌤️",
+        "🏞️",
+        "🌂",
+        "📸",
+        "📷",
+        "🚶",
+        "🌈",
+        "🥰",
+        "🫶",
+        "🎶"
+      ]
+    },
+    {
+      "title": "Night Sakura",
+      "emojis": [
+        "🏮",
+        "🌙",
+        "🌃",
+        "✨",
+        "🌌",
+        "🌠",
+        "🌕"
+      ]
+    },
+    {
+      "title": "Japanese Vibes",
+      "emojis": [
+        "🗾",
+        "🇯🇵",
+        "🏯",
+        "⛩️",
+        "🎎",
+        "👘",
+        "🎏",
+        "🗻",
+        "🎐",
+        "🍣",
+        "🪭",
+        "🎌"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🌸🍡🍵",
+      "title": "Hanami picnic"
+    },
+    {
+      "text": "🌸🌸🌸",
+      "title": "Full bloom"
+    },
+    {
+      "text": "˚₊‧🌸‧₊˚",
+      "title": "Sakura aesthetic"
+    },
+    {
+      "text": "🧺🌸🍙🍶",
+      "title": "Under the trees"
+    },
+    {
+      "text": "🏮🌸🌙",
+      "title": "Night sakura"
+    },
+    {
+      "text": "🌸🗻🇯🇵",
+      "title": "Spring in Japan"
+    },
+    {
+      "text": "✿🌸🍃✿",
+      "title": "Spring breeze"
+    },
+    {
+      "text": "📸🌸💕",
+      "title": "Blossom selfie"
+    },
+    {
+      "text": "🍡🍡🍡",
+      "title": "Dango time"
+    },
+    {
+      "text": "🌸🍶🥂",
+      "title": "Cheers under blossoms"
+    }
+  ],
+  "url": "https://emojiset.com/collection/hanami-emoji"
+}

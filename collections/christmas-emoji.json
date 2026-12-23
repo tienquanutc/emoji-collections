@@ -1,0 +1,228 @@
+{
+  "slug": "christmas-emoji",
+  "name": "Christmas",
+  "group": "holidays",
+  "cover": "🎄",
+  "description": "Christmas is celebrated on December 25 with trees, gifts, carols and plenty of festive cheer. Here you'll find every Christmas emoji in one place — 🎅 Santa and Mrs Claus, 🎄 trees, reindeer, bells, candles, snowflakes and holiday treats — plus ready-made combos for your season's greetings.",
+  "emojis": [
+    "🎅",
+    "🤶",
+    "🧑‍🎄",
+    "🦌",
+    "☃️",
+    "⛄",
+    "🧝‍♀️",
+    "🧝",
+    "👼",
+    "🧸",
+    "🛷",
+    "🐻‍❄️",
+    "🐧",
+    "🎄",
+    "🌲",
+    "⭐",
+    "🌟",
+    "✨",
+    "🔔",
+    "🕯️",
+    "🎀",
+    "🎁",
+    "📦",
+    "🧦",
+    "🔥",
+    "🪵",
+    "🏡",
+    "💝",
+    "✉️",
+    "❄️",
+    "🌨️",
+    "🏔️",
+    "🌃",
+    "⛸️",
+    "⛷️",
+    "🏂",
+    "🎿",
+    "🧣",
+    "🧤",
+    "🧥",
+    "🌙",
+    "🍗",
+    "🦃",
+    "🍖",
+    "🍞",
+    "🍪",
+    "🥛",
+    "🍰",
+    "🥧",
+    "🍮",
+    "🧁",
+    "🍫",
+    "🍬",
+    "🍭",
+    "🌰",
+    "☕",
+    "🍷",
+    "🥂",
+    "🍾",
+    "🍊",
+    "⛪",
+    "✝️",
+    "👶",
+    "🌠",
+    "👑",
+    "🐪",
+    "🐂",
+    "🫏",
+    "🐑",
+    "🕊️",
+    "🙏",
+    "🎼",
+    "🎶"
+  ],
+  "sections": [
+    {
+      "title": "Santa & Friends",
+      "emojis": [
+        "🎅",
+        "🤶",
+        "🧑‍🎄",
+        "🦌",
+        "☃️",
+        "⛄",
+        "🧝‍♀️",
+        "🧝",
+        "👼",
+        "🧸",
+        "🛷",
+        "🐻‍❄️",
+        "🐧"
+      ]
+    },
+    {
+      "title": "Tree & Decorations",
+      "emojis": [
+        "🎄",
+        "🌲",
+        "⭐",
+        "🌟",
+        "✨",
+        "🔔",
+        "🕯️",
+        "🎀",
+        "🎁",
+        "📦",
+        "🧦",
+        "🔥",
+        "🪵",
+        "🏡",
+        "💝",
+        "✉️"
+      ]
+    },
+    {
+      "title": "Winter Wonderland",
+      "emojis": [
+        "❄️",
+        "🌨️",
+        "🏔️",
+        "🌃",
+        "⛸️",
+        "⛷️",
+        "🏂",
+        "🎿",
+        "🧣",
+        "🧤",
+        "🧥",
+        "🌙"
+      ]
+    },
+    {
+      "title": "Christmas Food & Drinks",
+      "emojis": [
+        "🍗",
+        "🦃",
+        "🍖",
+        "🍞",
+        "🍪",
+        "🥛",
+        "🍰",
+        "🥧",
+        "🍮",
+        "🧁",
+        "🍫",
+        "🍬",
+        "🍭",
+        "🌰",
+        "☕",
+        "🍷",
+        "🥂",
+        "🍾",
+        "🍊"
+      ]
+    },
+    {
+      "title": "Nativity & Church",
+      "emojis": [
+        "⛪",
+        "✝️",
+        "👼",
+        "👶",
+        "🌟",
+        "🌠",
+        "👑",
+        "🐪",
+        "🐂",
+        "🫏",
+        "🐑",
+        "🕊️",
+        "🙏",
+        "🕯️",
+        "🎼",
+        "🎶"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎄🎁✨",
+      "title": "Merry Christmas"
+    },
+    {
+      "text": "🎅🦌🛷",
+      "title": "Santa's Sleigh"
+    },
+    {
+      "text": "❄️☃️❄️",
+      "title": "Let It Snow"
+    },
+    {
+      "text": "🔔🎶🔔",
+      "title": "Jingle Bells"
+    },
+    {
+      "text": "🍪🥛🎅",
+      "title": "Cookies for Santa"
+    },
+    {
+      "text": "˚₊‧❄️‧₊˚🎄",
+      "title": "Winter Aesthetic"
+    },
+    {
+      "text": "🧑‍🎄🤶🎅",
+      "title": "The Claus Family"
+    },
+    {
+      "text": "🎁🎀💝",
+      "title": "A Gift for You"
+    },
+    {
+      "text": "☕🧣🧤🕯️",
+      "title": "Cozy Holidays"
+    },
+    {
+      "text": "⛪🌟🙏",
+      "title": "Blessed Christmas"
+    }
+  ],
+  "url": "https://emojiset.com/collection/christmas-emoji"
+}

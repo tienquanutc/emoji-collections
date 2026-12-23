@@ -1,0 +1,193 @@
+{
+  "slug": "day-of-the-dead-emoji",
+  "name": "Day of the Dead",
+  "group": "regional",
+  "cover": "💀",
+  "description": "Día de Muertos is celebrated in Mexico on November 1 and 2, when families build altars to welcome back the souls of loved ones with joy rather than sorrow. These emoji gather sugar skulls 💀, marigolds, candles, pan de muerto, music and hearts for heartfelt remembrance.",
+  "emojis": [
+    "💀",
+    "🦴",
+    "👒",
+    "👗",
+    "🎩",
+    "💄",
+    "🌹",
+    "👻",
+    "✨",
+    "🦋",
+    "🌼",
+    "🌻",
+    "🌺",
+    "💐",
+    "🏵️",
+    "💮",
+    "🌸",
+    "🥀",
+    "🌿",
+    "🕯️",
+    "🖼️",
+    "🍞",
+    "🫔",
+    "☕",
+    "🍫",
+    "🍬",
+    "🥤",
+    "📿",
+    "🙏",
+    "⛪",
+    "🐕",
+    "🐈‍⬛",
+    "💧",
+    "🧂",
+    "🎸",
+    "🎻",
+    "🎺",
+    "🪇",
+    "🎶",
+    "💃",
+    "🕺",
+    "🪅",
+    "🎊",
+    "🇲🇽",
+    "❤️",
+    "🧡",
+    "💜",
+    "💛",
+    "🤍",
+    "💝",
+    "🕊️",
+    "🌟",
+    "⭐",
+    "🌙",
+    "🌃",
+    "🫂",
+    "😇"
+  ],
+  "sections": [
+    {
+      "title": "Skulls & Catrinas",
+      "emojis": [
+        "💀",
+        "🦴",
+        "👒",
+        "👗",
+        "🎩",
+        "💄",
+        "🌹",
+        "👻",
+        "✨",
+        "🦋"
+      ]
+    },
+    {
+      "title": "Marigolds & Flowers",
+      "emojis": [
+        "🌼",
+        "🌻",
+        "🌺",
+        "💐",
+        "🏵️",
+        "💮",
+        "🌸",
+        "🥀",
+        "🌿"
+      ]
+    },
+    {
+      "title": "Altar & Ofrenda",
+      "emojis": [
+        "🕯️",
+        "🖼️",
+        "🍞",
+        "🫔",
+        "☕",
+        "🍫",
+        "🍬",
+        "🥤",
+        "📿",
+        "🙏",
+        "⛪",
+        "🐕",
+        "🐈‍⬛",
+        "💧",
+        "🧂"
+      ]
+    },
+    {
+      "title": "Music & Fiesta",
+      "emojis": [
+        "🎸",
+        "🎻",
+        "🎺",
+        "🪇",
+        "🎶",
+        "💃",
+        "🕺",
+        "🪅",
+        "🎊",
+        "🇲🇽"
+      ]
+    },
+    {
+      "title": "Remembrance",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💜",
+        "💛",
+        "🤍",
+        "💝",
+        "🕊️",
+        "🌟",
+        "⭐",
+        "🌙",
+        "🌃",
+        "🫂",
+        "😇"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💀🌼🕯️",
+      "title": "Day of the Dead"
+    },
+    {
+      "text": "🌼💀🌼",
+      "title": "Sugar skull"
+    },
+    {
+      "text": "🕯️🖼️🌼🍞🕯️",
+      "title": "My ofrenda"
+    },
+    {
+      "text": "🕯️🤍🕊️",
+      "title": "Always remembered"
+    },
+    {
+      "text": "✿💀˚₊‧🌼‧₊˚🦋✿",
+      "title": "Catrina aesthetic"
+    },
+    {
+      "text": "🦋🌼🦋",
+      "title": "Monarch butterflies"
+    },
+    {
+      "text": "🎸🎺💀🎶",
+      "title": "Mariachi tribute"
+    },
+    {
+      "text": "🇲🇽💀🌼❤️",
+      "title": "Mexican tradition"
+    },
+    {
+      "text": "☕🍞🌼",
+      "title": "Pan de muerto"
+    },
+    {
+      "text": "🧡💜🕯️🌃",
+      "title": "Night of the souls"
+    }
+  ],
+  "url": "https://emojiset.com/collection/day-of-the-dead-emoji"
+}

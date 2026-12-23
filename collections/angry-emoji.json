@@ -1,0 +1,202 @@
+{
+  "slug": "angry-emoji",
+  "name": "Angry",
+  "group": "feelings",
+  "cover": "😡",
+  "description": "Angry emoji for when you are fuming: the red pouting face, the cursing face with symbols, steam from the nose, the anger symbol, fire, a bomb and a little devil. Copy these mad, annoyed and furious emoji to vent in chats, react to bad news or joke about being grumpy.",
+  "emojis": [
+    "😡",
+    "😠",
+    "🤬",
+    "😤",
+    "😈",
+    "👿",
+    "😾",
+    "😒",
+    "🙄",
+    "😑",
+    "🤨",
+    "😖",
+    "😣",
+    "😬",
+    "🤯",
+    "🥵",
+    "🫤",
+    "👹",
+    "👺",
+    "🙎",
+    "🙎‍♂️",
+    "🙎‍♀️",
+    "🙍",
+    "🙅",
+    "🤦",
+    "👎",
+    "✋",
+    "👊",
+    "✊",
+    "🤛",
+    "🤜",
+    "🥊",
+    "💪",
+    "🫵",
+    "💢",
+    "🗯️",
+    "🫯",
+    "💨",
+    "❗",
+    "‼️",
+    "⁉️",
+    "❌",
+    "🚫",
+    "⛔",
+    "🛑",
+    "⚠️",
+    "🆖",
+    "🆘",
+    "📢",
+    "🔊",
+    "🔥",
+    "💣",
+    "💥",
+    "🧨",
+    "⚡",
+    "🌩️",
+    "🌋",
+    "⚔️",
+    "🔨",
+    "⛓️",
+    "🌶️",
+    "🌪️",
+    "🌡️",
+    "⏰"
+  ],
+  "sections": [
+    {
+      "title": "Angry Faces",
+      "emojis": [
+        "😡",
+        "😠",
+        "🤬",
+        "😤",
+        "😈",
+        "👿",
+        "😾",
+        "😒",
+        "🙄",
+        "😑",
+        "🤨",
+        "😖",
+        "😣",
+        "😬",
+        "🤯",
+        "🥵",
+        "🫤",
+        "👹",
+        "👺"
+      ]
+    },
+    {
+      "title": "Annoyed Gestures",
+      "emojis": [
+        "🙎",
+        "🙎‍♂️",
+        "🙎‍♀️",
+        "🙍",
+        "🙅",
+        "🤦",
+        "👎",
+        "✋",
+        "👊",
+        "✊",
+        "🤛",
+        "🤜",
+        "🥊",
+        "💪",
+        "🫵"
+      ]
+    },
+    {
+      "title": "Anger Symbols",
+      "emojis": [
+        "💢",
+        "🗯️",
+        "🫯",
+        "💨",
+        "❗",
+        "‼️",
+        "⁉️",
+        "❌",
+        "🚫",
+        "⛔",
+        "🛑",
+        "⚠️",
+        "🆖",
+        "🆘",
+        "📢",
+        "🔊"
+      ]
+    },
+    {
+      "title": "Fire & Explosions",
+      "emojis": [
+        "🔥",
+        "💣",
+        "💥",
+        "🧨",
+        "⚡",
+        "🌩️",
+        "🌋",
+        "⚔️",
+        "🔨",
+        "⛓️",
+        "🌶️",
+        "🌪️",
+        "🌡️",
+        "⏰"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "😡💢",
+      "title": "So mad"
+    },
+    {
+      "text": "🤬🔥",
+      "title": "Raging"
+    },
+    {
+      "text": "😤💨",
+      "title": "Huffing"
+    },
+    {
+      "text": "👿💣💥",
+      "title": "About to explode"
+    },
+    {
+      "text": "💢💢💢",
+      "title": "Triple rage"
+    },
+    {
+      "text": "🙄😒",
+      "title": "So annoyed"
+    },
+    {
+      "text": "🤯💥",
+      "title": "Mind blown with rage"
+    },
+    {
+      "text": "🔥😡🔥",
+      "title": "Burning mad"
+    },
+    {
+      "text": "👊💥",
+      "title": "Punch"
+    },
+    {
+      "text": "⚠️😡⚠️",
+      "title": "Don't test me"
+    }
+  ],
+  "url": "https://emojiset.com/collection/angry-emoji"
+}

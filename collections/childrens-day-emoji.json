@@ -1,0 +1,233 @@
+{
+  "slug": "childrens-day-emoji",
+  "name": "Children's Day",
+  "group": "regional",
+  "cover": "🧒",
+  "description": "Children's Day celebrates kids with games, gifts and family outings, and the date varies: 1 June in many countries, 5 May in Japan and Korea, 23 April in Turkey and 14 November in India. This set gathers children, balloons, toys, teddy bears, candy and fairground emoji for playful greetings.",
+  "emojis": [
+    "🧒",
+    "👧",
+    "👦",
+    "👶",
+    "🧑‍🍼",
+    "👨‍👩‍👧‍👦",
+    "👨‍👩‍👧",
+    "👩‍👧‍👦",
+    "👪",
+    "🤸",
+    "🙋",
+    "😄",
+    "😆",
+    "🤩",
+    "🥳",
+    "😜",
+    "🤪",
+    "🧸",
+    "🪀",
+    "🪁",
+    "🎈",
+    "🧩",
+    "🎮",
+    "🕹️",
+    "🪅",
+    "🪆",
+    "🚂",
+    "🚗",
+    "🤖",
+    "🦄",
+    "🎨",
+    "🖍️",
+    "⚽",
+    "🏀",
+    "🛴",
+    "🚲",
+    "🪇",
+    "🍭",
+    "🍬",
+    "🍫",
+    "🍦",
+    "🍩",
+    "🍪",
+    "🧁",
+    "🎂",
+    "🍿",
+    "🧃",
+    "🍓",
+    "🍉",
+    "🍡",
+    "🎠",
+    "🎡",
+    "🎢",
+    "🛝",
+    "🎪",
+    "🤹",
+    "🎉",
+    "🎊",
+    "🎁",
+    "🌈",
+    "☀️",
+    "✨",
+    "🫧",
+    "🎏",
+    "🎎",
+    "🌟",
+    "⭐",
+    "💖",
+    "💝",
+    "🇯🇵",
+    "🇰🇷",
+    "🇹🇷",
+    "🇮🇳",
+    "🇻🇳",
+    "🇨🇳",
+    "🇧🇷"
+  ],
+  "sections": [
+    {
+      "title": "Kids",
+      "emojis": [
+        "🧒",
+        "👧",
+        "👦",
+        "👶",
+        "🧑‍🍼",
+        "👨‍👩‍👧‍👦",
+        "👨‍👩‍👧",
+        "👩‍👧‍👦",
+        "👪",
+        "🤸",
+        "🙋",
+        "😄",
+        "😆",
+        "🤩",
+        "🥳",
+        "😜",
+        "🤪"
+      ]
+    },
+    {
+      "title": "Toys and Games",
+      "emojis": [
+        "🧸",
+        "🪀",
+        "🪁",
+        "🎈",
+        "🧩",
+        "🎮",
+        "🕹️",
+        "🪅",
+        "🪆",
+        "🚂",
+        "🚗",
+        "🤖",
+        "🦄",
+        "🎨",
+        "🖍️",
+        "⚽",
+        "🏀",
+        "🛴",
+        "🚲",
+        "🪇"
+      ]
+    },
+    {
+      "title": "Sweets and Treats",
+      "emojis": [
+        "🍭",
+        "🍬",
+        "🍫",
+        "🍦",
+        "🍩",
+        "🍪",
+        "🧁",
+        "🎂",
+        "🍿",
+        "🧃",
+        "🍓",
+        "🍉",
+        "🍡"
+      ]
+    },
+    {
+      "title": "Fun and Fairground",
+      "emojis": [
+        "🎠",
+        "🎡",
+        "🎢",
+        "🛝",
+        "🎪",
+        "🤹",
+        "🎈",
+        "🎉",
+        "🎊",
+        "🎁",
+        "🌈",
+        "☀️",
+        "✨",
+        "🫧"
+      ]
+    },
+    {
+      "title": "Festive Symbols",
+      "emojis": [
+        "🎏",
+        "🎎",
+        "🪁",
+        "🌟",
+        "⭐",
+        "💖",
+        "💝",
+        "🇯🇵",
+        "🇰🇷",
+        "🇹🇷",
+        "🇮🇳",
+        "🇻🇳",
+        "🇨🇳",
+        "🇧🇷"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🧒🎈🎉",
+      "title": "Happy Children's Day"
+    },
+    {
+      "text": "🧸🍭🎁",
+      "title": "Gifts for Kids"
+    },
+    {
+      "text": "🎠🎡🎢",
+      "title": "Fun Day Out"
+    },
+    {
+      "text": "🌈˚₊‧🎈‧₊˚🧸",
+      "title": "Cute Kid Vibes"
+    },
+    {
+      "text": "🎏🧒🎏",
+      "title": "Kodomo no Hi"
+    },
+    {
+      "text": "🇹🇷🎈👧👦",
+      "title": "23 April"
+    },
+    {
+      "text": "🍦🍩🍫🍬",
+      "title": "Sweet Treats"
+    },
+    {
+      "text": "👨‍👩‍👧‍👦💖🌈",
+      "title": "Family Fun"
+    },
+    {
+      "text": "🪁☀️🤸",
+      "title": "Play Time"
+    },
+    {
+      "text": "♡👶🍼♡",
+      "title": "Little Ones"
+    }
+  ],
+  "url": "https://emojiset.com/collection/childrens-day-emoji"
+}

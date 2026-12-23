@@ -1,0 +1,229 @@
+{
+  "slug": "get-well-soon-emoji",
+  "name": "Get Well Soon",
+  "group": "life",
+  "cover": "🤒",
+  "description": "When someone is sick, injured or recovering from surgery, a few caring emoji say you are thinking of them. This collection has sick faces like 🤒 and 😷, medicine, doctors, hospital, warm soup, flowers, hearts and hugs to send comfort and wish a quick recovery.",
+  "emojis": [
+    "🤒",
+    "🤕",
+    "😷",
+    "🤧",
+    "🤢",
+    "🤮",
+    "🥴",
+    "😵",
+    "😵‍💫",
+    "🥵",
+    "🥶",
+    "😪",
+    "😴",
+    "😮‍💨",
+    "😓",
+    "😩",
+    "🫠",
+    "💊",
+    "💉",
+    "🩹",
+    "🩺",
+    "🌡️",
+    "🩼",
+    "🦽",
+    "🧑‍⚕️",
+    "👩‍⚕️",
+    "👨‍⚕️",
+    "🏥",
+    "🚑",
+    "⚕️",
+    "🛌",
+    "🛏️",
+    "🧻",
+    "🧼",
+    "🍲",
+    "🥣",
+    "🍜",
+    "🫖",
+    "🍵",
+    "☕",
+    "🍯",
+    "🍋",
+    "🍊",
+    "🍎",
+    "🥕",
+    "🧄",
+    "🫚",
+    "🍌",
+    "🥤",
+    "💧",
+    "🫂",
+    "🤗",
+    "❤️‍🩹",
+    "💕",
+    "💗",
+    "🤍",
+    "💛",
+    "🩷",
+    "🥺",
+    "🥹",
+    "🙏",
+    "🧸",
+    "🫶",
+    "😘",
+    "💐",
+    "🌷",
+    "🌻",
+    "🌼",
+    "🌸",
+    "🌈",
+    "☀️",
+    "🌤️",
+    "✨",
+    "🍀",
+    "💪",
+    "➡️",
+    "🎈"
+  ],
+  "sections": [
+    {
+      "title": "Feeling Sick",
+      "emojis": [
+        "🤒",
+        "🤕",
+        "😷",
+        "🤧",
+        "🤢",
+        "🤮",
+        "🥴",
+        "😵",
+        "😵‍💫",
+        "🥵",
+        "🥶",
+        "😪",
+        "😴",
+        "😮‍💨",
+        "😓",
+        "😩",
+        "🫠"
+      ]
+    },
+    {
+      "title": "Medicine & Care",
+      "emojis": [
+        "💊",
+        "💉",
+        "🩹",
+        "🩺",
+        "🌡️",
+        "🩼",
+        "🦽",
+        "🧑‍⚕️",
+        "👩‍⚕️",
+        "👨‍⚕️",
+        "🏥",
+        "🚑",
+        "⚕️",
+        "🛌",
+        "🛏️",
+        "🧻",
+        "🧼"
+      ]
+    },
+    {
+      "title": "Comfort Food",
+      "emojis": [
+        "🍲",
+        "🥣",
+        "🍜",
+        "🫖",
+        "🍵",
+        "☕",
+        "🍯",
+        "🍋",
+        "🍊",
+        "🍎",
+        "🥕",
+        "🧄",
+        "🫚",
+        "🍌",
+        "🥤",
+        "💧"
+      ]
+    },
+    {
+      "title": "Love & Hugs",
+      "emojis": [
+        "🫂",
+        "🤗",
+        "❤️‍🩹",
+        "💕",
+        "💗",
+        "🤍",
+        "💛",
+        "🩷",
+        "🥺",
+        "🥹",
+        "🙏",
+        "🧸",
+        "🫶",
+        "😘"
+      ]
+    },
+    {
+      "title": "Flowers & Hope",
+      "emojis": [
+        "💐",
+        "🌷",
+        "🌻",
+        "🌼",
+        "🌸",
+        "🌈",
+        "☀️",
+        "🌤️",
+        "✨",
+        "🍀",
+        "💪",
+        "➡️",
+        "🎈"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🤒➡️💪",
+      "title": "Get well soon"
+    },
+    {
+      "text": "💐🤍🙏",
+      "title": "Wishing you a fast recovery"
+    },
+    {
+      "text": "🍲🫖🛌",
+      "title": "Rest and soup"
+    },
+    {
+      "text": "🫂❤️‍🩹",
+      "title": "Sending healing hugs"
+    },
+    {
+      "text": "💊🩹✨",
+      "title": "Feel better"
+    },
+    {
+      "text": "🧸🍵💤",
+      "title": "Cozy recovery"
+    },
+    {
+      "text": "🏥💐💕",
+      "title": "Hospital visit"
+    },
+    {
+      "text": "˚₊‧🌷🩹🤍‧₊˚",
+      "title": "Soft get well"
+    },
+    {
+      "text": "🌈☀️💪",
+      "title": "Stay strong"
+    }
+  ],
+  "url": "https://emojiset.com/collection/get-well-soon-emoji"
+}

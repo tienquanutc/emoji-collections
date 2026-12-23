@@ -1,0 +1,174 @@
+{
+  "slug": "kings-day-emoji",
+  "name": "King's Day",
+  "group": "regional",
+  "cover": "👑",
+  "description": "King's Day (Koningsdag) on April 27 celebrates the Dutch king's birthday, when the Netherlands turns orange with street parties, canal boats, live music and the famous vrijmarkt flea market. These emoji gather crowns 👑, orange hearts, tulips, bikes and Dutch flags for the party.",
+  "emojis": [
+    "👑",
+    "🫅",
+    "🤴",
+    "👸",
+    "🦁",
+    "🇳🇱",
+    "🌷",
+    "🚲",
+    "🛶",
+    "🛥️",
+    "🧀",
+    "🥞",
+    "🧇",
+    "🍰",
+    "🧡",
+    "🟠",
+    "🟧",
+    "🔶",
+    "🔸",
+    "🍊",
+    "🥕",
+    "📙",
+    "🍹",
+    "🌻",
+    "🌺",
+    "🎉",
+    "🎊",
+    "🎈",
+    "🥳",
+    "🍻",
+    "🍺",
+    "🥂",
+    "💃",
+    "🕺",
+    "🎶",
+    "🎤",
+    "🔊",
+    "🪩",
+    "🎧",
+    "🌞",
+    "🛍️",
+    "🏷️",
+    "🪙",
+    "💶",
+    "🧸",
+    "📚",
+    "🪀",
+    "🪁",
+    "🧺",
+    "👜",
+    "🕰️",
+    "🖼️"
+  ],
+  "sections": [
+    {
+      "title": "Royal & Dutch",
+      "emojis": [
+        "👑",
+        "🫅",
+        "🤴",
+        "👸",
+        "🦁",
+        "🇳🇱",
+        "🌷",
+        "🚲",
+        "🛶",
+        "🛥️",
+        "🧀",
+        "🥞",
+        "🧇",
+        "🍰"
+      ]
+    },
+    {
+      "title": "Everything Orange",
+      "emojis": [
+        "🧡",
+        "🟠",
+        "🟧",
+        "🔶",
+        "🔸",
+        "🍊",
+        "🥕",
+        "📙",
+        "🍹",
+        "🌻",
+        "🌺"
+      ]
+    },
+    {
+      "title": "Street Party",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🎈",
+        "🥳",
+        "🍻",
+        "🍺",
+        "🥂",
+        "💃",
+        "🕺",
+        "🎶",
+        "🎤",
+        "🔊",
+        "🪩",
+        "🎧",
+        "🌞"
+      ]
+    },
+    {
+      "title": "Flea Market",
+      "emojis": [
+        "🛍️",
+        "🏷️",
+        "🪙",
+        "💶",
+        "🧸",
+        "📚",
+        "🪀",
+        "🪁",
+        "🧺",
+        "👜",
+        "🕰️",
+        "🖼️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "👑🧡🇳🇱",
+      "title": "Happy King's Day"
+    },
+    {
+      "text": "🧡🧡🧡",
+      "title": "Orange pride"
+    },
+    {
+      "text": "🇳🇱👑🌷🚲",
+      "title": "Dutch vibes"
+    },
+    {
+      "text": "🛥️🍻🎶🧡",
+      "title": "Canal party"
+    },
+    {
+      "text": "🛍️🪙🧸🏷️",
+      "title": "Flea market finds"
+    },
+    {
+      "text": "🎉👑🎊💃",
+      "title": "Party time"
+    },
+    {
+      "text": "✧👑˚₊‧🌷‧₊˚🧡✧",
+      "title": "Orange aesthetic"
+    },
+    {
+      "text": "🍊🟠🥕🔶",
+      "title": "All orange"
+    },
+    {
+      "text": "👑🎂🎉",
+      "title": "Happy birthday, King"
+    }
+  ],
+  "url": "https://emojiset.com/collection/kings-day-emoji"
+}

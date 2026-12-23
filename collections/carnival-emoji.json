@@ -1,0 +1,203 @@
+{
+  "slug": "carnival-emoji",
+  "name": "Carnival",
+  "group": "regional",
+  "cover": "🎭",
+  "description": "Carnival, Carnaval and Mardi Gras fill the streets with parades in the days before Lent, from Rio and Venice to New Orleans and Cologne. This set gathers masks 🎭, feathers, samba drums, confetti, costumes and dancing emoji for the most colorful party of the year.",
+  "emojis": [
+    "🎭",
+    "🥸",
+    "🤡",
+    "👹",
+    "👺",
+    "🦸",
+    "🧚",
+    "👸",
+    "👑",
+    "🎩",
+    "🦄",
+    "💄",
+    "💎",
+    "👗",
+    "🪶",
+    "🦚",
+    "🦜",
+    "🌈",
+    "✨",
+    "🌟",
+    "💜",
+    "💚",
+    "💛",
+    "🌺",
+    "🍍",
+    "🍹",
+    "🪘",
+    "🥁",
+    "🪇",
+    "🎺",
+    "🎷",
+    "🪊",
+    "🎶",
+    "💃",
+    "🕺",
+    "👯",
+    "🪩",
+    "🔊",
+    "🎊",
+    "🎉",
+    "🎈",
+    "🥳",
+    "🎆",
+    "🤹",
+    "🎪",
+    "🎠",
+    "🎫",
+    "🥂",
+    "🙌",
+    "🤩",
+    "🇧🇷",
+    "🇮🇹",
+    "🇹🇹",
+    "🇨🇴",
+    "🇧🇴",
+    "🇺🇾",
+    "🇪🇸",
+    "🇩🇪",
+    "🇫🇷",
+    "🇧🇪",
+    "🇺🇸",
+    "🇳🇱"
+  ],
+  "sections": [
+    {
+      "title": "Masks & Costumes",
+      "emojis": [
+        "🎭",
+        "🥸",
+        "🤡",
+        "👹",
+        "👺",
+        "🦸",
+        "🧚",
+        "👸",
+        "👑",
+        "🎩",
+        "🦄",
+        "💄",
+        "💎",
+        "👗"
+      ]
+    },
+    {
+      "title": "Feathers & Colors",
+      "emojis": [
+        "🪶",
+        "🦚",
+        "🦜",
+        "🌈",
+        "✨",
+        "🌟",
+        "💜",
+        "💚",
+        "💛",
+        "🌺",
+        "🍍",
+        "🍹"
+      ]
+    },
+    {
+      "title": "Samba & Music",
+      "emojis": [
+        "🪘",
+        "🥁",
+        "🪇",
+        "🎺",
+        "🎷",
+        "🪊",
+        "🎶",
+        "💃",
+        "🕺",
+        "👯",
+        "🪩",
+        "🔊"
+      ]
+    },
+    {
+      "title": "Parade & Party",
+      "emojis": [
+        "🎊",
+        "🎉",
+        "🎈",
+        "🥳",
+        "🎆",
+        "🤹",
+        "🎪",
+        "🎠",
+        "🎫",
+        "🥂",
+        "🙌",
+        "🤩"
+      ]
+    },
+    {
+      "title": "Around the World",
+      "emojis": [
+        "🇧🇷",
+        "🇮🇹",
+        "🇹🇹",
+        "🇨🇴",
+        "🇧🇴",
+        "🇺🇾",
+        "🇪🇸",
+        "🇩🇪",
+        "🇫🇷",
+        "🇧🇪",
+        "🇺🇸",
+        "🇳🇱"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎭🪶✨",
+      "title": "Happy Carnival"
+    },
+    {
+      "text": "🪘💃🎶🪇",
+      "title": "Samba time"
+    },
+    {
+      "text": "🎊🎭🎉🎊",
+      "title": "Let the party begin"
+    },
+    {
+      "text": "💜💚💛🎭",
+      "title": "Mardi Gras"
+    },
+    {
+      "text": "✧🪶˚₊‧🎭‧₊˚🪶✧",
+      "title": "Masquerade aesthetic"
+    },
+    {
+      "text": "🇧🇷🪘🪶💃",
+      "title": "Rio Carnival"
+    },
+    {
+      "text": "🇮🇹🎭💎👑",
+      "title": "Venice Carnival"
+    },
+    {
+      "text": "🕺💃🪩✨",
+      "title": "Dance all night"
+    },
+    {
+      "text": "🤡🎈🤹🎪",
+      "title": "Costume fun"
+    },
+    {
+      "text": "🎺🎷🥁🎶",
+      "title": "Street band"
+    }
+  ],
+  "url": "https://emojiset.com/collection/carnival-emoji"
+}

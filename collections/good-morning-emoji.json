@@ -1,0 +1,217 @@
+{
+  "slug": "good-morning-emoji",
+  "name": "Good Morning",
+  "group": "life",
+  "cover": "☀️",
+  "description": "Start someone's day with a bright hello. These good morning emoji bring together the rising sun 🌅, coffee and tea, fresh flowers, smiling faces, singing birds and breakfast favorites. They are perfect for daily messages to family groups, partners, friends and coworkers.",
+  "emojis": [
+    "☀️",
+    "🌞",
+    "🌅",
+    "🌄",
+    "🌤️",
+    "⛅",
+    "🌈",
+    "🏞️",
+    "🌇",
+    "✨",
+    "🔆",
+    "🌻",
+    "☕",
+    "🍵",
+    "🫖",
+    "🧋",
+    "🥛",
+    "🧃",
+    "🫘",
+    "🍯",
+    "🫗",
+    "🥐",
+    "🍳",
+    "🥞",
+    "🧇",
+    "🥯",
+    "🍞",
+    "🥓",
+    "🥚",
+    "🧈",
+    "🥣",
+    "🍓",
+    "🍌",
+    "🍊",
+    "🥑",
+    "🫓",
+    "🍩",
+    "🌷",
+    "🌹",
+    "🌸",
+    "🌼",
+    "🌺",
+    "💐",
+    "🪻",
+    "🌿",
+    "🍃",
+    "🐦",
+    "🐓",
+    "🐤",
+    "🐣",
+    "🕊️",
+    "🦋",
+    "🐝",
+    "😊",
+    "😃",
+    "😄",
+    "🥰",
+    "😘",
+    "🤗",
+    "🥱",
+    "😌",
+    "🙋",
+    "👋",
+    "💕",
+    "💛",
+    "❤️",
+    "🙏",
+    "⏰",
+    "🛏️",
+    "🚿",
+    "🧘"
+  ],
+  "sections": [
+    {
+      "title": "Sunrise & Sky",
+      "emojis": [
+        "☀️",
+        "🌞",
+        "🌅",
+        "🌄",
+        "🌤️",
+        "⛅",
+        "🌈",
+        "🏞️",
+        "🌇",
+        "✨",
+        "🔆",
+        "🌻"
+      ]
+    },
+    {
+      "title": "Coffee & Tea",
+      "emojis": [
+        "☕",
+        "🍵",
+        "🫖",
+        "🧋",
+        "🥛",
+        "🧃",
+        "🫘",
+        "🍯",
+        "🫗"
+      ]
+    },
+    {
+      "title": "Breakfast",
+      "emojis": [
+        "🥐",
+        "🍳",
+        "🥞",
+        "🧇",
+        "🥯",
+        "🍞",
+        "🥓",
+        "🥚",
+        "🧈",
+        "🥣",
+        "🍓",
+        "🍌",
+        "🍊",
+        "🥑",
+        "🫓",
+        "🍩"
+      ]
+    },
+    {
+      "title": "Flowers & Birds",
+      "emojis": [
+        "🌷",
+        "🌹",
+        "🌸",
+        "🌼",
+        "🌺",
+        "💐",
+        "🪻",
+        "🌿",
+        "🍃",
+        "🐦",
+        "🐓",
+        "🐤",
+        "🐣",
+        "🕊️",
+        "🦋",
+        "🐝"
+      ]
+    },
+    {
+      "title": "Morning Smiles",
+      "emojis": [
+        "😊",
+        "😃",
+        "😄",
+        "🥰",
+        "😘",
+        "🤗",
+        "🥱",
+        "😌",
+        "🙋",
+        "👋",
+        "💕",
+        "💛",
+        "❤️",
+        "🙏",
+        "⏰",
+        "🛏️",
+        "🚿",
+        "🧘"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "☀️☕😊",
+      "title": "Good morning"
+    },
+    {
+      "text": "🌅💕😘",
+      "title": "Morning, love"
+    },
+    {
+      "text": "🌞🌻✨",
+      "title": "Have a sunny day"
+    },
+    {
+      "text": "☕🥐😋",
+      "title": "Breakfast time"
+    },
+    {
+      "text": "🌸🙏☀️",
+      "title": "Blessed morning"
+    },
+    {
+      "text": "⏰🥱☕",
+      "title": "Need coffee"
+    },
+    {
+      "text": "🐦🎶🌷",
+      "title": "Rise and shine"
+    },
+    {
+      "text": "˚₊‧☁️🌤️🍵‧₊˚",
+      "title": "Slow morning"
+    },
+    {
+      "text": "👋😃💛",
+      "title": "Morning, everyone"
+    }
+  ],
+  "url": "https://emojiset.com/collection/good-morning-emoji"
+}

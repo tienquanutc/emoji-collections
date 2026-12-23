@@ -1,0 +1,237 @@
+{
+  "slug": "eid-al-adha-emoji",
+  "name": "Eid al-Adha",
+  "group": "regional",
+  "cover": "🐑",
+  "description": "Eid al-Adha, the Festival of Sacrifice, begins on the 10th of Dhul Hijjah, right after the Day of Arafah during the Hajj pilgrimage. Families gather for Eid prayers at the mosque, share the meat of a sacrificed sheep, goat or cow with neighbours and those in need, and send Eid Mubarak wishes decorated with emoji like these.",
+  "emojis": [
+    "🌙",
+    "☪️",
+    "⭐",
+    "🌟",
+    "✨",
+    "💫",
+    "🎉",
+    "🎈",
+    "🎁",
+    "💌",
+    "💚",
+    "🤍",
+    "🏮",
+    "🪔",
+    "🕌",
+    "🕋",
+    "🤲",
+    "🙏",
+    "📿",
+    "📖",
+    "🧎",
+    "🧎‍♂️",
+    "🧎‍♀️",
+    "🛐",
+    "🧕",
+    "👳‍♂️",
+    "✈️",
+    "🧳",
+    "🏜️",
+    "⛰️",
+    "🐑",
+    "🐏",
+    "🐐",
+    "🐄",
+    "🐂",
+    "🐃",
+    "🐪",
+    "🐫",
+    "🍖",
+    "🥩",
+    "🍗",
+    "🍢",
+    "🔥",
+    "🍚",
+    "🍛",
+    "🥘",
+    "🫓",
+    "🥙",
+    "🧆",
+    "🥗",
+    "🫒",
+    "🍯",
+    "🍮",
+    "🍰",
+    "🧁",
+    "🍬",
+    "🍫",
+    "☕",
+    "🫖",
+    "🍵",
+    "🥛",
+    "👨‍👩‍👧‍👦",
+    "🫂",
+    "🤝",
+    "🤗",
+    "👐",
+    "💝",
+    "🧒",
+    "👵",
+    "👴",
+    "🏡",
+    "🥰",
+    "😊",
+    "👗",
+    "🥻",
+    "🪙",
+    "💵"
+  ],
+  "sections": [
+    {
+      "title": "Eid Greetings",
+      "emojis": [
+        "🌙",
+        "☪️",
+        "⭐",
+        "🌟",
+        "✨",
+        "💫",
+        "🎉",
+        "🎈",
+        "🎁",
+        "💌",
+        "💚",
+        "🤍",
+        "🏮",
+        "🪔"
+      ]
+    },
+    {
+      "title": "Prayer & Hajj",
+      "emojis": [
+        "🕌",
+        "🕋",
+        "🤲",
+        "🙏",
+        "📿",
+        "📖",
+        "🧎",
+        "🧎‍♂️",
+        "🧎‍♀️",
+        "🛐",
+        "🧕",
+        "👳‍♂️",
+        "✈️",
+        "🧳",
+        "🏜️",
+        "⛰️"
+      ]
+    },
+    {
+      "title": "Sacrifice Animals",
+      "emojis": [
+        "🐑",
+        "🐏",
+        "🐐",
+        "🐄",
+        "🐂",
+        "🐃",
+        "🐪",
+        "🐫"
+      ]
+    },
+    {
+      "title": "Eid Feast",
+      "emojis": [
+        "🍖",
+        "🥩",
+        "🍗",
+        "🍢",
+        "🔥",
+        "🍚",
+        "🍛",
+        "🥘",
+        "🫓",
+        "🥙",
+        "🧆",
+        "🥗",
+        "🫒",
+        "🍯",
+        "🍮",
+        "🍰",
+        "🧁",
+        "🍬",
+        "🍫",
+        "☕",
+        "🫖",
+        "🍵",
+        "🥛"
+      ]
+    },
+    {
+      "title": "Family & Sharing",
+      "emojis": [
+        "👨‍👩‍👧‍👦",
+        "🫂",
+        "🤝",
+        "🤗",
+        "👐",
+        "💝",
+        "🧒",
+        "👵",
+        "👴",
+        "🏡",
+        "🥰",
+        "😊",
+        "👗",
+        "🥻",
+        "🪙",
+        "💵"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🐑🕌🌙",
+      "title": "Eid Mubarak"
+    },
+    {
+      "text": "🌙✨🕌✨",
+      "title": "Eid al-Adha Mubarak"
+    },
+    {
+      "text": "🕋🤲",
+      "title": "Hajj Mabrur"
+    },
+    {
+      "text": "🍖🍚🥘",
+      "title": "Eid Feast"
+    },
+    {
+      "text": "🤲📿🌙",
+      "title": "Dua & Blessings"
+    },
+    {
+      "text": "🎁💚👨‍👩‍👧‍👦",
+      "title": "Family Eid"
+    },
+    {
+      "text": "☪️⭐🐑",
+      "title": "Blessed Sacrifice"
+    },
+    {
+      "text": "🌙˚₊‧🕌‧₊˚✨",
+      "title": "Eid Aesthetic"
+    },
+    {
+      "text": "🐐🐑🐪",
+      "title": "Qurbani"
+    },
+    {
+      "text": "🤝💝🍖",
+      "title": "Sharing Is Caring"
+    },
+    {
+      "text": "🕋✈️🧳",
+      "title": "Hajj Journey"
+    }
+  ],
+  "url": "https://emojiset.com/collection/eid-al-adha-emoji"
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "good-luck-emoji",
+  "name": "Good Luck",
+  "group": "life",
+  "cover": "🍀",
+  "description": "Wish someone luck before an exam, interview, match or big day. These good luck emoji include the four leaf clover 🍀, crossed fingers, flexed biceps, shining stars, books and pencils. They work for students, job seekers, athletes and anyone about to try something new.",
+  "emojis": [
+    "🍀",
+    "☘️",
+    "🧿",
+    "🪬",
+    "🐞",
+    "🌈",
+    "🎋",
+    "🎍",
+    "🐷",
+    "🐈‍⬛",
+    "🎲",
+    "🎰",
+    "🔮",
+    "🌠",
+    "🪄",
+    "🦄",
+    "🐉",
+    "🧧",
+    "🤞",
+    "🙏",
+    "🫰",
+    "🤲",
+    "🥺",
+    "😬",
+    "😅",
+    "🫣",
+    "😤",
+    "🤗",
+    "💪",
+    "🔥",
+    "👊",
+    "✊",
+    "👍",
+    "🙌",
+    "👏",
+    "🫡",
+    "😎",
+    "🚀",
+    "🎯",
+    "🏁",
+    "⚡",
+    "💯",
+    "📚",
+    "📖",
+    "📝",
+    "✏️",
+    "🖊️",
+    "🎓",
+    "🧑‍🎓",
+    "🏫",
+    "🧠",
+    "💼",
+    "👔",
+    "📈",
+    "⏰",
+    "🗓️",
+    "💻",
+    "🧮",
+    "✨",
+    "🌟",
+    "⭐",
+    "💫",
+    "🏆",
+    "🥇",
+    "🎖️",
+    "🏅",
+    "🎉",
+    "🥳",
+    "👑",
+    "💎"
+  ],
+  "sections": [
+    {
+      "title": "Lucky Charms",
+      "emojis": [
+        "🍀",
+        "☘️",
+        "🧿",
+        "🪬",
+        "🐞",
+        "🌈",
+        "🎋",
+        "🎍",
+        "🐷",
+        "🐈‍⬛",
+        "🎲",
+        "🎰",
+        "🔮",
+        "🌠",
+        "🪄",
+        "🦄",
+        "🐉",
+        "🧧"
+      ]
+    },
+    {
+      "title": "Fingers Crossed",
+      "emojis": [
+        "🤞",
+        "🙏",
+        "🫰",
+        "🤲",
+        "🥺",
+        "😬",
+        "😅",
+        "🫣",
+        "😤",
+        "🤗"
+      ]
+    },
+    {
+      "title": "You Got This",
+      "emojis": [
+        "💪",
+        "🔥",
+        "👊",
+        "✊",
+        "👍",
+        "🙌",
+        "👏",
+        "🫡",
+        "😎",
+        "🚀",
+        "🎯",
+        "🏁",
+        "⚡",
+        "💯"
+      ]
+    },
+    {
+      "title": "Exams & Interviews",
+      "emojis": [
+        "📚",
+        "📖",
+        "📝",
+        "✏️",
+        "🖊️",
+        "🎓",
+        "🧑‍🎓",
+        "🏫",
+        "🧠",
+        "💼",
+        "👔",
+        "📈",
+        "⏰",
+        "🗓️",
+        "💻",
+        "🧮"
+      ]
+    },
+    {
+      "title": "Stars & Wins",
+      "emojis": [
+        "✨",
+        "🌟",
+        "⭐",
+        "💫",
+        "🏆",
+        "🥇",
+        "🎖️",
+        "🏅",
+        "🎉",
+        "🥳",
+        "👑",
+        "💎"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🍀🤞",
+      "title": "Good luck"
+    },
+    {
+      "text": "💪🔥✨",
+      "title": "You got this"
+    },
+    {
+      "text": "📚✏️🍀",
+      "title": "Good luck on your exam"
+    },
+    {
+      "text": "🎓🌟🥇",
+      "title": "Top marks"
+    },
+    {
+      "text": "💼👔🤞",
+      "title": "Good luck at the interview"
+    },
+    {
+      "text": "🏆⚽🔥",
+      "title": "Win the match"
+    },
+    {
+      "text": "🙏🍀✨",
+      "title": "Praying for you"
+    },
+    {
+      "text": "⋆˚🌠🍀˚⋆",
+      "title": "Lucky star"
+    },
+    {
+      "text": "🚀🎯💯",
+      "title": "Nail it"
+    }
+  ],
+  "url": "https://emojiset.com/collection/good-luck-emoji"
+}

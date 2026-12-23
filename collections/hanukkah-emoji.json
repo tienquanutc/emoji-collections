@@ -1,0 +1,213 @@
+{
+  "slug": "hanukkah-emoji",
+  "name": "Hanukkah",
+  "group": "regional",
+  "cover": "🕎",
+  "description": "Hanukkah, the Jewish Festival of Lights, lasts eight nights starting on the 25th of Kislev, usually in late November or December. Families light one more candle on the menorah each evening, eat fried latkes and doughnuts and play dreidel, and these emoji bring that glow to your messages.",
+  "emojis": [
+    "🕎",
+    "🕯️",
+    "🔥",
+    "✨",
+    "🌟",
+    "⭐",
+    "🌠",
+    "💫",
+    "🌃",
+    "🌌",
+    "🌙",
+    "💡",
+    "✡️",
+    "🔯",
+    "🕍",
+    "📜",
+    "📖",
+    "🙏",
+    "🇮🇱",
+    "💙",
+    "🤍",
+    "🔷",
+    "🔹",
+    "❄️",
+    "🍩",
+    "🥔",
+    "🥞",
+    "🍳",
+    "🫒",
+    "🧀",
+    "🥛",
+    "🍎",
+    "🍞",
+    "🍲",
+    "🍪",
+    "🍫",
+    "🍬",
+    "🧁",
+    "🍷",
+    "🍽️",
+    "🎲",
+    "🪙",
+    "💰",
+    "🎁",
+    "🎀",
+    "🎉",
+    "🎊",
+    "🎈",
+    "🧸",
+    "🎵",
+    "🎶",
+    "🎸",
+    "👪",
+    "👨‍👩‍👧‍👦",
+    "🫂",
+    "👴",
+    "👵",
+    "🧒",
+    "👶",
+    "🏡",
+    "🪟",
+    "🛋️",
+    "❤️",
+    "🥰",
+    "🤗"
+  ],
+  "sections": [
+    {
+      "title": "Lights & Candles",
+      "emojis": [
+        "🕎",
+        "🕯️",
+        "🔥",
+        "✨",
+        "🌟",
+        "⭐",
+        "🌠",
+        "💫",
+        "🌃",
+        "🌌",
+        "🌙",
+        "💡"
+      ]
+    },
+    {
+      "title": "Symbols & Faith",
+      "emojis": [
+        "✡️",
+        "🔯",
+        "🕍",
+        "📜",
+        "📖",
+        "🙏",
+        "🇮🇱",
+        "💙",
+        "🤍",
+        "🔷",
+        "🔹",
+        "❄️"
+      ]
+    },
+    {
+      "title": "Festive Food",
+      "emojis": [
+        "🍩",
+        "🥔",
+        "🥞",
+        "🍳",
+        "🫒",
+        "🧀",
+        "🥛",
+        "🍎",
+        "🍞",
+        "🍲",
+        "🍪",
+        "🍫",
+        "🍬",
+        "🧁",
+        "🍷",
+        "🍽️"
+      ]
+    },
+    {
+      "title": "Games & Gifts",
+      "emojis": [
+        "🎲",
+        "🪙",
+        "💰",
+        "🎁",
+        "🎀",
+        "🎉",
+        "🎊",
+        "🎈",
+        "🧸",
+        "🎵",
+        "🎶",
+        "🎸"
+      ]
+    },
+    {
+      "title": "Family & Home",
+      "emojis": [
+        "👪",
+        "👨‍👩‍👧‍👦",
+        "🫂",
+        "👴",
+        "👵",
+        "🧒",
+        "👶",
+        "🏡",
+        "🪟",
+        "🛋️",
+        "❤️",
+        "🥰",
+        "🤗"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🕎✨💙",
+      "title": "Happy Hanukkah"
+    },
+    {
+      "text": "🕯️🕯️🕯️🔥",
+      "title": "Light the candles"
+    },
+    {
+      "text": "✡️💙🤍",
+      "title": "Blue & white"
+    },
+    {
+      "text": "🍩🥔🍳",
+      "title": "Latkes & sufganiyot"
+    },
+    {
+      "text": "🪙🍫🎲",
+      "title": "Gelt & games"
+    },
+    {
+      "text": "🕎🌃✨",
+      "title": "Eight nights"
+    },
+    {
+      "text": "👨‍👩‍👧‍👦🕎❤️",
+      "title": "Family time"
+    },
+    {
+      "text": "🎁💙🎁",
+      "title": "Hanukkah gifts"
+    },
+    {
+      "text": "💙˚₊‧🕎‧₊˚💙",
+      "title": "Festival of Lights"
+    },
+    {
+      "text": "🕎🙏✡️",
+      "title": "Blessings"
+    },
+    {
+      "text": "🍩🍪🍫",
+      "title": "Sweet treats"
+    }
+  ],
+  "url": "https://emojiset.com/collection/hanukkah-emoji"
+}

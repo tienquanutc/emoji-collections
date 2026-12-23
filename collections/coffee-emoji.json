@@ -1,0 +1,217 @@
+{
+  "slug": "coffee-emoji",
+  "name": "Coffee",
+  "group": "lifestyle",
+  "cover": "☕",
+  "description": "Coffee emoji for every cup and every café: ☕ hot coffee, 🍵 tea, 🧋 bubble tea, 🥐 croissants, 🍰 cake and cozy morning vibes. Copy them in one click to invite a friend for coffee, show off your latte of the day or share that slow, happy morning feeling.",
+  "emojis": [
+    "☕",
+    "🍵",
+    "🫖",
+    "🧋",
+    "🥛",
+    "🥤",
+    "🧉",
+    "🫘",
+    "🧊",
+    "🍋",
+    "🫗",
+    "🍶",
+    "🥐",
+    "🥯",
+    "🍞",
+    "🥖",
+    "🧇",
+    "🥞",
+    "🍰",
+    "🧁",
+    "🍩",
+    "🍪",
+    "🥧",
+    "🍮",
+    "🍡",
+    "🍫",
+    "🍨",
+    "🍳",
+    "🥓",
+    "🥚",
+    "🥑",
+    "🥪",
+    "🧈",
+    "🧀",
+    "🍯",
+    "🥣",
+    "🍓",
+    "🫐",
+    "🍌",
+    "🪑",
+    "🛋️",
+    "🪟",
+    "📖",
+    "📚",
+    "💻",
+    "🎧",
+    "🎶",
+    "🕯️",
+    "🪴",
+    "🌧️",
+    "🍂",
+    "🧣",
+    "🧸",
+    "🤎",
+    "✨",
+    "🌅",
+    "☀️",
+    "🌞",
+    "⏰",
+    "😴",
+    "🥱",
+    "😌",
+    "😊",
+    "😋",
+    "🤤",
+    "🥰",
+    "😍",
+    "💪",
+    "⚡"
+  ],
+  "sections": [
+    {
+      "title": "Coffee & Tea",
+      "emojis": [
+        "☕",
+        "🍵",
+        "🫖",
+        "🧋",
+        "🥛",
+        "🥤",
+        "🧉",
+        "🫘",
+        "🧊",
+        "🍋",
+        "🫗",
+        "🍶"
+      ]
+    },
+    {
+      "title": "Pastries & Cakes",
+      "emojis": [
+        "🥐",
+        "🥯",
+        "🍞",
+        "🥖",
+        "🧇",
+        "🥞",
+        "🍰",
+        "🧁",
+        "🍩",
+        "🍪",
+        "🥧",
+        "🍮",
+        "🍡",
+        "🍫",
+        "🍨"
+      ]
+    },
+    {
+      "title": "Breakfast",
+      "emojis": [
+        "🍳",
+        "🥓",
+        "🥚",
+        "🥑",
+        "🥪",
+        "🧈",
+        "🧀",
+        "🍯",
+        "🥣",
+        "🍓",
+        "🫐",
+        "🍌"
+      ]
+    },
+    {
+      "title": "Cozy Café Vibes",
+      "emojis": [
+        "🪑",
+        "🛋️",
+        "🪟",
+        "📖",
+        "📚",
+        "💻",
+        "🎧",
+        "🎶",
+        "🕯️",
+        "🪴",
+        "🌧️",
+        "🍂",
+        "🧣",
+        "🧸",
+        "🤎",
+        "✨"
+      ]
+    },
+    {
+      "title": "Morning Mood",
+      "emojis": [
+        "🌅",
+        "☀️",
+        "🌞",
+        "⏰",
+        "😴",
+        "🥱",
+        "😌",
+        "😊",
+        "😋",
+        "🤤",
+        "🥰",
+        "😍",
+        "💪",
+        "⚡"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "☕🥐✨",
+      "title": "Coffee & croissant"
+    },
+    {
+      "text": "☕📖🌧️",
+      "title": "Rainy day café"
+    },
+    {
+      "text": "🧋🧋💕",
+      "title": "Boba date"
+    },
+    {
+      "text": "🌅☕😌",
+      "title": "Morning coffee"
+    },
+    {
+      "text": "😴☕⚡",
+      "title": "But first, coffee"
+    },
+    {
+      "text": "🤎˚₊‧☕‧₊˚🤎",
+      "title": "Coffee aesthetic"
+    },
+    {
+      "text": "🍵🫖🍰",
+      "title": "Tea time"
+    },
+    {
+      "text": "☕💻🎧",
+      "title": "Café work session"
+    },
+    {
+      "text": "🍰☕🧁",
+      "title": "Coffee & cake"
+    },
+    {
+      "text": "🍂☕🧣",
+      "title": "Cozy fall coffee"
+    }
+  ],
+  "url": "https://emojiset.com/collection/coffee-emoji"
+}

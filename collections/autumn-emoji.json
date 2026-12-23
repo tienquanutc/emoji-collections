@@ -1,0 +1,191 @@
+{
+  "slug": "autumn-emoji",
+  "name": "Autumn",
+  "group": "seasons",
+  "cover": "🍂",
+  "description": "Autumn emoji, or fall emoji, bring in the cozy season: falling leaves, maple leaves, pumpkins, chestnuts, mushrooms, scarves, hot drinks and rainy days. They suit sweater weather posts, harvest time, back-to-school vibes and every golden walk in the park.",
+  "emojis": [
+    "🍂",
+    "🍁",
+    "🍃",
+    "🌳",
+    "🌲",
+    "🪵",
+    "🌾",
+    "🪶",
+    "🌰",
+    "🍄",
+    "🦔",
+    "🐿️",
+    "🦊",
+    "🦉",
+    "🦌",
+    "🐻",
+    "🐺",
+    "🐌",
+    "🎃",
+    "🥧",
+    "🍎",
+    "🍏",
+    "🍐",
+    "🍇",
+    "🌽",
+    "🍠",
+    "🥮",
+    "🍯",
+    "🥐",
+    "🍞",
+    "🍲",
+    "☕",
+    "🍵",
+    "🫖",
+    "🧣",
+    "🧥",
+    "🧤",
+    "🥾",
+    "🕯️",
+    "📚",
+    "🛋️",
+    "🧸",
+    "🧶",
+    "🍷",
+    "🌧️",
+    "☔",
+    "🌂",
+    "🌫️",
+    "🌬️",
+    "☁️",
+    "🌦️",
+    "🧡",
+    "🤎",
+    "💛",
+    "🟠",
+    "🟤"
+  ],
+  "sections": [
+    {
+      "title": "Falling Leaves",
+      "emojis": [
+        "🍂",
+        "🍁",
+        "🍃",
+        "🌳",
+        "🌲",
+        "🪵",
+        "🌾",
+        "🪶",
+        "🌰",
+        "🍄"
+      ]
+    },
+    {
+      "title": "Forest Animals",
+      "emojis": [
+        "🦔",
+        "🐿️",
+        "🦊",
+        "🦉",
+        "🦌",
+        "🐻",
+        "🐺",
+        "🐌"
+      ]
+    },
+    {
+      "title": "Harvest Food",
+      "emojis": [
+        "🎃",
+        "🥧",
+        "🍎",
+        "🍏",
+        "🍐",
+        "🍇",
+        "🌽",
+        "🍠",
+        "🥮",
+        "🍯",
+        "🥐",
+        "🍞",
+        "🍲"
+      ]
+    },
+    {
+      "title": "Cozy Days",
+      "emojis": [
+        "☕",
+        "🍵",
+        "🫖",
+        "🧣",
+        "🧥",
+        "🧤",
+        "🥾",
+        "🕯️",
+        "📚",
+        "🛋️",
+        "🧸",
+        "🧶",
+        "🍷"
+      ]
+    },
+    {
+      "title": "Rain & Colors",
+      "emojis": [
+        "🌧️",
+        "☔",
+        "🌂",
+        "🌫️",
+        "🌬️",
+        "☁️",
+        "🌦️",
+        "🧡",
+        "🤎",
+        "💛",
+        "🟠",
+        "🟤"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🍂☕📖",
+      "title": "Cozy autumn"
+    },
+    {
+      "text": "🍁🍂🍃",
+      "title": "Falling leaves"
+    },
+    {
+      "text": "🎃🥧🍎",
+      "title": "Harvest time"
+    },
+    {
+      "text": "🌧️☔🫖",
+      "title": "Rainy day"
+    },
+    {
+      "text": "🍄🌰🦔",
+      "title": "Forest walk"
+    },
+    {
+      "text": "🧣🧤🍂",
+      "title": "Sweater weather"
+    },
+    {
+      "text": "˚₊‧🍁‧₊˚",
+      "title": "Fall aesthetic"
+    },
+    {
+      "text": "🤎🧡🍂💛",
+      "title": "Autumn colors"
+    },
+    {
+      "text": "🕯️📚🍵",
+      "title": "Reading season"
+    },
+    {
+      "text": "🍁🦊🍄🌲",
+      "title": "Woodland vibes"
+    }
+  ],
+  "url": "https://emojiset.com/collection/autumn-emoji"
+}

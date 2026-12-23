@@ -1,0 +1,185 @@
+{
+  "slug": "lantern-festival-emoji",
+  "name": "Lantern Festival",
+  "group": "regional",
+  "cover": "🏮",
+  "description": "The Lantern Festival falls on the 15th day of the lunar new year and closes the Chinese New Year season under the first full moon. These emoji bring together red lanterns 🏮, the bright moon, lantern riddles, sweet rice balls and fireworks for festive greetings.",
+  "emojis": [
+    "🏮",
+    "🕯️",
+    "✨",
+    "🌟",
+    "💫",
+    "💡",
+    "🧧",
+    "❤️",
+    "🌃",
+    "🌉",
+    "🌕",
+    "🌝",
+    "🎑",
+    "🌙",
+    "⭐",
+    "🌠",
+    "🌌",
+    "🐰",
+    "🐇",
+    "🍡",
+    "🥣",
+    "🍜",
+    "🥟",
+    "🥮",
+    "🥠",
+    "🍊",
+    "🍵",
+    "🫖",
+    "🥢",
+    "🤔",
+    "❓",
+    "❔",
+    "🧩",
+    "📜",
+    "💭",
+    "💬",
+    "😄",
+    "🎆",
+    "🎇",
+    "🧨",
+    "🐉",
+    "🐲",
+    "🦁",
+    "🪘",
+    "🥁",
+    "🎉",
+    "👪",
+    "🫂",
+    "🇨🇳",
+    "🇹🇼",
+    "🇻🇳",
+    "🇲🇾",
+    "🇸🇬"
+  ],
+  "sections": [
+    {
+      "title": "Lanterns & Lights",
+      "emojis": [
+        "🏮",
+        "🕯️",
+        "✨",
+        "🌟",
+        "💫",
+        "💡",
+        "🧧",
+        "❤️",
+        "🌃",
+        "🌉"
+      ]
+    },
+    {
+      "title": "Full Moon Night",
+      "emojis": [
+        "🌕",
+        "🌝",
+        "🎑",
+        "🌙",
+        "⭐",
+        "🌠",
+        "🌌",
+        "🐰",
+        "🐇"
+      ]
+    },
+    {
+      "title": "Rice Balls & Treats",
+      "emojis": [
+        "🍡",
+        "🥣",
+        "🍜",
+        "🥟",
+        "🥮",
+        "🥠",
+        "🍊",
+        "🍵",
+        "🫖",
+        "🥢"
+      ]
+    },
+    {
+      "title": "Lantern Riddles",
+      "emojis": [
+        "🤔",
+        "❓",
+        "❔",
+        "🧩",
+        "📜",
+        "💭",
+        "💬",
+        "😄"
+      ]
+    },
+    {
+      "title": "Fireworks & Joy",
+      "emojis": [
+        "🎆",
+        "🎇",
+        "🧨",
+        "🐉",
+        "🐲",
+        "🦁",
+        "🪘",
+        "🥁",
+        "🎉",
+        "👪",
+        "🫂",
+        "🇨🇳",
+        "🇹🇼",
+        "🇻🇳",
+        "🇲🇾",
+        "🇸🇬"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🏮🌕🏮",
+      "title": "Happy Lantern Festival"
+    },
+    {
+      "text": "🏮🏮🏮✨",
+      "title": "Red lanterns"
+    },
+    {
+      "text": "🌕✨👪❤️",
+      "title": "Family reunion"
+    },
+    {
+      "text": "🥣🍡🌝",
+      "title": "Sweet rice balls"
+    },
+    {
+      "text": "🏮🤔❓",
+      "title": "Guess the riddle"
+    },
+    {
+      "text": "🎆🏮🎇🌕🎆",
+      "title": "Lantern night"
+    },
+    {
+      "text": "˚₊‧🏮‧₊˚🌙⋆",
+      "title": "Lantern aesthetic"
+    },
+    {
+      "text": "🐉🪘🦁🧨",
+      "title": "Dragon & lion dance"
+    },
+    {
+      "text": "🧧🏮✨🌟",
+      "title": "Good fortune"
+    },
+    {
+      "text": "🌕❤️🏮🫂",
+      "title": "Together under the moon"
+    }
+  ],
+  "url": "https://emojiset.com/collection/lantern-festival-emoji"
+}

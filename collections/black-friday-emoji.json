@@ -1,0 +1,256 @@
+{
+  "slug": "black-friday-emoji",
+  "name": "Black Friday",
+  "group": "regional",
+  "cover": "🛒",
+  "description": "Black Friday falls on the day after US Thanksgiving in late November and kicks off the biggest shopping weekend of the year, followed by Cyber Monday. These emoji cover shopping bags, carts, price tags, cash, credit cards, laptops and delivery boxes for every deal you want to shout about.",
+  "emojis": [
+    "🛍️",
+    "🛒",
+    "🏷️",
+    "🏬",
+    "🏪",
+    "👜",
+    "👛",
+    "🎁",
+    "🧾",
+    "🔍",
+    "🎯",
+    "🈹",
+    "🆓",
+    "🆕",
+    "💯",
+    "📉",
+    "🔻",
+    "💰",
+    "💸",
+    "💳",
+    "💵",
+    "💶",
+    "💷",
+    "💴",
+    "🪙",
+    "💲",
+    "💱",
+    "🏧",
+    "🪎",
+    "🤑",
+    "💻",
+    "🖥️",
+    "📱",
+    "📲",
+    "🖱️",
+    "⌨️",
+    "🌐",
+    "🛜",
+    "📧",
+    "📨",
+    "🔗",
+    "🔔",
+    "📦",
+    "🚚",
+    "🚛",
+    "✈️",
+    "📫",
+    "📮",
+    "📤",
+    "📥",
+    "📍",
+    "🏡",
+    "✅",
+    "📺",
+    "🎧",
+    "🎮",
+    "⌚",
+    "📷",
+    "🔊",
+    "👚",
+    "👕",
+    "👖",
+    "👟",
+    "👠",
+    "💎",
+    "💄",
+    "🧸",
+    "🛋️",
+    "🖤",
+    "⬛",
+    "⚡",
+    "🔥",
+    "⏰",
+    "⏱️",
+    "⏳",
+    "🚀",
+    "📢",
+    "📣",
+    "🤩",
+    "🤯",
+    "🏃",
+    "✨",
+    "🎉",
+    "‼️"
+  ],
+  "sections": [
+    {
+      "title": "Shopping & Deals",
+      "emojis": [
+        "🛍️",
+        "🛒",
+        "🏷️",
+        "🏬",
+        "🏪",
+        "👜",
+        "👛",
+        "🎁",
+        "🧾",
+        "🔍",
+        "🎯",
+        "🈹",
+        "🆓",
+        "🆕",
+        "💯",
+        "📉",
+        "🔻"
+      ]
+    },
+    {
+      "title": "Money & Payment",
+      "emojis": [
+        "💰",
+        "💸",
+        "💳",
+        "💵",
+        "💶",
+        "💷",
+        "💴",
+        "🪙",
+        "💲",
+        "💱",
+        "🏧",
+        "🪎",
+        "🤑"
+      ]
+    },
+    {
+      "title": "Cyber Monday",
+      "emojis": [
+        "💻",
+        "🖥️",
+        "📱",
+        "📲",
+        "🖱️",
+        "⌨️",
+        "🌐",
+        "🛜",
+        "📧",
+        "📨",
+        "🔗",
+        "🔔"
+      ]
+    },
+    {
+      "title": "Delivery",
+      "emojis": [
+        "📦",
+        "🚚",
+        "🚛",
+        "✈️",
+        "📫",
+        "📮",
+        "📤",
+        "📥",
+        "📍",
+        "🏡",
+        "✅"
+      ]
+    },
+    {
+      "title": "Top Buys",
+      "emojis": [
+        "📺",
+        "🎧",
+        "🎮",
+        "⌚",
+        "📷",
+        "🔊",
+        "👚",
+        "👕",
+        "👖",
+        "👟",
+        "👠",
+        "💎",
+        "💄",
+        "🧸",
+        "🛋️"
+      ]
+    },
+    {
+      "title": "Sale Hype",
+      "emojis": [
+        "🖤",
+        "⬛",
+        "⚡",
+        "🔥",
+        "⏰",
+        "⏱️",
+        "⏳",
+        "🚀",
+        "📢",
+        "📣",
+        "🤩",
+        "🤯",
+        "🏃",
+        "✨",
+        "🎉",
+        "‼️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🖤🛍️🔥",
+      "title": "Black Friday"
+    },
+    {
+      "text": "🏷️🔥💯",
+      "title": "Hot deals"
+    },
+    {
+      "text": "💻🛒📦",
+      "title": "Cyber Monday"
+    },
+    {
+      "text": "⏰⚡🛒",
+      "title": "Flash sale"
+    },
+    {
+      "text": "💸💸🛍️",
+      "title": "Shopping spree"
+    },
+    {
+      "text": "📦🚚🏡",
+      "title": "On its way"
+    },
+    {
+      "text": "🤑💰🏷️",
+      "title": "Big savings"
+    },
+    {
+      "text": "📢🖤🏷️",
+      "title": "Sale alert"
+    },
+    {
+      "text": "🎁🛍️✨",
+      "title": "Holiday gifts"
+    },
+    {
+      "text": "💳🛒✅",
+      "title": "Order placed"
+    },
+    {
+      "text": "🛍️˚₊‧🖤‧₊˚🛍️",
+      "title": "Shopping haul"
+    }
+  ],
+  "url": "https://emojiset.com/collection/black-friday-emoji"
+}

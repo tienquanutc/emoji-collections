@@ -1,0 +1,241 @@
+{
+  "slug": "anniversary-emoji",
+  "name": "Anniversary",
+  "group": "life",
+  "cover": "🥂",
+  "description": "Whether it is your first month together or your fiftieth wedding anniversary, these emoji help you celebrate the milestone. Toast with champagne, send hearts and roses, mark the date on the calendar and show off the rings, the gifts and the romantic dinner.",
+  "emojis": [
+    "❤️",
+    "💕",
+    "💞",
+    "💖",
+    "💗",
+    "💓",
+    "💝",
+    "💘",
+    "❤️‍🔥",
+    "💟",
+    "🫶",
+    "💋",
+    "💌",
+    "😍",
+    "😘",
+    "🥰",
+    "💑",
+    "👩‍❤️‍👨",
+    "👨‍❤️‍👨",
+    "👩‍❤️‍👩",
+    "💏",
+    "👩‍❤️‍💋‍👨",
+    "👨‍❤️‍💋‍👨",
+    "👩‍❤️‍💋‍👩",
+    "👫",
+    "👬",
+    "👭",
+    "🫂",
+    "👴",
+    "👵",
+    "📅",
+    "🗓️",
+    "📆",
+    "⏳",
+    "🕰️",
+    "💍",
+    "💎",
+    "👑",
+    "🏆",
+    "1️⃣",
+    "🔟",
+    "💯",
+    "📸",
+    "🖼️",
+    "🌟",
+    "💐",
+    "🌹",
+    "🌷",
+    "🌻",
+    "🌸",
+    "🌺",
+    "🎁",
+    "🎀",
+    "🍫",
+    "🧸",
+    "👜",
+    "⌚",
+    "💄",
+    "✉️",
+    "🥂",
+    "🍾",
+    "🍷",
+    "🍽️",
+    "🕯️",
+    "🍝",
+    "🥩",
+    "🍣",
+    "🍓",
+    "🍰",
+    "🌃",
+    "🌙",
+    "✈️",
+    "🏖️",
+    "🏨",
+    "🎉",
+    "🎆",
+    "✨",
+    "🕺",
+    "💃"
+  ],
+  "sections": [
+    {
+      "title": "Love & Hearts",
+      "emojis": [
+        "❤️",
+        "💕",
+        "💞",
+        "💖",
+        "💗",
+        "💓",
+        "💝",
+        "💘",
+        "❤️‍🔥",
+        "💟",
+        "🫶",
+        "💋",
+        "💌",
+        "😍",
+        "😘",
+        "🥰"
+      ]
+    },
+    {
+      "title": "Couples",
+      "emojis": [
+        "💑",
+        "👩‍❤️‍👨",
+        "👨‍❤️‍👨",
+        "👩‍❤️‍👩",
+        "💏",
+        "👩‍❤️‍💋‍👨",
+        "👨‍❤️‍💋‍👨",
+        "👩‍❤️‍💋‍👩",
+        "👫",
+        "👬",
+        "👭",
+        "🫂",
+        "👴",
+        "👵"
+      ]
+    },
+    {
+      "title": "Milestones",
+      "emojis": [
+        "📅",
+        "🗓️",
+        "📆",
+        "⏳",
+        "🕰️",
+        "💍",
+        "💎",
+        "👑",
+        "🏆",
+        "1️⃣",
+        "🔟",
+        "💯",
+        "📸",
+        "🖼️",
+        "🌟"
+      ]
+    },
+    {
+      "title": "Flowers & Gifts",
+      "emojis": [
+        "💐",
+        "🌹",
+        "🌷",
+        "🌻",
+        "🌸",
+        "🌺",
+        "🎁",
+        "🎀",
+        "🍫",
+        "🧸",
+        "👜",
+        "⌚",
+        "💄",
+        "✉️"
+      ]
+    },
+    {
+      "title": "Date Night",
+      "emojis": [
+        "🥂",
+        "🍾",
+        "🍷",
+        "🍽️",
+        "🕯️",
+        "🍝",
+        "🥩",
+        "🍣",
+        "🍓",
+        "🍰",
+        "🌃",
+        "🌙",
+        "✈️",
+        "🏖️",
+        "🏨",
+        "🎉",
+        "🎆",
+        "✨",
+        "🕺",
+        "💃"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🥂💕✨",
+      "title": "Happy anniversary"
+    },
+    {
+      "text": "💍🗓️💞",
+      "title": "Another year together"
+    },
+    {
+      "text": "💑❤️‍🔥",
+      "title": "Still in love"
+    },
+    {
+      "text": "🌹🍫🎁",
+      "title": "Anniversary gift"
+    },
+    {
+      "text": "🍷🕯️🍝",
+      "title": "Date night"
+    },
+    {
+      "text": "🍾🥂🎉",
+      "title": "Cheers to us"
+    },
+    {
+      "text": "🤍˚₊‧💞‧₊˚🤍",
+      "title": "Forever us"
+    },
+    {
+      "text": "👴👵❤️",
+      "title": "Growing old together"
+    },
+    {
+      "text": "📸🖼️💗",
+      "title": "Our memories"
+    },
+    {
+      "text": "1️⃣💕🎉",
+      "title": "First anniversary"
+    },
+    {
+      "text": "💐💌😘",
+      "title": "Love you more"
+    }
+  ],
+  "url": "https://emojiset.com/collection/anniversary-emoji"
+}

@@ -1,0 +1,286 @@
+{
+  "slug": "aesthetic-emoji",
+  "name": "Aesthetic",
+  "group": "aesthetic",
+  "cover": "✨",
+  "description": "Aesthetic emojis are the soft, cute symbols people use to style bios, captions and notes: sparkles ✨, bows, pastel hearts, flowers, clouds, bubbles, butterflies, stars and the moon. This collection pairs them with ready-made combos that mix decorative Unicode like ˚₊‧ ✧ ⋆ ♡ for an instantly dreamy look.",
+  "emojis": [
+    "✨",
+    "⭐",
+    "🌟",
+    "💫",
+    "🌠",
+    "🌙",
+    "🌛",
+    "🌝",
+    "☁️",
+    "🌈",
+    "🪐",
+    "🌌",
+    "🫧",
+    "🎀",
+    "🧸",
+    "🩰",
+    "🪞",
+    "💄",
+    "💅",
+    "👛",
+    "👜",
+    "🫖",
+    "🕯️",
+    "💌",
+    "📷",
+    "🎧",
+    "🧺",
+    "🪩",
+    "👑",
+    "💍",
+    "🌸",
+    "🌷",
+    "🌺",
+    "🌼",
+    "💐",
+    "🪷",
+    "🪻",
+    "🌿",
+    "🍃",
+    "🍀",
+    "🌱",
+    "🍄",
+    "🦋",
+    "🐚",
+    "🦢",
+    "🕊️",
+    "🐰",
+    "🐱",
+    "🩷",
+    "🤍",
+    "🩵",
+    "💜",
+    "💗",
+    "💖",
+    "💕",
+    "💞",
+    "💓",
+    "💝",
+    "🫶",
+    "🩶",
+    "💟",
+    "🍓",
+    "🍒",
+    "🫐",
+    "🍰",
+    "🧁",
+    "🍡",
+    "🍥",
+    "🍮",
+    "🍨",
+    "🍦",
+    "🧋",
+    "🍵",
+    "☕",
+    "🥛",
+    "🍪",
+    "🍩",
+    "🍬",
+    "🍭",
+    "❄️",
+    "♥️",
+    "✴️",
+    "❇️",
+    "✳️",
+    "〰️",
+    "➰",
+    "🔹",
+    "🔸",
+    "▫️",
+    "◽",
+    "⚪",
+    "🔘",
+    "🪄",
+    "🔮",
+    "🎐",
+    "💠",
+    "🌀"
+  ],
+  "sections": [
+    {
+      "title": "Sparkles & Sky",
+      "emojis": [
+        "✨",
+        "⭐",
+        "🌟",
+        "💫",
+        "🌠",
+        "🌙",
+        "🌛",
+        "🌝",
+        "☁️",
+        "🌈",
+        "🪐",
+        "🌌",
+        "🫧"
+      ]
+    },
+    {
+      "title": "Bows & Cute Things",
+      "emojis": [
+        "🎀",
+        "🧸",
+        "🩰",
+        "🪞",
+        "💄",
+        "💅",
+        "👛",
+        "👜",
+        "🫖",
+        "🕯️",
+        "💌",
+        "📷",
+        "🎧",
+        "🧺",
+        "🪩",
+        "👑",
+        "💍"
+      ]
+    },
+    {
+      "title": "Flowers & Nature",
+      "emojis": [
+        "🌸",
+        "🌷",
+        "🌺",
+        "🌼",
+        "💐",
+        "🪷",
+        "🪻",
+        "🌿",
+        "🍃",
+        "🍀",
+        "🌱",
+        "🍄",
+        "🦋",
+        "🐚",
+        "🦢",
+        "🕊️",
+        "🐰",
+        "🐱"
+      ]
+    },
+    {
+      "title": "Pastel Hearts",
+      "emojis": [
+        "🩷",
+        "🤍",
+        "🩵",
+        "💜",
+        "💗",
+        "💖",
+        "💕",
+        "💞",
+        "💓",
+        "💝",
+        "🫶",
+        "🩶",
+        "💟"
+      ]
+    },
+    {
+      "title": "Sweet Treats",
+      "emojis": [
+        "🍓",
+        "🍒",
+        "🫐",
+        "🍰",
+        "🧁",
+        "🍡",
+        "🍥",
+        "🍮",
+        "🍨",
+        "🍦",
+        "🧋",
+        "🍵",
+        "☕",
+        "🥛",
+        "🍪",
+        "🍩",
+        "🍬",
+        "🍭"
+      ]
+    },
+    {
+      "title": "Cute Symbols",
+      "emojis": [
+        "❄️",
+        "♥️",
+        "✴️",
+        "❇️",
+        "✳️",
+        "〰️",
+        "➰",
+        "🔹",
+        "🔸",
+        "▫️",
+        "◽",
+        "⚪",
+        "🔘",
+        "🪄",
+        "🔮",
+        "🎐",
+        "💠",
+        "🌀"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "˚₊‧✧🎀✧‧₊˚",
+      "title": "Soft Bow"
+    },
+    {
+      "text": "⋆｡°✩🌙✩°｡⋆",
+      "title": "Dreamy Night"
+    },
+    {
+      "text": "୨୧🌸🫧🦋୨୧",
+      "title": "Fairy Garden"
+    },
+    {
+      "text": "♡₊˚🩷🧸🎀₊˚♡",
+      "title": "Pink Cutie"
+    },
+    {
+      "text": "✿🍓🍰🫖✿",
+      "title": "Tea Party"
+    },
+    {
+      "text": "☁️⋆🤍🕊️⋆☁️",
+      "title": "Soft as a Cloud"
+    },
+    {
+      "text": "⟡🐚🫧🩵⟡",
+      "title": "Ocean Vibes"
+    },
+    {
+      "text": "⭑🌷🌿🍃⭑",
+      "title": "Botanical"
+    },
+    {
+      "text": "♪🎧☕📖♪",
+      "title": "Cozy Day"
+    },
+    {
+      "text": "˖⁺‧₊🦋💜₊‧⁺˖",
+      "title": "Butterfly Dream"
+    },
+    {
+      "text": "❀🌼🧺☀️❀",
+      "title": "Picnic Day"
+    },
+    {
+      "text": "⊹🪐✨🌌⊹",
+      "title": "Stardust"
+    }
+  ],
+  "url": "https://emojiset.com/collection/aesthetic-emoji"
+}

@@ -1,0 +1,225 @@
+{
+  "slug": "euro-emoji",
+  "name": "Euro",
+  "group": "sports",
+  "cover": "⚽",
+  "description": "UEFA Euro emoji cover Europe's biggest football tournament: the ball, the trophy, goals, stadiums, fans and the flags of European nations. Euro 2028 is hosted by England, Scotland, Wales and the Republic of Ireland in June and July, so get ready to cheer from the stands or the pub.",
+  "emojis": [
+    "⚽",
+    "🏆",
+    "🥅",
+    "🏟️",
+    "👟",
+    "🧤",
+    "🟨",
+    "🟥",
+    "⏱️",
+    "🥇",
+    "⭐",
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+    "🇮🇪",
+    "🇬🇧",
+    "🦁",
+    "🐉",
+    "☘️",
+    "💂",
+    "🏰",
+    "🎡",
+    "🌧️",
+    "🇪🇺",
+    "🇪🇸",
+    "🇫🇷",
+    "🇩🇪",
+    "🇮🇹",
+    "🇵🇹",
+    "🇳🇱",
+    "🇧🇪",
+    "🇭🇷",
+    "🇨🇭",
+    "🇦🇹",
+    "🇩🇰",
+    "🇵🇱",
+    "🇹🇷",
+    "🇷🇸",
+    "🇨🇿",
+    "🇭🇺",
+    "🇺🇦",
+    "🇸🇰",
+    "🇸🇮",
+    "🇬🇷",
+    "🇷🇴",
+    "🇦🇱",
+    "🇬🇪",
+    "🇳🇴",
+    "🇸🇪",
+    "🇸🇨",
+    "📺",
+    "🍿",
+    "🍻",
+    "🍕",
+    "🌭",
+    "🎟️",
+    "📣",
+    "🥁",
+    "🎺",
+    "☕",
+    "😴",
+    "🙌",
+    "👏",
+    "🎉",
+    "🥳",
+    "😱",
+    "😭",
+    "🤯",
+    "😤",
+    "🙏",
+    "💪",
+    "🔥",
+    "🐐"
+  ],
+  "sections": [
+    {
+      "title": "Ball & Trophy",
+      "emojis": [
+        "⚽",
+        "🏆",
+        "🥅",
+        "🏟️",
+        "👟",
+        "🧤",
+        "🟨",
+        "🟥",
+        "⏱️",
+        "🥇",
+        "⭐"
+      ]
+    },
+    {
+      "title": "Host Nations",
+      "emojis": [
+        "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+        "🇮🇪",
+        "🇬🇧",
+        "🦁",
+        "🐉",
+        "☘️",
+        "💂",
+        "🏰",
+        "🎡",
+        "🌧️"
+      ]
+    },
+    {
+      "title": "European Flags",
+      "emojis": [
+        "🇪🇺",
+        "🇪🇸",
+        "🇫🇷",
+        "🇩🇪",
+        "🇮🇹",
+        "🇵🇹",
+        "🇳🇱",
+        "🇧🇪",
+        "🇭🇷",
+        "🇨🇭",
+        "🇦🇹",
+        "🇩🇰",
+        "🇵🇱",
+        "🇹🇷",
+        "🇷🇸",
+        "🇨🇿",
+        "🇭🇺",
+        "🇺🇦",
+        "🇸🇰",
+        "🇸🇮",
+        "🇬🇷",
+        "🇷🇴",
+        "🇦🇱",
+        "🇬🇪",
+        "🇳🇴",
+        "🇸🇪",
+        "🇸🇨"
+      ]
+    },
+    {
+      "title": "Match Day",
+      "emojis": [
+        "📺",
+        "🍿",
+        "🍻",
+        "🍕",
+        "🌭",
+        "🎟️",
+        "📣",
+        "🥁",
+        "🎺",
+        "☕",
+        "😴"
+      ]
+    },
+    {
+      "title": "Fan Reactions",
+      "emojis": [
+        "🙌",
+        "👏",
+        "🎉",
+        "🥳",
+        "😱",
+        "😭",
+        "🤯",
+        "😤",
+        "🙏",
+        "💪",
+        "🔥",
+        "🐐"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "⚽🥅🔥",
+      "title": "GOAL"
+    },
+    {
+      "text": "🏆🇪🇺✨",
+      "title": "Champions of Europe"
+    },
+    {
+      "text": "🏴󠁧󠁢󠁥󠁮󠁧󠁿🦁⚽",
+      "title": "Three Lions"
+    },
+    {
+      "text": "🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁷󠁬󠁳󠁿🇮🇪",
+      "title": "Home nations"
+    },
+    {
+      "text": "📺🍻⚽",
+      "title": "Pub match"
+    },
+    {
+      "text": "😴☕⚽",
+      "title": "Late-night match"
+    },
+    {
+      "text": "🟨🟥😱",
+      "title": "Red card"
+    },
+    {
+      "text": "😭🙏🥅",
+      "title": "Penalty shootout"
+    },
+    {
+      "text": "📣🥁🎺",
+      "title": "Stadium chants"
+    },
+    {
+      "text": "⚽🇪🇺💙💛",
+      "title": "European football"
+    }
+  ],
+  "url": "https://emojiset.com/collection/euro-emoji"
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "graduation-emoji",
+  "name": "Graduation",
+  "group": "holidays",
+  "cover": "🎓",
+  "description": "Graduation season runs mostly from May to June, when high school and college students toss their caps and celebrate years of hard work. This collection has every emoji you need for it: graduation caps, diplomas, students, schools, trophies, champagne and party poppers, plus a few icons for the bright future ahead.",
+  "emojis": [
+    "🎓",
+    "📜",
+    "🏫",
+    "🏛️",
+    "🧑‍🎓",
+    "👩‍🎓",
+    "👨‍🎓",
+    "🧑‍🏫",
+    "🎖️",
+    "🏅",
+    "🥇",
+    "🏆",
+    "🪪",
+    "🎉",
+    "🎊",
+    "🥳",
+    "🍾",
+    "🥂",
+    "🎈",
+    "🎁",
+    "💐",
+    "📸",
+    "🤳",
+    "👏",
+    "🙌",
+    "🎂",
+    "🎆",
+    "📚",
+    "📖",
+    "📝",
+    "✏️",
+    "📓",
+    "🗂️",
+    "💻",
+    "🧪",
+    "🔬",
+    "🧮",
+    "⏰",
+    "☕",
+    "😴",
+    "😅",
+    "🥲",
+    "🚀",
+    "🌟",
+    "✨",
+    "🎯",
+    "💼",
+    "🧑‍💼",
+    "🌍",
+    "✈️",
+    "🗺️",
+    "🧭",
+    "🔑",
+    "🚪",
+    "🌠",
+    "💡",
+    "🥹",
+    "😭",
+    "🤩",
+    "😎",
+    "🥰",
+    "🫶",
+    "🤗",
+    "💪",
+    "🫡",
+    "😊",
+    "💯",
+    "🔥",
+    "❤️"
+  ],
+  "sections": [
+    {
+      "title": "Cap & diploma",
+      "emojis": [
+        "🎓",
+        "📜",
+        "🏫",
+        "🏛️",
+        "🧑‍🎓",
+        "👩‍🎓",
+        "👨‍🎓",
+        "🧑‍🏫",
+        "🎖️",
+        "🏅",
+        "🥇",
+        "🏆",
+        "🪪"
+      ]
+    },
+    {
+      "title": "Celebration",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🥳",
+        "🍾",
+        "🥂",
+        "🎈",
+        "🎁",
+        "💐",
+        "📸",
+        "🤳",
+        "👏",
+        "🙌",
+        "🎂",
+        "🎆"
+      ]
+    },
+    {
+      "title": "Study memories",
+      "emojis": [
+        "📚",
+        "📖",
+        "📝",
+        "✏️",
+        "📓",
+        "🗂️",
+        "💻",
+        "🧪",
+        "🔬",
+        "🧮",
+        "⏰",
+        "☕",
+        "😴",
+        "😅",
+        "🥲"
+      ]
+    },
+    {
+      "title": "The future",
+      "emojis": [
+        "🚀",
+        "🌟",
+        "✨",
+        "🎯",
+        "💼",
+        "🧑‍💼",
+        "🌍",
+        "✈️",
+        "🗺️",
+        "🧭",
+        "🔑",
+        "🚪",
+        "🌠",
+        "💡"
+      ]
+    },
+    {
+      "title": "Proud feelings",
+      "emojis": [
+        "🥹",
+        "😭",
+        "🤩",
+        "😎",
+        "🥰",
+        "🫶",
+        "🤗",
+        "💪",
+        "🫡",
+        "😊",
+        "💯",
+        "🔥",
+        "❤️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎓🎉🥳",
+      "title": "Congrats, grad"
+    },
+    {
+      "text": "🎓📜✨",
+      "title": "Graduated!"
+    },
+    {
+      "text": "🧑‍🎓👏💐",
+      "title": "Proud of you"
+    },
+    {
+      "text": "🍾🥂🎊",
+      "title": "Grad party"
+    },
+    {
+      "text": "📚➡️🎓",
+      "title": "Hard work paid off"
+    },
+    {
+      "text": "🎓🚀🌟",
+      "title": "Bright future"
+    },
+    {
+      "text": "👩‍🎓👨‍🎓🫶📸",
+      "title": "Classmates forever"
+    },
+    {
+      "text": "🥹🎓💖",
+      "title": "Happy tears"
+    },
+    {
+      "text": "🎓💼🌍",
+      "title": "Next chapter"
+    },
+    {
+      "text": "˚₊‧🎓‧₊˚✧",
+      "title": "Grad aesthetic"
+    }
+  ],
+  "url": "https://emojiset.com/collection/graduation-emoji"
+}

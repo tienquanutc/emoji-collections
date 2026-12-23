@@ -1,0 +1,181 @@
+{
+  "slug": "crying-emoji",
+  "name": "Crying",
+  "group": "feelings",
+  "cover": "😭",
+  "description": "Loudly crying face 😭 is one of the most used emoji in the world, and it no longer means only sadness. This collection covers every kind of tears: sobbing, holding back tears 🥹, pleading eyes, quiet sadness and happy crying when something is too cute or too good.",
+  "emojis": [
+    "😭",
+    "😢",
+    "😿",
+    "🥲",
+    "😪",
+    "😥",
+    "😰",
+    "😩",
+    "😫",
+    "💧",
+    "💦",
+    "🌊",
+    "🥹",
+    "🥺",
+    "😣",
+    "😖",
+    "🫤",
+    "😬",
+    "🫠",
+    "😶",
+    "🫥",
+    "🤧",
+    "🙏",
+    "👉",
+    "👈",
+    "🫶",
+    "🤲",
+    "🐶",
+    "🐱",
+    "🐻",
+    "😔",
+    "😞",
+    "😟",
+    "🙁",
+    "☹️",
+    "😓",
+    "😕",
+    "🥀",
+    "💔",
+    "❤️‍🩹",
+    "🌧️",
+    "☔",
+    "🖤",
+    "🫂",
+    "😂",
+    "🥰",
+    "😍",
+    "💖",
+    "✨",
+    "💞",
+    "🎉"
+  ],
+  "sections": [
+    {
+      "title": "Loud Crying",
+      "emojis": [
+        "😭",
+        "😢",
+        "😿",
+        "🥲",
+        "😪",
+        "😥",
+        "😰",
+        "😩",
+        "😫",
+        "💧",
+        "💦",
+        "🌊"
+      ]
+    },
+    {
+      "title": "Holding Back Tears",
+      "emojis": [
+        "🥹",
+        "🥺",
+        "😣",
+        "😖",
+        "🫤",
+        "😬",
+        "🫠",
+        "😶",
+        "🫥",
+        "🤧"
+      ]
+    },
+    {
+      "title": "Pleading Eyes",
+      "emojis": [
+        "🥺",
+        "🙏",
+        "👉",
+        "👈",
+        "🫶",
+        "🤲",
+        "🐶",
+        "🐱",
+        "🐻"
+      ]
+    },
+    {
+      "title": "Sad & Hurt",
+      "emojis": [
+        "😔",
+        "😞",
+        "😟",
+        "🙁",
+        "☹️",
+        "😓",
+        "😕",
+        "🥀",
+        "💔",
+        "❤️‍🩹",
+        "🌧️",
+        "☔",
+        "🖤",
+        "🫂"
+      ]
+    },
+    {
+      "title": "Happy Tears",
+      "emojis": [
+        "🥹",
+        "😂",
+        "🥲",
+        "😭",
+        "🥰",
+        "😍",
+        "💖",
+        "✨",
+        "💞",
+        "🎉"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "😭😭😭",
+      "title": "Sobbing"
+    },
+    {
+      "text": "🥹🫶",
+      "title": "So touched"
+    },
+    {
+      "text": "🥺👉👈",
+      "title": "Please?"
+    },
+    {
+      "text": "😢💔",
+      "title": "Heartbroken"
+    },
+    {
+      "text": "😭🙏",
+      "title": "I'm begging"
+    },
+    {
+      "text": "🥲👍",
+      "title": "Smiling through it"
+    },
+    {
+      "text": "😭😍✨",
+      "title": "Too cute to handle"
+    },
+    {
+      "text": "🌧️😔🫂",
+      "title": "Need a hug"
+    },
+    {
+      "text": "˚‧₊💧🥺💧₊‧˚",
+      "title": "Soft tears"
+    }
+  ],
+  "url": "https://emojiset.com/collection/crying-emoji"
+}

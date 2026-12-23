@@ -1,0 +1,215 @@
+{
+  "slug": "congratulations-emoji",
+  "name": "Congratulations",
+  "group": "life",
+  "cover": "🎊",
+  "description": "A new job, a graduation, a big win or a personal best all deserve a proper cheer. This collection brings together confetti, party poppers, clapping hands, trophies, medals, thumbs up, stars and happy faces so you can celebrate someone's success in a single tap.",
+  "emojis": [
+    "🎉",
+    "🎊",
+    "🎈",
+    "🥳",
+    "🎆",
+    "🎇",
+    "✨",
+    "🎁",
+    "🎀",
+    "🥂",
+    "🍾",
+    "🍰",
+    "🪅",
+    "🪩",
+    "🕺",
+    "💃",
+    "👏",
+    "🙌",
+    "👍",
+    "👌",
+    "✌️",
+    "💪",
+    "✊",
+    "🤝",
+    "🫶",
+    "💯",
+    "✅",
+    "📣",
+    "🏆",
+    "🥇",
+    "🥈",
+    "🥉",
+    "🏅",
+    "🎖️",
+    "🏵️",
+    "👑",
+    "💎",
+    "🏁",
+    "🎯",
+    "🚀",
+    "🌟",
+    "⭐",
+    "💫",
+    "🤩",
+    "😎",
+    "😁",
+    "😄",
+    "😍",
+    "🥰",
+    "🤗",
+    "🥹",
+    "🫡",
+    "😺",
+    "🎓",
+    "📜",
+    "💼",
+    "📈",
+    "🏡",
+    "🔑",
+    "💍",
+    "👶",
+    "🚗",
+    "✈️",
+    "🎂",
+    "㊗️",
+    "🍀"
+  ],
+  "sections": [
+    {
+      "title": "Party & Confetti",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🎈",
+        "🥳",
+        "🎆",
+        "🎇",
+        "✨",
+        "🎁",
+        "🎀",
+        "🥂",
+        "🍾",
+        "🍰",
+        "🪅",
+        "🪩",
+        "🕺",
+        "💃"
+      ]
+    },
+    {
+      "title": "Applause & Support",
+      "emojis": [
+        "👏",
+        "🙌",
+        "👍",
+        "👌",
+        "✌️",
+        "💪",
+        "✊",
+        "🤝",
+        "🫶",
+        "💯",
+        "✅",
+        "📣"
+      ]
+    },
+    {
+      "title": "Winners & Awards",
+      "emojis": [
+        "🏆",
+        "🥇",
+        "🥈",
+        "🥉",
+        "🏅",
+        "🎖️",
+        "🏵️",
+        "👑",
+        "💎",
+        "🏁",
+        "🎯",
+        "🚀",
+        "🌟",
+        "⭐",
+        "💫"
+      ]
+    },
+    {
+      "title": "Happy Faces",
+      "emojis": [
+        "🤩",
+        "😎",
+        "😁",
+        "😄",
+        "😍",
+        "🥰",
+        "🤗",
+        "🥹",
+        "🫡",
+        "😺"
+      ]
+    },
+    {
+      "title": "Life Milestones",
+      "emojis": [
+        "🎓",
+        "📜",
+        "💼",
+        "📈",
+        "🏡",
+        "🔑",
+        "💍",
+        "👶",
+        "🚗",
+        "✈️",
+        "🎂",
+        "㊗️",
+        "🍀"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎉👏🎊",
+      "title": "Congratulations!"
+    },
+    {
+      "text": "🏆🥇✨",
+      "title": "You did it!"
+    },
+    {
+      "text": "🎓🎉📜",
+      "title": "Congrats, grad"
+    },
+    {
+      "text": "💼📈🙌",
+      "title": "New job"
+    },
+    {
+      "text": "🏡🔑🎉",
+      "title": "New home"
+    },
+    {
+      "text": "🥂🍾🎊",
+      "title": "Let's celebrate"
+    },
+    {
+      "text": "👏👏👏",
+      "title": "Well done"
+    },
+    {
+      "text": "🥹🫶✨",
+      "title": "So proud of you"
+    },
+    {
+      "text": "🚀🌟💪",
+      "title": "Keep shining"
+    },
+    {
+      "text": "🎊˚₊‧🏆‧₊˚🎊",
+      "title": "Big win"
+    },
+    {
+      "text": "㊗️🎉🍀",
+      "title": "Good news"
+    }
+  ],
+  "url": "https://emojiset.com/collection/congratulations-emoji"
+}

@@ -1,0 +1,189 @@
+{
+  "slug": "laughing-emoji",
+  "name": "Laughing",
+  "group": "feelings",
+  "cover": "😂",
+  "description": "For every joke, meme and chaotic group chat, here are the best laughing emoji. Face with tears of joy 😂, rolling on the floor, grinning faces, laughing cats, the clown and the skull 💀 (for when something is so funny you are \"dead\") all live here. Pick the right level of LOL, from a small giggle to full hysterics.",
+  "emojis": [
+    "😂",
+    "🤣",
+    "😹",
+    "🥲",
+    "😭",
+    "😆",
+    "😅",
+    "🫠",
+    "😀",
+    "😃",
+    "😄",
+    "😁",
+    "😊",
+    "🤭",
+    "😏",
+    "😜",
+    "😝",
+    "😛",
+    "🤪",
+    "😋",
+    "😸",
+    "😺",
+    "😼",
+    "🙃",
+    "💀",
+    "☠️",
+    "👻",
+    "😵",
+    "😵‍💫",
+    "🪦",
+    "⚰️",
+    "🫨",
+    "🥴",
+    "🤡",
+    "🎭",
+    "🃏",
+    "🙈",
+    "🐒",
+    "🤓",
+    "🥸",
+    "😎",
+    "🤠",
+    "👽",
+    "🤖",
+    "💩",
+    "👏",
+    "🙌",
+    "🫵",
+    "👀",
+    "🔥",
+    "💯",
+    "🎉",
+    "🌚",
+    "🐸",
+    "☕",
+    "🍿",
+    "🎤"
+  ],
+  "sections": [
+    {
+      "title": "Tears of Joy",
+      "emojis": [
+        "😂",
+        "🤣",
+        "😹",
+        "🥲",
+        "😭",
+        "😆",
+        "😅",
+        "🫠"
+      ]
+    },
+    {
+      "title": "Grins & Giggles",
+      "emojis": [
+        "😀",
+        "😃",
+        "😄",
+        "😁",
+        "😊",
+        "🤭",
+        "😏",
+        "😜",
+        "😝",
+        "😛",
+        "🤪",
+        "😋",
+        "😸",
+        "😺",
+        "😼",
+        "🙃"
+      ]
+    },
+    {
+      "title": "Dead From Laughing",
+      "emojis": [
+        "💀",
+        "☠️",
+        "👻",
+        "😵",
+        "😵‍💫",
+        "🪦",
+        "⚰️",
+        "🫨",
+        "🥴"
+      ]
+    },
+    {
+      "title": "Clowning Around",
+      "emojis": [
+        "🤡",
+        "🎭",
+        "🃏",
+        "🙈",
+        "🐒",
+        "🤓",
+        "🥸",
+        "😎",
+        "🤠",
+        "👽",
+        "🤖",
+        "💩"
+      ]
+    },
+    {
+      "title": "LOL Reactions",
+      "emojis": [
+        "👏",
+        "🙌",
+        "🫵",
+        "👀",
+        "🔥",
+        "💯",
+        "🎉",
+        "🌚",
+        "🐸",
+        "☕",
+        "🍿",
+        "🎤"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "😂😂😂",
+      "title": "LOL"
+    },
+    {
+      "text": "🤣🤣",
+      "title": "ROFL"
+    },
+    {
+      "text": "💀💀💀",
+      "title": "I'm dead"
+    },
+    {
+      "text": "😭😂",
+      "title": "Crying laughing"
+    },
+    {
+      "text": "🤡🤡",
+      "title": "Clown moment"
+    },
+    {
+      "text": "😹😸😺",
+      "title": "Cat giggles"
+    },
+    {
+      "text": "🤭😆",
+      "title": "Giggle"
+    },
+    {
+      "text": "🍿👀😂",
+      "title": "This is gold"
+    },
+    {
+      "text": "🫵😂",
+      "title": "Laughing at you"
+    }
+  ],
+  "url": "https://emojiset.com/collection/laughing-emoji"
+}

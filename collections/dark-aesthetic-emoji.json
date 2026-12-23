@@ -1,0 +1,211 @@
+{
+  "slug": "dark-aesthetic-emoji",
+  "name": "Dark Aesthetic",
+  "group": "aesthetic",
+  "cover": "🖤",
+  "description": "Dark aesthetic emoji for moody, gothic and grunge vibes: black heart, wilted rose, spider web, bat, crow, chains, candles and the crescent moon. Mixed with symbols like ☾ ✞ ⋆ they create an elegant, mysterious look that works all year, not only at Halloween.",
+  "emojis": [
+    "🖤",
+    "🩶",
+    "💔",
+    "🫀",
+    "♥️",
+    "❤️‍🔥",
+    "🥀",
+    "🌹",
+    "🩸",
+    "💄",
+    "💅",
+    "🍷",
+    "🪶",
+    "🪽",
+    "🦇",
+    "🐈‍⬛",
+    "🐦‍⬛",
+    "🕷️",
+    "🕸️",
+    "🐺",
+    "🐍",
+    "🦂",
+    "🦉",
+    "👻",
+    "💀",
+    "☠️",
+    "🧛",
+    "😈",
+    "🌙",
+    "🌑",
+    "🌘",
+    "🌚",
+    "🌃",
+    "🌌",
+    "🌫️",
+    "🕯️",
+    "🔮",
+    "⌛",
+    "🕰️",
+    "✨",
+    "💫",
+    "⛓️",
+    "⛓️‍💥",
+    "🗡️",
+    "🗝️",
+    "🔒",
+    "⚰️",
+    "🪞",
+    "📕",
+    "✒️",
+    "🎻",
+    "🕶️",
+    "👑",
+    "💨",
+    "🦴",
+    "⬛",
+    "◼️",
+    "◾",
+    "▪️",
+    "⚫",
+    "♠️",
+    "♣️",
+    "♟️",
+    "🏴",
+    "🔲",
+    "🃏"
+  ],
+  "sections": [
+    {
+      "title": "Black hearts and roses",
+      "emojis": [
+        "🖤",
+        "🩶",
+        "💔",
+        "🫀",
+        "♥️",
+        "❤️‍🔥",
+        "🥀",
+        "🌹",
+        "🩸",
+        "💄",
+        "💅",
+        "🍷",
+        "🪶",
+        "🪽"
+      ]
+    },
+    {
+      "title": "Night creatures",
+      "emojis": [
+        "🦇",
+        "🐈‍⬛",
+        "🐦‍⬛",
+        "🕷️",
+        "🕸️",
+        "🐺",
+        "🐍",
+        "🦂",
+        "🦉",
+        "👻",
+        "💀",
+        "☠️",
+        "🧛",
+        "😈"
+      ]
+    },
+    {
+      "title": "Moon and candles",
+      "emojis": [
+        "🌙",
+        "🌑",
+        "🌘",
+        "🌚",
+        "🌃",
+        "🌌",
+        "🌫️",
+        "🕯️",
+        "🔮",
+        "⌛",
+        "🕰️",
+        "✨",
+        "💫"
+      ]
+    },
+    {
+      "title": "Gothic objects",
+      "emojis": [
+        "⛓️",
+        "⛓️‍💥",
+        "🗡️",
+        "🗝️",
+        "🔒",
+        "⚰️",
+        "🪞",
+        "📕",
+        "✒️",
+        "🎻",
+        "🕶️",
+        "👑",
+        "💨",
+        "🦴"
+      ]
+    },
+    {
+      "title": "Black shapes",
+      "emojis": [
+        "⬛",
+        "◼️",
+        "◾",
+        "▪️",
+        "⚫",
+        "♠️",
+        "♣️",
+        "♟️",
+        "🏴",
+        "🔲",
+        "🃏"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "☾⋆🖤⋆☽",
+      "title": "Dark heart"
+    },
+    {
+      "text": "🥀🖤",
+      "title": "Wilted love"
+    },
+    {
+      "text": "🕸️🕷️🦇",
+      "title": "Creepy night"
+    },
+    {
+      "text": "✞🕯️✞",
+      "title": "Candlelight"
+    },
+    {
+      "text": "⛓️🖤⛓️",
+      "title": "Chained heart"
+    },
+    {
+      "text": "🐈‍⬛🌑✧",
+      "title": "Black cat moon"
+    },
+    {
+      "text": "🔮🌙✧˖°",
+      "title": "Dark magic"
+    },
+    {
+      "text": "†🥀†",
+      "title": "Gothic rose"
+    },
+    {
+      "text": "🐦‍⬛🖤🕯️",
+      "title": "Raven mood"
+    },
+    {
+      "text": "♱🗡️🖤♱",
+      "title": "Dagger heart"
+    }
+  ],
+  "url": "https://emojiset.com/collection/dark-aesthetic-emoji"
+}

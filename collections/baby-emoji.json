@@ -1,0 +1,239 @@
+{
+  "slug": "baby-emoji",
+  "name": "Baby",
+  "group": "life",
+  "cover": "👶",
+  "description": "A new baby is one of life's sweetest pieces of news, from the first pregnancy announcement to the gender reveal and the day the little one arrives. Find baby faces, pregnant people, bottles, teddy bears, pink and blue hearts and family emoji to share every milestone.",
+  "emojis": [
+    "👶",
+    "👼",
+    "🧒",
+    "👧",
+    "👦",
+    "🚼",
+    "👣",
+    "🐥",
+    "🐤",
+    "🐣",
+    "😇",
+    "🥺",
+    "🥰",
+    "🤗",
+    "😴",
+    "🥱",
+    "😭",
+    "🤰",
+    "🫄",
+    "🫃",
+    "🤱",
+    "👩‍🍼",
+    "👨‍🍼",
+    "🧑‍🍼",
+    "🏥",
+    "🧑‍⚕️",
+    "🩺",
+    "🪺",
+    "🥚",
+    "📆",
+    "💝",
+    "👪",
+    "👨‍👩‍👧",
+    "👨‍👩‍👦",
+    "👩‍👧",
+    "👨‍👦",
+    "🧑‍🧒",
+    "🧑‍🧑‍🧒",
+    "🫂",
+    "👵",
+    "👴",
+    "🏡",
+    "❤️",
+    "💖",
+    "🍼",
+    "🥛",
+    "🧸",
+    "🦆",
+    "🐰",
+    "🦄",
+    "🪆",
+    "🪀",
+    "🪁",
+    "🎈",
+    "🧦",
+    "🛁",
+    "🫧",
+    "🧼",
+    "🛏️",
+    "💤",
+    "🌙",
+    "⭐",
+    "🩷",
+    "🩵",
+    "💙",
+    "🎀",
+    "❓",
+    "❔",
+    "♀️",
+    "♂️",
+    "🎉",
+    "🎊",
+    "🎁",
+    "🧁",
+    "🍰",
+    "🌸",
+    "🔷",
+    "✨"
+  ],
+  "sections": [
+    {
+      "title": "Little Ones",
+      "emojis": [
+        "👶",
+        "👼",
+        "🧒",
+        "👧",
+        "👦",
+        "🚼",
+        "👣",
+        "🐥",
+        "🐤",
+        "🐣",
+        "😇",
+        "🥺",
+        "🥰",
+        "🤗",
+        "😴",
+        "🥱",
+        "😭"
+      ]
+    },
+    {
+      "title": "Pregnancy & Birth",
+      "emojis": [
+        "🤰",
+        "🫄",
+        "🫃",
+        "🤱",
+        "👩‍🍼",
+        "👨‍🍼",
+        "🧑‍🍼",
+        "🏥",
+        "🧑‍⚕️",
+        "🩺",
+        "🪺",
+        "🥚",
+        "📆",
+        "💝"
+      ]
+    },
+    {
+      "title": "Parents & Family",
+      "emojis": [
+        "👪",
+        "👨‍👩‍👧",
+        "👨‍👩‍👦",
+        "👩‍👧",
+        "👨‍👦",
+        "🧑‍🧒",
+        "🧑‍🧑‍🧒",
+        "🫂",
+        "👵",
+        "👴",
+        "🏡",
+        "❤️",
+        "💖"
+      ]
+    },
+    {
+      "title": "Baby Gear & Toys",
+      "emojis": [
+        "🍼",
+        "🥛",
+        "🧸",
+        "🦆",
+        "🐰",
+        "🦄",
+        "🪆",
+        "🪀",
+        "🪁",
+        "🎈",
+        "🧦",
+        "🛁",
+        "🫧",
+        "🧼",
+        "🛏️",
+        "💤",
+        "🌙",
+        "⭐"
+      ]
+    },
+    {
+      "title": "Gender Reveal",
+      "emojis": [
+        "🩷",
+        "🩵",
+        "💙",
+        "🎀",
+        "❓",
+        "❔",
+        "♀️",
+        "♂️",
+        "🎉",
+        "🎊",
+        "🎁",
+        "🧁",
+        "🍰",
+        "🌸",
+        "🔷",
+        "✨"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "👶🍼💕",
+      "title": "Welcome baby"
+    },
+    {
+      "text": "🤰✨💛",
+      "title": "Baby on the way"
+    },
+    {
+      "text": "🩷❓🩵",
+      "title": "Boy or girl?"
+    },
+    {
+      "text": "🎀👶🩷",
+      "title": "It's a girl!"
+    },
+    {
+      "text": "💙👶🩵",
+      "title": "It's a boy!"
+    },
+    {
+      "text": "🍼🧸😴",
+      "title": "Sweet dreams"
+    },
+    {
+      "text": "🎈🍼🎁🎉",
+      "title": "Baby shower"
+    },
+    {
+      "text": "👣👶💕",
+      "title": "Tiny feet"
+    },
+    {
+      "text": "🐣˚₊‧🍼‧₊˚🐣",
+      "title": "Tiny miracle"
+    },
+    {
+      "text": "👼✨🤍",
+      "title": "Little angel"
+    },
+    {
+      "text": "🎂👶🎈",
+      "title": "First birthday"
+    }
+  ],
+  "url": "https://emojiset.com/collection/baby-emoji"
+}

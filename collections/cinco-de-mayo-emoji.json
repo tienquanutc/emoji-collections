@@ -1,0 +1,184 @@
+{
+  "slug": "cinco-de-mayo-emoji",
+  "name": "Cinco de Mayo",
+  "group": "regional",
+  "cover": "🌮",
+  "description": "Cinco de Mayo on May 5 remembers Mexico's victory at the Battle of Puebla in 1862 and has become a big celebration of Mexican culture, especially in the United States. Grab tacos 🌮, chili peppers, piñatas, maracas, mariachi guitars and Mexican flag emoji for your fiesta.",
+  "emojis": [
+    "🌮",
+    "🌯",
+    "🫔",
+    "🫓",
+    "🌶️",
+    "🥑",
+    "🌽",
+    "🫘",
+    "🧀",
+    "🍅",
+    "🍋‍🟩",
+    "🧅",
+    "🍫",
+    "🍬",
+    "🍹",
+    "🍸",
+    "🍺",
+    "🍻",
+    "🥃",
+    "🥂",
+    "🍋",
+    "🧂",
+    "🥤",
+    "🍉",
+    "🪅",
+    "🎉",
+    "🎊",
+    "🎈",
+    "🥳",
+    "🎸",
+    "🎻",
+    "🎺",
+    "🪇",
+    "🎶",
+    "💃",
+    "🕺",
+    "🤠",
+    "✨",
+    "🇲🇽",
+    "🇺🇸",
+    "🌵",
+    "🏜️",
+    "☀️",
+    "🌞",
+    "🦅",
+    "🐍",
+    "🫏",
+    "🐎",
+    "🌺",
+    "🌻",
+    "💚",
+    "🤍",
+    "❤️",
+    "5️⃣",
+    "📆"
+  ],
+  "sections": [
+    {
+      "title": "Mexican Food",
+      "emojis": [
+        "🌮",
+        "🌯",
+        "🫔",
+        "🫓",
+        "🌶️",
+        "🥑",
+        "🌽",
+        "🫘",
+        "🧀",
+        "🍅",
+        "🍋‍🟩",
+        "🧅",
+        "🍫",
+        "🍬"
+      ]
+    },
+    {
+      "title": "Drinks",
+      "emojis": [
+        "🍹",
+        "🍸",
+        "🍺",
+        "🍻",
+        "🥃",
+        "🥂",
+        "🍋",
+        "🧂",
+        "🥤",
+        "🍉"
+      ]
+    },
+    {
+      "title": "Fiesta & Music",
+      "emojis": [
+        "🪅",
+        "🎉",
+        "🎊",
+        "🎈",
+        "🥳",
+        "🎸",
+        "🎻",
+        "🎺",
+        "🪇",
+        "🎶",
+        "💃",
+        "🕺",
+        "🤠",
+        "✨"
+      ]
+    },
+    {
+      "title": "Mexico Vibes",
+      "emojis": [
+        "🇲🇽",
+        "🇺🇸",
+        "🌵",
+        "🏜️",
+        "☀️",
+        "🌞",
+        "🦅",
+        "🐍",
+        "🫏",
+        "🐎",
+        "🌺",
+        "🌻",
+        "💚",
+        "🤍",
+        "❤️",
+        "5️⃣",
+        "📆"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🇲🇽🌮🪅🎉",
+      "title": "Happy Cinco de Mayo"
+    },
+    {
+      "text": "🌮🌮🌶️🥑",
+      "title": "Taco night"
+    },
+    {
+      "text": "🪅🎊🎈🥳",
+      "title": "Fiesta time"
+    },
+    {
+      "text": "🎸🎺🎻🎶",
+      "title": "Mariachi"
+    },
+    {
+      "text": "🍹🍋‍🟩🧂🥂",
+      "title": "Cheers"
+    },
+    {
+      "text": "🪇💃🕺🪇",
+      "title": "Let's dance"
+    },
+    {
+      "text": "🌵☀️🤠🇲🇽",
+      "title": "Viva México"
+    },
+    {
+      "text": "💚🤍❤️",
+      "title": "Mexican colors"
+    },
+    {
+      "text": "5️⃣📆🇲🇽✨",
+      "title": "May 5th"
+    },
+    {
+      "text": "✧🌺˚₊‧🌮‧₊˚🌵✧",
+      "title": "Fiesta aesthetic"
+    }
+  ],
+  "url": "https://emojiset.com/collection/cinco-de-mayo-emoji"
+}

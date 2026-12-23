@@ -1,0 +1,223 @@
+{
+  "slug": "hugs-emoji",
+  "name": "Hugs",
+  "group": "feelings",
+  "cover": "🤗",
+  "description": "Hug emoji for sending warmth when you cannot be there in person: the hugging face, people hugging, hand hearts, the smiling face with hearts, a teddy bear and soft cozy symbols. Use them to comfort a friend, say thank you or simply share some affection, and copy any emoji in one tap.",
+  "emojis": [
+    "🤗",
+    "🥰",
+    "😊",
+    "☺️",
+    "😌",
+    "🙂",
+    "😇",
+    "🥺",
+    "🥹",
+    "🥲",
+    "😍",
+    "😚",
+    "🫠",
+    "😻",
+    "😸",
+    "🫂",
+    "💑",
+    "👫",
+    "👭",
+    "👬",
+    "🧑‍🤝‍🧑",
+    "👪",
+    "🧑‍🧑‍🧒",
+    "🧑‍🧒",
+    "👥",
+    "🤝",
+    "🫶",
+    "🫰",
+    "👐",
+    "🤲",
+    "🤟",
+    "🙏",
+    "👋",
+    "🫲",
+    "🫱",
+    "🖐️",
+    "🧸",
+    "🐻",
+    "🐼",
+    "🐨",
+    "🐶",
+    "🐱",
+    "🐰",
+    "🐹",
+    "🐥",
+    "☕",
+    "🍵",
+    "🕯️",
+    "🧣",
+    "🛋️",
+    "🌞",
+    "🌻",
+    "🌼",
+    "💐",
+    "🌈",
+    "💌",
+    "❤️",
+    "🧡",
+    "💛",
+    "🩷",
+    "🩵",
+    "💚",
+    "💜",
+    "🤎",
+    "🤍",
+    "💕",
+    "💞",
+    "💖",
+    "💗",
+    "💝",
+    "💟",
+    "❤️‍🩹"
+  ],
+  "sections": [
+    {
+      "title": "Warm Faces",
+      "emojis": [
+        "🤗",
+        "🥰",
+        "😊",
+        "☺️",
+        "😌",
+        "🙂",
+        "😇",
+        "🥺",
+        "🥹",
+        "🥲",
+        "😍",
+        "😚",
+        "🫠",
+        "😻",
+        "😸"
+      ]
+    },
+    {
+      "title": "People Hugging",
+      "emojis": [
+        "🫂",
+        "💑",
+        "👫",
+        "👭",
+        "👬",
+        "🧑‍🤝‍🧑",
+        "👪",
+        "🧑‍🧑‍🧒",
+        "🧑‍🧒",
+        "👥",
+        "🤝"
+      ]
+    },
+    {
+      "title": "Caring Hands",
+      "emojis": [
+        "🫶",
+        "🫰",
+        "👐",
+        "🤲",
+        "🤟",
+        "🙏",
+        "👋",
+        "🫲",
+        "🫱",
+        "🖐️"
+      ]
+    },
+    {
+      "title": "Cozy Comfort",
+      "emojis": [
+        "🧸",
+        "🐻",
+        "🐼",
+        "🐨",
+        "🐶",
+        "🐱",
+        "🐰",
+        "🐹",
+        "🐥",
+        "☕",
+        "🍵",
+        "🕯️",
+        "🧣",
+        "🛋️",
+        "🌞",
+        "🌻",
+        "🌼",
+        "💐",
+        "🌈",
+        "💌"
+      ]
+    },
+    {
+      "title": "Warm Hearts",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💛",
+        "🩷",
+        "🩵",
+        "💚",
+        "💜",
+        "🤎",
+        "🤍",
+        "💕",
+        "💞",
+        "💖",
+        "💗",
+        "💝",
+        "💟",
+        "❤️‍🩹"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🤗💕",
+      "title": "Big hug"
+    },
+    {
+      "text": "🫂❤️",
+      "title": "Sending love"
+    },
+    {
+      "text": "🤗🫶",
+      "title": "Thank you"
+    },
+    {
+      "text": "🧸💞",
+      "title": "Cuddles"
+    },
+    {
+      "text": "🫂✨",
+      "title": "You're not alone"
+    },
+    {
+      "text": "☺️💛",
+      "title": "Warm wishes"
+    },
+    {
+      "text": "🥰🤗🥰",
+      "title": "So much love"
+    },
+    {
+      "text": "🤲💗",
+      "title": "Here for you"
+    },
+    {
+      "text": "˚₊‧🫂‧₊˚",
+      "title": "Soft hug"
+    },
+    {
+      "text": "🧸☕🕯️",
+      "title": "Cozy vibes"
+    }
+  ],
+  "url": "https://emojiset.com/collection/hugs-emoji"
+}

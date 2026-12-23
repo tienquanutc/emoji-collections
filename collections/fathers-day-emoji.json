@@ -1,0 +1,235 @@
+{
+  "slug": "fathers-day-emoji",
+  "name": "Father's Day",
+  "group": "holidays",
+  "cover": "👔",
+  "description": "Father's Day is the day to celebrate dads, stepdads and grandpas – in the US, UK, Canada and many other countries it falls on the third Sunday of June. This collection gathers the emoji people use to say thanks: dad-and-kid families, ties, tools, grill food, sports balls, trophies and gifts.",
+  "emojis": [
+    "👨‍👧",
+    "👨‍👦",
+    "👨‍👧‍👦",
+    "👨‍👦‍👦",
+    "👨‍👧‍👧",
+    "👪",
+    "👨‍👩‍👧‍👦",
+    "👨‍👨‍👧",
+    "👨",
+    "🧔",
+    "🧔‍♂️",
+    "👴",
+    "👨‍🍼",
+    "🫂",
+    "🤗",
+    "💙",
+    "❤️",
+    "🥰",
+    "🫶",
+    "💌",
+    "🙏",
+    "😘",
+    "💪",
+    "🦸‍♂️",
+    "👑",
+    "🏆",
+    "🥇",
+    "⭐",
+    "🌟",
+    "👍",
+    "💯",
+    "🤝",
+    "🎁",
+    "🎀",
+    "👔",
+    "🧦",
+    "⌚",
+    "🕶️",
+    "🎩",
+    "🧢",
+    "👞",
+    "💼",
+    "🎂",
+    "🍰",
+    "💐",
+    "🥃",
+    "🔧",
+    "🔨",
+    "🪛",
+    "🪚",
+    "🧰",
+    "🪜",
+    "🛠️",
+    "🎣",
+    "⛳",
+    "🏌️",
+    "🚴",
+    "🎮",
+    "📺",
+    "🛋️",
+    "🎸",
+    "😴",
+    "🔥",
+    "🍖",
+    "🥩",
+    "🍗",
+    "🌭",
+    "🍔",
+    "🍺",
+    "🍻",
+    "☕",
+    "🏈",
+    "⚽",
+    "🏀",
+    "⚾",
+    "🎾"
+  ],
+  "sections": [
+    {
+      "title": "Dad & kids",
+      "emojis": [
+        "👨‍👧",
+        "👨‍👦",
+        "👨‍👧‍👦",
+        "👨‍👦‍👦",
+        "👨‍👧‍👧",
+        "👪",
+        "👨‍👩‍👧‍👦",
+        "👨‍👨‍👧",
+        "👨",
+        "🧔",
+        "🧔‍♂️",
+        "👴",
+        "👨‍🍼",
+        "🫂",
+        "🤗"
+      ]
+    },
+    {
+      "title": "Love & thanks",
+      "emojis": [
+        "💙",
+        "❤️",
+        "🥰",
+        "🫶",
+        "💌",
+        "🙏",
+        "😘",
+        "💪",
+        "🦸‍♂️",
+        "👑",
+        "🏆",
+        "🥇",
+        "⭐",
+        "🌟",
+        "👍",
+        "💯",
+        "🤝"
+      ]
+    },
+    {
+      "title": "Gifts & style",
+      "emojis": [
+        "🎁",
+        "🎀",
+        "👔",
+        "🧦",
+        "⌚",
+        "🕶️",
+        "🎩",
+        "🧢",
+        "👞",
+        "💼",
+        "🎂",
+        "🍰",
+        "💐",
+        "🥃"
+      ]
+    },
+    {
+      "title": "Tools & hobbies",
+      "emojis": [
+        "🔧",
+        "🔨",
+        "🪛",
+        "🪚",
+        "🧰",
+        "🪜",
+        "🛠️",
+        "🎣",
+        "⛳",
+        "🏌️",
+        "🚴",
+        "🎮",
+        "📺",
+        "🛋️",
+        "🎸",
+        "😴"
+      ]
+    },
+    {
+      "title": "Grill & sports",
+      "emojis": [
+        "🔥",
+        "🍖",
+        "🥩",
+        "🍗",
+        "🌭",
+        "🍔",
+        "🍺",
+        "🍻",
+        "☕",
+        "🏈",
+        "⚽",
+        "🏀",
+        "⚾",
+        "🎾"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "👨‍👧💙🎁",
+      "title": "Happy Father's Day"
+    },
+    {
+      "text": "👔🎁💙✨",
+      "title": "Gift for Dad"
+    },
+    {
+      "text": "🦸‍♂️👨‍👦💪",
+      "title": "My hero"
+    },
+    {
+      "text": "🥇👑💙",
+      "title": "Best dad ever"
+    },
+    {
+      "text": "🔥🍖🍻",
+      "title": "BBQ with Dad"
+    },
+    {
+      "text": "🎣⛳🏈⚽",
+      "title": "Dad's hobbies"
+    },
+    {
+      "text": "🔧🛠️🧰",
+      "title": "Handy dad"
+    },
+    {
+      "text": "💌🙏💙",
+      "title": "Thank you, Dad"
+    },
+    {
+      "text": "👨‍👩‍👧‍👦🫶❤️",
+      "title": "Family love"
+    },
+    {
+      "text": "😴🛋️📺",
+      "title": "Dad's day off"
+    },
+    {
+      "text": "⋆˚✿👨‍👧💙✿˚⋆",
+      "title": "Dad & me"
+    }
+  ],
+  "url": "https://emojiset.com/collection/fathers-day-emoji"
+}

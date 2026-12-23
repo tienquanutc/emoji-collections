@@ -1,0 +1,215 @@
+{
+  "slug": "easter-emoji",
+  "name": "Easter",
+  "group": "holidays",
+  "cover": "🥚",
+  "description": "Easter is the Christian celebration of the resurrection of Jesus, held on a Sunday between late March and late April. It is also a spring festival full of painted eggs, the Easter bunny, fluffy chicks, tulips and chocolate. Find all the Easter emoji here, from egg hunts to church bells, ready to copy.",
+  "emojis": [
+    "🥚",
+    "🪺",
+    "🐣",
+    "🐤",
+    "🐥",
+    "🐰",
+    "🐇",
+    "🐑",
+    "🐏",
+    "🐓",
+    "🐔",
+    "🦆",
+    "🦋",
+    "🐝",
+    "🐞",
+    "🌷",
+    "🌸",
+    "🌼",
+    "🌺",
+    "🪻",
+    "💐",
+    "🌱",
+    "🌿",
+    "🍀",
+    "🌞",
+    "☀️",
+    "🌈",
+    "🍫",
+    "🍬",
+    "🍭",
+    "🧺",
+    "🥕",
+    "🍰",
+    "🧁",
+    "🍞",
+    "🥐",
+    "🍯",
+    "🍳",
+    "🍷",
+    "🫖",
+    "🎀",
+    "🎁",
+    "✝️",
+    "☦️",
+    "⛪",
+    "🙏",
+    "🕊️",
+    "🕯️",
+    "🔔",
+    "📿",
+    "😇",
+    "✨",
+    "🌅",
+    "🌄",
+    "🔎",
+    "🗺️",
+    "🏃",
+    "🎨",
+    "🖌️",
+    "🏆",
+    "🥳",
+    "🎉",
+    "👧",
+    "👦",
+    "👪",
+    "😊",
+    "🤗",
+    "🥰"
+  ],
+  "sections": [
+    {
+      "title": "Eggs & bunnies",
+      "emojis": [
+        "🥚",
+        "🪺",
+        "🐣",
+        "🐤",
+        "🐥",
+        "🐰",
+        "🐇",
+        "🐑",
+        "🐏",
+        "🐓",
+        "🐔",
+        "🦆",
+        "🦋",
+        "🐝",
+        "🐞"
+      ]
+    },
+    {
+      "title": "Spring flowers",
+      "emojis": [
+        "🌷",
+        "🌸",
+        "🌼",
+        "🌺",
+        "🪻",
+        "💐",
+        "🌱",
+        "🌿",
+        "🍀",
+        "🌞",
+        "☀️",
+        "🌈"
+      ]
+    },
+    {
+      "title": "Sweets & feast",
+      "emojis": [
+        "🍫",
+        "🍬",
+        "🍭",
+        "🧺",
+        "🥕",
+        "🍰",
+        "🧁",
+        "🍞",
+        "🥐",
+        "🍯",
+        "🍳",
+        "🍷",
+        "🫖",
+        "🎀",
+        "🎁"
+      ]
+    },
+    {
+      "title": "Faith",
+      "emojis": [
+        "✝️",
+        "☦️",
+        "⛪",
+        "🙏",
+        "🕊️",
+        "🕯️",
+        "🔔",
+        "📿",
+        "😇",
+        "✨",
+        "🌅",
+        "🌄"
+      ]
+    },
+    {
+      "title": "Egg hunt",
+      "emojis": [
+        "🔎",
+        "🗺️",
+        "🏃",
+        "🎨",
+        "🖌️",
+        "🏆",
+        "🥳",
+        "🎉",
+        "👧",
+        "👦",
+        "👪",
+        "😊",
+        "🤗",
+        "🥰"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🐣🌷🥚",
+      "title": "Happy Easter"
+    },
+    {
+      "text": "🐰🥚🧺",
+      "title": "Easter basket"
+    },
+    {
+      "text": "🥚🔎🏃",
+      "title": "Egg hunt"
+    },
+    {
+      "text": "✝️🕊️🙏",
+      "title": "He is risen"
+    },
+    {
+      "text": "🌸🐇🌼",
+      "title": "Spring bunny"
+    },
+    {
+      "text": "🍫🐰🍬",
+      "title": "Chocolate bunny"
+    },
+    {
+      "text": "🎨🥚✨",
+      "title": "Egg painting"
+    },
+    {
+      "text": "🐥🐤🐣",
+      "title": "Little chicks"
+    },
+    {
+      "text": "⛪🔔🌅",
+      "title": "Easter morning"
+    },
+    {
+      "text": "⋆˚✿🐰🥚✿˚⋆",
+      "title": "Cute Easter"
+    }
+  ],
+  "url": "https://emojiset.com/collection/easter-emoji"
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "ganesh-chaturthi-emoji",
+  "name": "Ganesh Chaturthi",
+  "group": "regional",
+  "cover": "🐘",
+  "description": "Ganesh Chaturthi celebrates the birth of Lord Ganesha, the elephant-headed god of wisdom and new beginnings, usually in August or September. Families bring home Ganesha idols, offer modak sweets and flowers, and end the festival with a joyful procession, so this set features elephant, mouse, sweets, diya and music emoji.",
+  "emojis": [
+    "🐘",
+    "🐭",
+    "🐁",
+    "🕉️",
+    "🙏",
+    "👑",
+    "📿",
+    "🔱",
+    "🪷",
+    "🐍",
+    "🌙",
+    "🪔",
+    "🛕",
+    "🔔",
+    "🐚",
+    "🔥",
+    "✨",
+    "🌟",
+    "🧿",
+    "🥥",
+    "🍌",
+    "🌿",
+    "🍃",
+    "🥟",
+    "🍬",
+    "🍮",
+    "🍯",
+    "🥛",
+    "🍚",
+    "🍡",
+    "🧁",
+    "🌺",
+    "🌼",
+    "🏵️",
+    "🌸",
+    "🌻",
+    "🌹",
+    "💐",
+    "🥁",
+    "🪘",
+    "🎶",
+    "🎵",
+    "🎺",
+    "💃",
+    "🕺",
+    "🎉",
+    "🎊",
+    "🌊",
+    "💧",
+    "🌈",
+    "🇮🇳"
+  ],
+  "sections": [
+    {
+      "title": "Ganesha",
+      "emojis": [
+        "🐘",
+        "🐭",
+        "🐁",
+        "🕉️",
+        "🙏",
+        "👑",
+        "📿",
+        "🔱",
+        "🪷",
+        "🐍",
+        "🌙"
+      ]
+    },
+    {
+      "title": "Puja",
+      "emojis": [
+        "🪔",
+        "🛕",
+        "🔔",
+        "🐚",
+        "🔥",
+        "✨",
+        "🌟",
+        "🧿",
+        "🥥",
+        "🍌",
+        "🌿",
+        "🍃"
+      ]
+    },
+    {
+      "title": "Modak and Sweets",
+      "emojis": [
+        "🥟",
+        "🍬",
+        "🍮",
+        "🍯",
+        "🥛",
+        "🍚",
+        "🥥",
+        "🍡",
+        "🧁"
+      ]
+    },
+    {
+      "title": "Flowers",
+      "emojis": [
+        "🌺",
+        "🌼",
+        "🏵️",
+        "🌸",
+        "🌻",
+        "🌹",
+        "🪷",
+        "💐"
+      ]
+    },
+    {
+      "title": "Procession",
+      "emojis": [
+        "🥁",
+        "🪘",
+        "🎶",
+        "🎵",
+        "🎺",
+        "💃",
+        "🕺",
+        "🎉",
+        "🎊",
+        "🌊",
+        "💧",
+        "🌈",
+        "🇮🇳"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🐘🙏🪔",
+      "title": "Happy Ganesh Chaturthi"
+    },
+    {
+      "text": "🐘🐭🥟",
+      "title": "Ganesha and Mouse"
+    },
+    {
+      "text": "🙏🐘🥁🎶",
+      "title": "Ganpati Bappa Morya"
+    },
+    {
+      "text": "🥟🍬🥥",
+      "title": "Modak Offering"
+    },
+    {
+      "text": "🪔˚₊‧🌺‧₊˚🪔",
+      "title": "Divine Glow"
+    },
+    {
+      "text": "🕉️🐘✨",
+      "title": "New Beginnings"
+    },
+    {
+      "text": "🌊🐘🙏",
+      "title": "Visarjan"
+    },
+    {
+      "text": "🌺🌼🏵️🪷",
+      "title": "Flower Offering"
+    },
+    {
+      "text": "🥁💃🎉",
+      "title": "Festive Parade"
+    }
+  ],
+  "url": "https://emojiset.com/collection/ganesh-chaturthi-emoji"
+}
