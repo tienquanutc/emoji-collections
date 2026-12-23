@@ -1,0 +1,195 @@
+{
+  "slug": "spring-emoji",
+  "name": "Spring",
+  "group": "seasons",
+  "cover": "🌱",
+  "description": "Spring emoji celebrate the season of fresh starts: seedlings, tulips, cherry blossoms, butterflies, bees, April showers, sunshine and chirping birds. Use them for garden updates, picnic plans, spring break and any message that feels light and blooming.",
+  "emojis": [
+    "🌷",
+    "🌸",
+    "💮",
+    "🌼",
+    "🌻",
+    "🌺",
+    "🌹",
+    "🪻",
+    "🪷",
+    "🏵️",
+    "💐",
+    "🎋",
+    "🌱",
+    "🌿",
+    "🍀",
+    "☘️",
+    "🪴",
+    "🌳",
+    "🍃",
+    "🌾",
+    "🥬",
+    "🫛",
+    "🦋",
+    "🐝",
+    "🐞",
+    "🐛",
+    "🐌",
+    "🐦",
+    "🐣",
+    "🐥",
+    "🐤",
+    "🪺",
+    "🐇",
+    "🐸",
+    "🕊️",
+    "🦆",
+    "🐑",
+    "🌤️",
+    "🌦️",
+    "☀️",
+    "🌈",
+    "🌧️",
+    "☔",
+    "🌂",
+    "💧",
+    "🌬️",
+    "🫧",
+    "🧺",
+    "🥪",
+    "🍓",
+    "🍋",
+    "🧃",
+    "🪁",
+    "🚲",
+    "🎒",
+    "🍡",
+    "🥚",
+    "🌞"
+  ],
+  "sections": [
+    {
+      "title": "Blooming Flowers",
+      "emojis": [
+        "🌷",
+        "🌸",
+        "💮",
+        "🌼",
+        "🌻",
+        "🌺",
+        "🌹",
+        "🪻",
+        "🪷",
+        "🏵️",
+        "💐",
+        "🎋"
+      ]
+    },
+    {
+      "title": "Fresh Green",
+      "emojis": [
+        "🌱",
+        "🌿",
+        "🍀",
+        "☘️",
+        "🪴",
+        "🌳",
+        "🍃",
+        "🌾",
+        "🥬",
+        "🫛"
+      ]
+    },
+    {
+      "title": "Little Creatures",
+      "emojis": [
+        "🦋",
+        "🐝",
+        "🐞",
+        "🐛",
+        "🐌",
+        "🐦",
+        "🐣",
+        "🐥",
+        "🐤",
+        "🪺",
+        "🐇",
+        "🐸",
+        "🕊️",
+        "🦆",
+        "🐑"
+      ]
+    },
+    {
+      "title": "Spring Weather",
+      "emojis": [
+        "🌤️",
+        "🌦️",
+        "☀️",
+        "🌈",
+        "🌧️",
+        "☔",
+        "🌂",
+        "💧",
+        "🌬️",
+        "🫧"
+      ]
+    },
+    {
+      "title": "Picnic & Outdoors",
+      "emojis": [
+        "🧺",
+        "🥪",
+        "🍓",
+        "🍋",
+        "🧃",
+        "🪁",
+        "🚲",
+        "🎒",
+        "🍡",
+        "🥚",
+        "🌞"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🌷🌸🌼",
+      "title": "Spring blooms"
+    },
+    {
+      "text": "🌱✨",
+      "title": "New beginnings"
+    },
+    {
+      "text": "🦋🌼🐝",
+      "title": "Garden buzz"
+    },
+    {
+      "text": "🌧️🌈🌷",
+      "title": "April showers"
+    },
+    {
+      "text": "˚₊‧🌸‧₊˚",
+      "title": "Sakura aesthetic"
+    },
+    {
+      "text": "🧺🥪🍓🌞",
+      "title": "Picnic day"
+    },
+    {
+      "text": "🐣🐥🪺",
+      "title": "Little chicks"
+    },
+    {
+      "text": "🌸🍡🌸",
+      "title": "Hanami"
+    },
+    {
+      "text": "☀️🌿🦋♡",
+      "title": "Hello spring"
+    },
+    {
+      "text": "🌻🐞🍀",
+      "title": "Lucky garden"
+    }
+  ],
+  "url": "https://emojiset.com/collection/spring-emoji"
+}

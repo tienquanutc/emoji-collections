@@ -1,0 +1,200 @@
+{
+  "slug": "songkran-emoji",
+  "name": "Songkran",
+  "group": "regional",
+  "cover": "💦",
+  "description": "Songkran is the Thai New Year, celebrated from 13 to 15 April in the hottest season of the year. People pour scented water over elders' hands and Buddha images for blessings, then take to the streets for huge water fights, so this set is packed with water guns, splashes, elephants, flowers, temples and summer emoji.",
+  "emojis": [
+    "🔫",
+    "💦",
+    "💧",
+    "🌊",
+    "🫧",
+    "🪣",
+    "🚿",
+    "🧊",
+    "☔",
+    "😆",
+    "🤣",
+    "😜",
+    "🥳",
+    "🙏",
+    "🛕",
+    "☸️",
+    "👵",
+    "👴",
+    "🧓",
+    "🫗",
+    "🏺",
+    "🕯️",
+    "✨",
+    "🐘",
+    "🌼",
+    "🌸",
+    "🌺",
+    "🏵️",
+    "🪷",
+    "💐",
+    "🌷",
+    "🇹🇭",
+    "☀️",
+    "🌞",
+    "🥵",
+    "🌡️",
+    "🕶️",
+    "👙",
+    "🩴",
+    "🏖️",
+    "🌴",
+    "🧴",
+    "🍉",
+    "🥭",
+    "🥥",
+    "🍍",
+    "🥤",
+    "🧋",
+    "🍧",
+    "🍦",
+    "🎉",
+    "🎊",
+    "💃",
+    "🕺",
+    "🎶",
+    "🎵",
+    "🔊",
+    "📸",
+    "🤳",
+    "🎆"
+  ],
+  "sections": [
+    {
+      "title": "Water Fight",
+      "emojis": [
+        "🔫",
+        "💦",
+        "💧",
+        "🌊",
+        "🫧",
+        "🪣",
+        "🚿",
+        "🧊",
+        "☔",
+        "😆",
+        "🤣",
+        "😜",
+        "🥳"
+      ]
+    },
+    {
+      "title": "Blessings and Temple",
+      "emojis": [
+        "🙏",
+        "🛕",
+        "☸️",
+        "👵",
+        "👴",
+        "🧓",
+        "🫗",
+        "🏺",
+        "🕯️",
+        "✨"
+      ]
+    },
+    {
+      "title": "Flowers and Elephants",
+      "emojis": [
+        "🐘",
+        "🌼",
+        "🌸",
+        "🌺",
+        "🏵️",
+        "🪷",
+        "💐",
+        "🌷",
+        "🇹🇭"
+      ]
+    },
+    {
+      "title": "Summer Heat",
+      "emojis": [
+        "☀️",
+        "🌞",
+        "🥵",
+        "🌡️",
+        "🕶️",
+        "👙",
+        "🩴",
+        "🏖️",
+        "🌴",
+        "🧴",
+        "🍉",
+        "🥭",
+        "🥥",
+        "🍍",
+        "🥤",
+        "🧋",
+        "🍧",
+        "🍦"
+      ]
+    },
+    {
+      "title": "Party Time",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🥳",
+        "💃",
+        "🕺",
+        "🎶",
+        "🎵",
+        "🔊",
+        "📸",
+        "🤳",
+        "🎆"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💦🐘🌼",
+      "title": "Happy Songkran"
+    },
+    {
+      "text": "🔫💦😆",
+      "title": "Splash Time"
+    },
+    {
+      "text": "🙏💧🌸",
+      "title": "Blessings for Elders"
+    },
+    {
+      "text": "🇹🇭🎉💦",
+      "title": "Thai New Year"
+    },
+    {
+      "text": "💦˚₊‧🌼‧₊˚💦",
+      "title": "Splash Aesthetic"
+    },
+    {
+      "text": "☀️🥵💦🧊",
+      "title": "Beat the Heat"
+    },
+    {
+      "text": "🐘💦🐘",
+      "title": "Elephant Splash"
+    },
+    {
+      "text": "🛕🙏✨",
+      "title": "Temple Visit"
+    },
+    {
+      "text": "🩴🌴👙🕶️",
+      "title": "Songkran Outfit"
+    },
+    {
+      "text": "🎶💃🔫💦",
+      "title": "Street Party"
+    }
+  ],
+  "url": "https://emojiset.com/collection/songkran-emoji"
+}

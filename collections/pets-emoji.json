@@ -1,0 +1,211 @@
+{
+  "slug": "pets-emoji",
+  "name": "Pets",
+  "group": "lifestyle",
+  "cover": "🐶",
+  "description": "Pet emoji for every furry, feathered and scaly friend: 🐶 dogs, 🐱 cats, 🐰 rabbits, 🐹 hamsters, 🦜 birds, 🐠 fish, 🐾 paw prints and 🦴 bones, plus a full set of expressive cat faces. Copy them in one click to show off your pet, celebrate an adoption day or send a dose of cuteness.",
+  "emojis": [
+    "🐶",
+    "🐕",
+    "🦮",
+    "🐕‍🦺",
+    "🐩",
+    "🦴",
+    "🎾",
+    "🥏",
+    "🐾",
+    "🐱",
+    "🐈",
+    "🐈‍⬛",
+    "😺",
+    "😸",
+    "😹",
+    "😻",
+    "😼",
+    "😽",
+    "🙀",
+    "😿",
+    "😾",
+    "🧶",
+    "📦",
+    "🐰",
+    "🐇",
+    "🐹",
+    "🐭",
+    "🐁",
+    "🦔",
+    "🐢",
+    "🦎",
+    "🐍",
+    "🐸",
+    "🐌",
+    "🥕",
+    "🌻",
+    "🥜",
+    "🐦",
+    "🐤",
+    "🐥",
+    "🐣",
+    "🦜",
+    "🕊️",
+    "🦆",
+    "🐠",
+    "🐟",
+    "🐡",
+    "🫧",
+    "🪸",
+    "❤️",
+    "💕",
+    "🥰",
+    "🤗",
+    "🏠",
+    "🛁",
+    "🧼",
+    "🪮",
+    "🩺",
+    "💊",
+    "🍖",
+    "🥣",
+    "🧸",
+    "🛏️",
+    "🎀"
+  ],
+  "sections": [
+    {
+      "title": "Dogs & Puppies",
+      "emojis": [
+        "🐶",
+        "🐕",
+        "🦮",
+        "🐕‍🦺",
+        "🐩",
+        "🦴",
+        "🎾",
+        "🥏",
+        "🐾"
+      ]
+    },
+    {
+      "title": "Cats & Kittens",
+      "emojis": [
+        "🐱",
+        "🐈",
+        "🐈‍⬛",
+        "😺",
+        "😸",
+        "😹",
+        "😻",
+        "😼",
+        "😽",
+        "🙀",
+        "😿",
+        "😾",
+        "🧶",
+        "📦"
+      ]
+    },
+    {
+      "title": "Small Pets",
+      "emojis": [
+        "🐰",
+        "🐇",
+        "🐹",
+        "🐭",
+        "🐁",
+        "🦔",
+        "🐢",
+        "🦎",
+        "🐍",
+        "🐸",
+        "🐌",
+        "🥕",
+        "🌻",
+        "🥜"
+      ]
+    },
+    {
+      "title": "Birds & Fish",
+      "emojis": [
+        "🐦",
+        "🐤",
+        "🐥",
+        "🐣",
+        "🦜",
+        "🕊️",
+        "🦆",
+        "🐠",
+        "🐟",
+        "🐡",
+        "🫧",
+        "🪸"
+      ]
+    },
+    {
+      "title": "Love & Care",
+      "emojis": [
+        "❤️",
+        "💕",
+        "🥰",
+        "🤗",
+        "🏠",
+        "🛁",
+        "🧼",
+        "🪮",
+        "🩺",
+        "💊",
+        "🍖",
+        "🥣",
+        "🧸",
+        "🛏️",
+        "🎀"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🐶🦴🎾",
+      "title": "Good boy"
+    },
+    {
+      "text": "🐱🧶✨",
+      "title": "Kitty playtime"
+    },
+    {
+      "text": "🐾💕🏠",
+      "title": "Adopt, don't shop"
+    },
+    {
+      "text": "🐈‍⬛🌙✨",
+      "title": "Black cat magic"
+    },
+    {
+      "text": "🐶🐱💞",
+      "title": "Cats & dogs"
+    },
+    {
+      "text": "🐹🌻🥜",
+      "title": "Hamster snack time"
+    },
+    {
+      "text": "🐰🥕🌸",
+      "title": "Bunny love"
+    },
+    {
+      "text": "🐠🫧🌊",
+      "title": "Aquarium vibes"
+    },
+    {
+      "text": "🐾˚₊‧🐕‧₊˚🐾",
+      "title": "Puppy love"
+    },
+    {
+      "text": "😻😻😻",
+      "title": "So cute!"
+    },
+    {
+      "text": "🐶🛁🫧",
+      "title": "Bath time"
+    }
+  ],
+  "url": "https://emojiset.com/collection/pets-emoji"
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "summer-emoji",
+  "name": "Summer",
+  "group": "seasons",
+  "cover": "🏖️",
+  "description": "Summer emoji capture the sunniest season of the year: beach days, ocean waves, palm trees, watermelon, ice cream, sunglasses and pool time. Use them for vacation plans, heatwave chats and every sun-soaked photo you post between June and August.",
+  "emojis": [
+    "☀️",
+    "🌞",
+    "😎",
+    "🕶️",
+    "🥵",
+    "🔥",
+    "🌡️",
+    "🧴",
+    "🌅",
+    "🌈",
+    "💦",
+    "🪭",
+    "🏖️",
+    "🏝️",
+    "🌊",
+    "🐚",
+    "🦀",
+    "🐠",
+    "🐬",
+    "🐳",
+    "🦩",
+    "🌴",
+    "⛱️",
+    "⛵",
+    "🚤",
+    "🍉",
+    "🍦",
+    "🍧",
+    "🍨",
+    "🍹",
+    "🍍",
+    "🥥",
+    "🥭",
+    "🍋",
+    "🍓",
+    "🍒",
+    "🍑",
+    "🥤",
+    "🧃",
+    "🧋",
+    "🏊",
+    "🏄",
+    "🤿",
+    "🩱",
+    "👙",
+    "🩳",
+    "🩴",
+    "👒",
+    "🏐",
+    "🎣",
+    "🪁",
+    "🛝",
+    "✈️",
+    "🧳",
+    "🗺️",
+    "📸",
+    "🚗",
+    "🏕️",
+    "⛺",
+    "🎡",
+    "🎢",
+    "🎆",
+    "🌇"
+  ],
+  "sections": [
+    {
+      "title": "Sun & Heat",
+      "emojis": [
+        "☀️",
+        "🌞",
+        "😎",
+        "🕶️",
+        "🥵",
+        "🔥",
+        "🌡️",
+        "🧴",
+        "🌅",
+        "🌈",
+        "💦",
+        "🪭"
+      ]
+    },
+    {
+      "title": "Beach & Sea",
+      "emojis": [
+        "🏖️",
+        "🏝️",
+        "🌊",
+        "🐚",
+        "🦀",
+        "🐠",
+        "🐬",
+        "🐳",
+        "🦩",
+        "🌴",
+        "⛱️",
+        "⛵",
+        "🚤"
+      ]
+    },
+    {
+      "title": "Summer Treats",
+      "emojis": [
+        "🍉",
+        "🍦",
+        "🍧",
+        "🍨",
+        "🍹",
+        "🍍",
+        "🥥",
+        "🥭",
+        "🍋",
+        "🍓",
+        "🍒",
+        "🍑",
+        "🥤",
+        "🧃",
+        "🧋"
+      ]
+    },
+    {
+      "title": "Swim & Play",
+      "emojis": [
+        "🏊",
+        "🏄",
+        "🤿",
+        "🩱",
+        "👙",
+        "🩳",
+        "🩴",
+        "👒",
+        "🏐",
+        "🎣",
+        "🪁",
+        "🛝"
+      ]
+    },
+    {
+      "title": "Vacation",
+      "emojis": [
+        "✈️",
+        "🧳",
+        "🗺️",
+        "📸",
+        "🚗",
+        "🏕️",
+        "⛺",
+        "🎡",
+        "🎢",
+        "🎆",
+        "🌇"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🏖️🌊☀️",
+      "title": "Beach day"
+    },
+    {
+      "text": "🍉🍦🥵",
+      "title": "Too hot"
+    },
+    {
+      "text": "🌴😎🍹",
+      "title": "Vacation mode"
+    },
+    {
+      "text": "˚₊‧🐚‧₊˚🌊",
+      "title": "Ocean aesthetic"
+    },
+    {
+      "text": "☀️🍋🌻",
+      "title": "Sunny days"
+    },
+    {
+      "text": "🏊💦🩱",
+      "title": "Pool time"
+    },
+    {
+      "text": "🌅🌊🧡",
+      "title": "Summer sunset"
+    },
+    {
+      "text": "✈️🧳🏝️",
+      "title": "Trip time"
+    },
+    {
+      "text": "🍦🍧🍨♡",
+      "title": "Ice cream lover"
+    },
+    {
+      "text": "🏄🌊🤙",
+      "title": "Surf's up"
+    }
+  ],
+  "url": "https://emojiset.com/collection/summer-emoji"
+}

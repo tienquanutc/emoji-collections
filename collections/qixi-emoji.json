@@ -1,0 +1,172 @@
+{
+  "slug": "qixi-emoji",
+  "name": "Qixi Festival",
+  "group": "regional",
+  "cover": "💞",
+  "description": "Qixi, often called Chinese Valentine's Day, falls on the seventh day of the seventh lunar month, usually in August. It retells the legend of the Cowherd and the Weaver Girl, who meet once a year on a bridge of magpies across the Milky Way. Couples send flowers, gifts and heart emoji to celebrate love and longing.",
+  "emojis": [
+    "💞",
+    "💕",
+    "💖",
+    "💗",
+    "💓",
+    "💝",
+    "💘",
+    "❤️",
+    "🥰",
+    "😘",
+    "💑",
+    "💏",
+    "👩‍❤️‍👨",
+    "💍",
+    "🧑‍🌾",
+    "🐂",
+    "🐄",
+    "👸",
+    "🧵",
+    "🪡",
+    "🧶",
+    "🪢",
+    "🌾",
+    "🌉",
+    "🐦",
+    "🐦‍⬛",
+    "🕊️",
+    "🪽",
+    "🌌",
+    "⭐",
+    "🌟",
+    "✨",
+    "🌠",
+    "🌙",
+    "🌹",
+    "💐",
+    "🌷",
+    "🌸",
+    "🍫",
+    "🎁",
+    "💌",
+    "🧧",
+    "🍬",
+    "🕯️",
+    "🍷",
+    "🥂",
+    "🇨🇳",
+    "🇹🇼",
+    "🇭🇰"
+  ],
+  "sections": [
+    {
+      "title": "Love & Hearts",
+      "emojis": [
+        "💞",
+        "💕",
+        "💖",
+        "💗",
+        "💓",
+        "💝",
+        "💘",
+        "❤️",
+        "🥰",
+        "😘",
+        "💑",
+        "💏",
+        "👩‍❤️‍👨",
+        "💍"
+      ]
+    },
+    {
+      "title": "Cowherd & Weaver Girl",
+      "emojis": [
+        "🧑‍🌾",
+        "🐂",
+        "🐄",
+        "👸",
+        "🧵",
+        "🪡",
+        "🧶",
+        "🪢",
+        "🌾"
+      ]
+    },
+    {
+      "title": "Magpie Bridge & Stars",
+      "emojis": [
+        "🌉",
+        "🐦",
+        "🐦‍⬛",
+        "🕊️",
+        "🪽",
+        "🌌",
+        "⭐",
+        "🌟",
+        "✨",
+        "🌠",
+        "🌙"
+      ]
+    },
+    {
+      "title": "Flowers & Gifts",
+      "emojis": [
+        "🌹",
+        "💐",
+        "🌷",
+        "🌸",
+        "🍫",
+        "🎁",
+        "💌",
+        "🧧",
+        "🍬",
+        "🕯️",
+        "🍷",
+        "🥂",
+        "🇨🇳",
+        "🇹🇼",
+        "🇭🇰"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💞🌌💞",
+      "title": "Happy Qixi"
+    },
+    {
+      "text": "🐂🌉👸",
+      "title": "Cowherd meets Weaver"
+    },
+    {
+      "text": "🐦🌉🐦",
+      "title": "Magpie bridge"
+    },
+    {
+      "text": "🌹💝💌",
+      "title": "Qixi gifts"
+    },
+    {
+      "text": "⋆˚🌌˚⋆💕",
+      "title": "Starry love"
+    },
+    {
+      "text": "👩‍❤️‍👨🌙✨",
+      "title": "Together tonight"
+    },
+    {
+      "text": "💍💖🌹",
+      "title": "Forever love"
+    },
+    {
+      "text": "🧵🪡💫",
+      "title": "Weaving wishes"
+    },
+    {
+      "text": "♡🌠♡",
+      "title": "Wish upon a star"
+    },
+    {
+      "text": "🥂🌹🕯️",
+      "title": "Date night"
+    }
+  ],
+  "url": "https://emojiset.com/collection/qixi-emoji"
+}

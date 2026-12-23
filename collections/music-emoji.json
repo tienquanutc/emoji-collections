@@ -1,0 +1,216 @@
+{
+  "slug": "music-emoji",
+  "name": "Music",
+  "group": "lifestyle",
+  "cover": "🎵",
+  "description": "Music emoji let you share what is playing in your head: musical notes, headphones, microphones, guitars, pianos, drums, radios and people dancing. From rock concerts and karaoke nights to lo-fi study playlists, these symbols fit every genre and every mood.",
+  "emojis": [
+    "🎵",
+    "🎶",
+    "🎼",
+    "🔊",
+    "🔉",
+    "🔈",
+    "🔇",
+    "📢",
+    "🔔",
+    "🎚️",
+    "🎛️",
+    "▶️",
+    "⏸️",
+    "⏩",
+    "🔀",
+    "🔁",
+    "🎸",
+    "🎻",
+    "🎹",
+    "🥁",
+    "🪘",
+    "🎷",
+    "🎺",
+    "🪊",
+    "🪈",
+    "🪗",
+    "🪕",
+    "🪉",
+    "🪇",
+    "📯",
+    "🎐",
+    "🎧",
+    "🎙️",
+    "🎤",
+    "📻",
+    "💿",
+    "💽",
+    "📱",
+    "🔌",
+    "🎟️",
+    "🎫",
+    "🏟️",
+    "🎪",
+    "⛺",
+    "🎭",
+    "🎆",
+    "🎇",
+    "🧑‍🎤",
+    "👩‍🎤",
+    "👨‍🎤",
+    "💃",
+    "🕺",
+    "🧑‍🩰",
+    "👯",
+    "🪩",
+    "🙌",
+    "🤘",
+    "👏",
+    "🤠",
+    "😎",
+    "🤩",
+    "😌",
+    "🥹",
+    "😭",
+    "🥳",
+    "🎉",
+    "❤️‍🔥",
+    "🔥",
+    "✨"
+  ],
+  "sections": [
+    {
+      "title": "Notes & Sound",
+      "emojis": [
+        "🎵",
+        "🎶",
+        "🎼",
+        "🔊",
+        "🔉",
+        "🔈",
+        "🔇",
+        "📢",
+        "🔔",
+        "🎚️",
+        "🎛️",
+        "▶️",
+        "⏸️",
+        "⏩",
+        "🔀",
+        "🔁"
+      ]
+    },
+    {
+      "title": "Instruments",
+      "emojis": [
+        "🎸",
+        "🎻",
+        "🎹",
+        "🥁",
+        "🪘",
+        "🎷",
+        "🎺",
+        "🪊",
+        "🪈",
+        "🪗",
+        "🪕",
+        "🪉",
+        "🪇",
+        "📯",
+        "🎐"
+      ]
+    },
+    {
+      "title": "Gear & Live Shows",
+      "emojis": [
+        "🎧",
+        "🎙️",
+        "🎤",
+        "📻",
+        "💿",
+        "💽",
+        "📱",
+        "🔌",
+        "🎟️",
+        "🎫",
+        "🏟️",
+        "🎪",
+        "⛺",
+        "🎭",
+        "🎆",
+        "🎇"
+      ]
+    },
+    {
+      "title": "Dance & Vibes",
+      "emojis": [
+        "🧑‍🎤",
+        "👩‍🎤",
+        "👨‍🎤",
+        "💃",
+        "🕺",
+        "🧑‍🩰",
+        "👯",
+        "🪩",
+        "🙌",
+        "🤘",
+        "👏",
+        "🤠",
+        "😎",
+        "🤩",
+        "😌",
+        "🥹",
+        "😭",
+        "🥳",
+        "🎉",
+        "❤️‍🔥",
+        "🔥",
+        "✨"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "♪🎧🎶♪",
+      "title": "Music on"
+    },
+    {
+      "text": "🎸🔥🤘",
+      "title": "Rock on"
+    },
+    {
+      "text": "🎤🎵✨",
+      "title": "Karaoke night"
+    },
+    {
+      "text": "🪩💃🕺🎶",
+      "title": "Dance floor"
+    },
+    {
+      "text": "🎹🎼🎻",
+      "title": "Classical"
+    },
+    {
+      "text": "🔊💥⚡",
+      "title": "Bass drop"
+    },
+    {
+      "text": "🎟️🏟️❤️‍🔥",
+      "title": "Concert time"
+    },
+    {
+      "text": "▶️🎶❤️",
+      "title": "Now playing"
+    },
+    {
+      "text": "🎧🥹🎵",
+      "title": "In my feels"
+    },
+    {
+      "text": "📻🎵☕",
+      "title": "Morning playlist"
+    },
+    {
+      "text": "🥁🪘🪇",
+      "title": "Feel the beat"
+    }
+  ],
+  "url": "https://emojiset.com/collection/music-emoji"
+}

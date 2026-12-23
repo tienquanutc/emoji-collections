@@ -1,0 +1,189 @@
+{
+  "slug": "plants-emoji",
+  "name": "Plants",
+  "group": "lifestyle",
+  "cover": "🌿",
+  "description": "Plant emoji for nature lovers and proud plant parents: 🌿 herbs, 🍃 leaves, 🌳 trees, 🌵 cactus, 🪴 potted plants, 🍄 mushrooms, plus forests and 🏔️ mountains. Copy them in one click to show off your indoor jungle, share a hike or add a fresh green touch to any message.",
+  "emojis": [
+    "🌱",
+    "🌿",
+    "☘️",
+    "🍀",
+    "🍃",
+    "🍂",
+    "🍁",
+    "🌾",
+    "🎍",
+    "🌳",
+    "🌲",
+    "🌴",
+    "🎄",
+    "🎋",
+    "🪵",
+    "🪾",
+    "🪺",
+    "🪹",
+    "🌰",
+    "🪴",
+    "🌵",
+    "💧",
+    "🚿",
+    "🪣",
+    "🧤",
+    "🫙",
+    "🧑‍🌾",
+    "👩‍🌾",
+    "👨‍🌾",
+    "☀️",
+    "🍄",
+    "🍄‍🟫",
+    "🐿️",
+    "🦔",
+    "🦌",
+    "🦉",
+    "🦊",
+    "🐻",
+    "🐌",
+    "🐸",
+    "🪨",
+    "🏕️",
+    "🏔️",
+    "⛰️",
+    "🗻",
+    "🏞️",
+    "🌄",
+    "🌋",
+    "🏜️",
+    "🏝️",
+    "🌊",
+    "🌍",
+    "🌈",
+    "💚",
+    "♻️"
+  ],
+  "sections": [
+    {
+      "title": "Leaves & Herbs",
+      "emojis": [
+        "🌱",
+        "🌿",
+        "☘️",
+        "🍀",
+        "🍃",
+        "🍂",
+        "🍁",
+        "🌾",
+        "🎍"
+      ]
+    },
+    {
+      "title": "Trees",
+      "emojis": [
+        "🌳",
+        "🌲",
+        "🌴",
+        "🎄",
+        "🎋",
+        "🪵",
+        "🪾",
+        "🪺",
+        "🪹",
+        "🌰"
+      ]
+    },
+    {
+      "title": "Houseplants & Care",
+      "emojis": [
+        "🪴",
+        "🌵",
+        "💧",
+        "🚿",
+        "🪣",
+        "🧤",
+        "🫙",
+        "🧑‍🌾",
+        "👩‍🌾",
+        "👨‍🌾",
+        "☀️"
+      ]
+    },
+    {
+      "title": "Mushrooms & Forest",
+      "emojis": [
+        "🍄",
+        "🍄‍🟫",
+        "🐿️",
+        "🦔",
+        "🦌",
+        "🦉",
+        "🦊",
+        "🐻",
+        "🐌",
+        "🐸",
+        "🪨",
+        "🏕️"
+      ]
+    },
+    {
+      "title": "Mountains & Landscapes",
+      "emojis": [
+        "🏔️",
+        "⛰️",
+        "🗻",
+        "🏞️",
+        "🌄",
+        "🌋",
+        "🏜️",
+        "🏝️",
+        "🌊",
+        "🌍",
+        "🌈",
+        "💚",
+        "♻️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🌿🪴✨",
+      "title": "Plant parent"
+    },
+    {
+      "text": "🌲🌲🍄🌲",
+      "title": "Forest walk"
+    },
+    {
+      "text": "🌵☀️🏜️",
+      "title": "Desert vibes"
+    },
+    {
+      "text": "🍃˚₊‧🌱‧₊˚🍃",
+      "title": "Fresh & green"
+    },
+    {
+      "text": "🏔️🌲🏕️",
+      "title": "Into the wild"
+    },
+    {
+      "text": "🍄🐸🌿",
+      "title": "Forest friends"
+    },
+    {
+      "text": "🌱➡️🌳",
+      "title": "Keep growing"
+    },
+    {
+      "text": "🍂🍁🍂",
+      "title": "Autumn leaves"
+    },
+    {
+      "text": "💧🪴☀️",
+      "title": "Watering day"
+    },
+    {
+      "text": "🌍💚♻️",
+      "title": "Go green"
+    }
+  ],
+  "url": "https://emojiset.com/collection/plants-emoji"
+}

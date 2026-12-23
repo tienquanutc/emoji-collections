@@ -1,0 +1,191 @@
+{
+  "slug": "oktoberfest-emoji",
+  "name": "Oktoberfest",
+  "group": "regional",
+  "cover": "🍺",
+  "description": "Oktoberfest is the world's biggest beer festival, held in Munich from late September to the first Sunday in October with brass bands, huge tents and Bavarian food. These emoji bring together beer mugs 🍺, pretzels, sausages, lederhosen vibes, music and the German flag.",
+  "emojis": [
+    "🍺",
+    "🍻",
+    "🥂",
+    "🍷",
+    "🥃",
+    "🍾",
+    "🫗",
+    "🌾",
+    "🥤",
+    "🥨",
+    "🌭",
+    "🍗",
+    "🍖",
+    "🥩",
+    "🥓",
+    "🍞",
+    "🧀",
+    "🥔",
+    "🥬",
+    "🧅",
+    "🤎",
+    "💝",
+    "🍬",
+    "🍠",
+    "🪗",
+    "🎺",
+    "🪊",
+    "📯",
+    "🥁",
+    "🎶",
+    "🎤",
+    "🎪",
+    "⛺",
+    "🕺",
+    "💃",
+    "🫂",
+    "🥳",
+    "👏",
+    "🎡",
+    "🎢",
+    "🎠",
+    "🎈",
+    "🎫",
+    "🎊",
+    "🎆",
+    "🤩",
+    "🇩🇪",
+    "🇦🇹",
+    "💙",
+    "🤍",
+    "🔷",
+    "🔹",
+    "👗",
+    "🎩",
+    "🏔️",
+    "🏰",
+    "🍁",
+    "🍂"
+  ],
+  "sections": [
+    {
+      "title": "Beer & Drinks",
+      "emojis": [
+        "🍺",
+        "🍻",
+        "🥂",
+        "🍷",
+        "🥃",
+        "🍾",
+        "🫗",
+        "🌾",
+        "🥤"
+      ]
+    },
+    {
+      "title": "Bavarian Food",
+      "emojis": [
+        "🥨",
+        "🌭",
+        "🍗",
+        "🍖",
+        "🥩",
+        "🥓",
+        "🍞",
+        "🧀",
+        "🥔",
+        "🥬",
+        "🧅",
+        "🤎",
+        "💝",
+        "🍬",
+        "🍠"
+      ]
+    },
+    {
+      "title": "Music & Tents",
+      "emojis": [
+        "🪗",
+        "🎺",
+        "🪊",
+        "📯",
+        "🥁",
+        "🎶",
+        "🎤",
+        "🎪",
+        "⛺",
+        "🕺",
+        "💃",
+        "🫂",
+        "🥳",
+        "👏"
+      ]
+    },
+    {
+      "title": "Fairground Fun",
+      "emojis": [
+        "🎡",
+        "🎢",
+        "🎠",
+        "🎈",
+        "🎫",
+        "🎊",
+        "🎆",
+        "🤩"
+      ]
+    },
+    {
+      "title": "Bavarian Colors",
+      "emojis": [
+        "🇩🇪",
+        "🇦🇹",
+        "💙",
+        "🤍",
+        "🔷",
+        "🔹",
+        "👗",
+        "🎩",
+        "🏔️",
+        "🏰",
+        "🍁",
+        "🍂"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🍻🥨🇩🇪",
+      "title": "Happy Oktoberfest"
+    },
+    {
+      "text": "🍺🍻🍺",
+      "title": "Cheers"
+    },
+    {
+      "text": "🥨🌭🍺",
+      "title": "Beer & pretzels"
+    },
+    {
+      "text": "💙🤍💙🤍",
+      "title": "Bavarian blue & white"
+    },
+    {
+      "text": "🪗🎺🎶🕺",
+      "title": "Brass band party"
+    },
+    {
+      "text": "🎪🍻🫂",
+      "title": "Festival tent"
+    },
+    {
+      "text": "💝🤎🎡",
+      "title": "Gingerbread heart"
+    },
+    {
+      "text": "⋆🍺˚₊‧🍂‧₊˚🥨⋆",
+      "title": "Autumn beer vibes"
+    },
+    {
+      "text": "🇩🇪🍺🥳🎊",
+      "title": "Party in Munich"
+    }
+  ],
+  "url": "https://emojiset.com/collection/oktoberfest-emoji"
+}

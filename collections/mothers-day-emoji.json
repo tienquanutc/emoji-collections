@@ -1,0 +1,220 @@
+{
+  "slug": "mothers-day-emoji",
+  "name": "Mother's Day",
+  "group": "holidays",
+  "cover": "🌷",
+  "description": "Mother's Day honors moms, grandmas and every mother figure — on the second Sunday of May in the US, Canada and Australia, and on Mothering Sunday in March in the UK. Find 👩‍👧 moms and kids, 💐 flowers, 💖 hearts, gifts and breakfast-in-bed emoji to say thank you, Mom.",
+  "emojis": [
+    "👩",
+    "👵",
+    "🤱",
+    "👩‍🍼",
+    "🤰",
+    "👶",
+    "👧",
+    "👦",
+    "👩‍👧",
+    "👩‍👦",
+    "👩‍👧‍👦",
+    "👩‍👧‍👧",
+    "👩‍👦‍👦",
+    "👨‍👩‍👧‍👦",
+    "🧑‍🧒",
+    "👪",
+    "🫂",
+    "👭",
+    "🍼",
+    "🐣",
+    "🪺",
+    "💐",
+    "🌷",
+    "🌹",
+    "🌸",
+    "🌺",
+    "🌼",
+    "🌻",
+    "🪻",
+    "💮",
+    "🪷",
+    "🏵️",
+    "🌱",
+    "🦋",
+    "❤️",
+    "🩷",
+    "💖",
+    "💕",
+    "💞",
+    "💗",
+    "💝",
+    "🤍",
+    "🫶",
+    "🥰",
+    "😘",
+    "🤗",
+    "🥹",
+    "😇",
+    "🙏",
+    "💋",
+    "👑",
+    "🌟",
+    "🎁",
+    "💌",
+    "🎀",
+    "🧸",
+    "👜",
+    "💄",
+    "💅",
+    "💎",
+    "🖼️",
+    "📸",
+    "💆‍♀️",
+    "☕",
+    "🍵",
+    "🥐",
+    "🥞",
+    "🧇",
+    "🍳",
+    "🍓",
+    "🍰",
+    "🧁",
+    "🍫"
+  ],
+  "sections": [
+    {
+      "title": "Mom & Family",
+      "emojis": [
+        "👩",
+        "👵",
+        "🤱",
+        "👩‍🍼",
+        "🤰",
+        "👶",
+        "👧",
+        "👦",
+        "👩‍👧",
+        "👩‍👦",
+        "👩‍👧‍👦",
+        "👩‍👧‍👧",
+        "👩‍👦‍👦",
+        "👨‍👩‍👧‍👦",
+        "🧑‍🧒",
+        "👪",
+        "🫂",
+        "👭",
+        "🍼",
+        "🐣",
+        "🪺"
+      ]
+    },
+    {
+      "title": "Flowers for Mom",
+      "emojis": [
+        "💐",
+        "🌷",
+        "🌹",
+        "🌸",
+        "🌺",
+        "🌼",
+        "🌻",
+        "🪻",
+        "💮",
+        "🪷",
+        "🏵️",
+        "🌱",
+        "🦋"
+      ]
+    },
+    {
+      "title": "Love & Thanks",
+      "emojis": [
+        "❤️",
+        "🩷",
+        "💖",
+        "💕",
+        "💞",
+        "💗",
+        "💝",
+        "🤍",
+        "🫶",
+        "🥰",
+        "😘",
+        "🤗",
+        "🥹",
+        "😇",
+        "🙏",
+        "💋",
+        "👑",
+        "🌟"
+      ]
+    },
+    {
+      "title": "Gifts & Breakfast in Bed",
+      "emojis": [
+        "🎁",
+        "💌",
+        "🎀",
+        "🧸",
+        "👜",
+        "💄",
+        "💅",
+        "💎",
+        "🖼️",
+        "📸",
+        "💆‍♀️",
+        "☕",
+        "🍵",
+        "🥐",
+        "🥞",
+        "🧇",
+        "🍳",
+        "🍓",
+        "🍰",
+        "🧁",
+        "🍫"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💐👩‍👧💕",
+      "title": "Happy Mother's Day"
+    },
+    {
+      "text": "👩‍👧‍👦❤️",
+      "title": "Love You, Mom"
+    },
+    {
+      "text": "🤱💞",
+      "title": "Mom & Baby"
+    },
+    {
+      "text": "🌷🎁💌",
+      "title": "A Gift for Mom"
+    },
+    {
+      "text": "☕🥞🍓",
+      "title": "Breakfast in Bed"
+    },
+    {
+      "text": "👑💖",
+      "title": "Best Mom Ever"
+    },
+    {
+      "text": "🫂🩷",
+      "title": "Hugs for Mom"
+    },
+    {
+      "text": "✿🌷✿",
+      "title": "Soft Florals"
+    },
+    {
+      "text": "🙏💐❤️",
+      "title": "Thank You, Mom"
+    },
+    {
+      "text": "👵🌹💕",
+      "title": "For Grandma"
+    }
+  ],
+  "url": "https://emojiset.com/collection/mothers-day-emoji"
+}

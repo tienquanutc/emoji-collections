@@ -1,0 +1,231 @@
+{
+  "slug": "ramadan-emoji",
+  "name": "Ramadan",
+  "group": "regional",
+  "cover": "🌙",
+  "description": "Ramadan is the ninth month of the Islamic calendar, when Muslims fast from dawn to sunset, pray and give to charity; it moves about 11 days earlier each year and ends with Eid al-Fitr. This collection gathers the crescent moon 🌙, stars, mosques, prayer beads, iftar food, lanterns and Eid greetings.",
+  "emojis": [
+    "🌙",
+    "🌛",
+    "🌜",
+    "🌒",
+    "🌘",
+    "🌑",
+    "⭐",
+    "🌟",
+    "✨",
+    "💫",
+    "🌌",
+    "🌃",
+    "🌇",
+    "🌅",
+    "☪️",
+    "🕌",
+    "🕋",
+    "🛐",
+    "📿",
+    "🤲",
+    "🙏",
+    "🧎",
+    "📖",
+    "🧕",
+    "💚",
+    "🤍",
+    "🌴",
+    "🍽️",
+    "🥘",
+    "🍲",
+    "🫓",
+    "🥙",
+    "🧆",
+    "🍛",
+    "🍚",
+    "🥗",
+    "🍉",
+    "🍇",
+    "🍊",
+    "🍯",
+    "🥛",
+    "☕",
+    "🍵",
+    "🫖",
+    "💧",
+    "⏰",
+    "🕰️",
+    "🎉",
+    "🎊",
+    "🎈",
+    "🎁",
+    "🏮",
+    "🪔",
+    "🍬",
+    "🍭",
+    "🍪",
+    "🧁",
+    "🍰",
+    "💐",
+    "🌸",
+    "👗",
+    "🧒",
+    "🥳",
+    "🎀",
+    "🤝",
+    "💝",
+    "🫶",
+    "❤️",
+    "💰",
+    "🪙",
+    "🫂",
+    "👨‍👩‍👧‍👦",
+    "👪",
+    "🏠",
+    "🙌",
+    "😊"
+  ],
+  "sections": [
+    {
+      "title": "Moon & Stars",
+      "emojis": [
+        "🌙",
+        "🌛",
+        "🌜",
+        "🌒",
+        "🌘",
+        "🌑",
+        "⭐",
+        "🌟",
+        "✨",
+        "💫",
+        "🌌",
+        "🌃",
+        "🌇",
+        "🌅"
+      ]
+    },
+    {
+      "title": "Faith & Prayer",
+      "emojis": [
+        "☪️",
+        "🕌",
+        "🕋",
+        "🛐",
+        "📿",
+        "🤲",
+        "🙏",
+        "🧎",
+        "📖",
+        "🧕",
+        "💚",
+        "🤍"
+      ]
+    },
+    {
+      "title": "Iftar & Suhoor",
+      "emojis": [
+        "🌴",
+        "🍽️",
+        "🥘",
+        "🍲",
+        "🫓",
+        "🥙",
+        "🧆",
+        "🍛",
+        "🍚",
+        "🥗",
+        "🍉",
+        "🍇",
+        "🍊",
+        "🍯",
+        "🥛",
+        "☕",
+        "🍵",
+        "🫖",
+        "💧",
+        "⏰",
+        "🕰️"
+      ]
+    },
+    {
+      "title": "Eid Celebration",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🎈",
+        "🎁",
+        "🏮",
+        "🪔",
+        "🍬",
+        "🍭",
+        "🍪",
+        "🧁",
+        "🍰",
+        "💐",
+        "🌸",
+        "👗",
+        "🧒",
+        "🥳",
+        "🎀"
+      ]
+    },
+    {
+      "title": "Charity & Family",
+      "emojis": [
+        "🤝",
+        "💝",
+        "🫶",
+        "❤️",
+        "💰",
+        "🪙",
+        "🫂",
+        "👨‍👩‍👧‍👦",
+        "👪",
+        "🏠",
+        "🙌",
+        "😊"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🌙✨🕌",
+      "title": "Ramadan Mubarak"
+    },
+    {
+      "text": "☪️🌙⭐",
+      "title": "Ramadan Kareem"
+    },
+    {
+      "text": "🤲📿🕋",
+      "title": "Dua & Prayer"
+    },
+    {
+      "text": "🌇🍽️🌴",
+      "title": "Iftar Time"
+    },
+    {
+      "text": "🌅☕🥛🫓",
+      "title": "Suhoor Time"
+    },
+    {
+      "text": "˚₊‧🌙🏮‧₊˚",
+      "title": "Ramadan Nights"
+    },
+    {
+      "text": "🌙🎉🎁🍬",
+      "title": "Eid Mubarak"
+    },
+    {
+      "text": "🤝💝🍲",
+      "title": "Share the Blessings"
+    },
+    {
+      "text": "👨‍👩‍👧‍👦🍽️❤️",
+      "title": "Family Iftar"
+    },
+    {
+      "text": "🕌🌙⭐✨💚",
+      "title": "Blessed Month"
+    }
+  ],
+  "url": "https://emojiset.com/collection/ramadan-emoji"
+}

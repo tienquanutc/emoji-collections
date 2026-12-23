@@ -1,0 +1,225 @@
+{
+  "slug": "thank-you-emoji",
+  "name": "Thank You",
+  "group": "life",
+  "cover": "🙏",
+  "description": "Say thanks with more than words. This collection gathers the best thank you emoji: folded hands 🙏, bouquets, heart hands, hugging faces, warm smiles and little gifts. Use them to show gratitude to friends, family, colleagues and customers in any chat.",
+  "emojis": [
+    "🙏",
+    "🙇",
+    "🙇‍♀️",
+    "🙇‍♂️",
+    "🫶",
+    "🤝",
+    "👏",
+    "🙌",
+    "👍",
+    "🤗",
+    "🫂",
+    "🫡",
+    "💁‍♀️",
+    "👌",
+    "✌️",
+    "🤲",
+    "😊",
+    "🥰",
+    "😍",
+    "🥹",
+    "☺️",
+    "😇",
+    "😌",
+    "🙂",
+    "😁",
+    "😄",
+    "🤩",
+    "😘",
+    "🥲",
+    "😚",
+    "😸",
+    "❤️",
+    "🧡",
+    "💛",
+    "💚",
+    "💙",
+    "💜",
+    "🩷",
+    "🤍",
+    "💖",
+    "💗",
+    "💕",
+    "💞",
+    "💝",
+    "💓",
+    "❣️",
+    "💌",
+    "💐",
+    "🌹",
+    "🌷",
+    "🌸",
+    "🌻",
+    "🌼",
+    "🌺",
+    "🪷",
+    "🎁",
+    "🎀",
+    "🍫",
+    "🧁",
+    "🍰",
+    "🥂",
+    "🏆",
+    "🥇",
+    "✨",
+    "🌟",
+    "⭐",
+    "💫",
+    "🎉",
+    "🎊",
+    "🥳",
+    "☀️",
+    "🌈",
+    "💯"
+  ],
+  "sections": [
+    {
+      "title": "Gratitude Gestures",
+      "emojis": [
+        "🙏",
+        "🙇",
+        "🙇‍♀️",
+        "🙇‍♂️",
+        "🫶",
+        "🤝",
+        "👏",
+        "🙌",
+        "👍",
+        "🤗",
+        "🫂",
+        "🫡",
+        "💁‍♀️",
+        "👌",
+        "✌️",
+        "🤲"
+      ]
+    },
+    {
+      "title": "Warm Smiles",
+      "emojis": [
+        "😊",
+        "🥰",
+        "😍",
+        "🥹",
+        "☺️",
+        "😇",
+        "😌",
+        "🙂",
+        "😁",
+        "😄",
+        "🤩",
+        "😘",
+        "🥲",
+        "😚",
+        "😸"
+      ]
+    },
+    {
+      "title": "Hearts of Thanks",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💛",
+        "💚",
+        "💙",
+        "💜",
+        "🩷",
+        "🤍",
+        "💖",
+        "💗",
+        "💕",
+        "💞",
+        "💝",
+        "💓",
+        "❣️",
+        "💌"
+      ]
+    },
+    {
+      "title": "Flowers & Gifts",
+      "emojis": [
+        "💐",
+        "🌹",
+        "🌷",
+        "🌸",
+        "🌻",
+        "🌼",
+        "🌺",
+        "🪷",
+        "🎁",
+        "🎀",
+        "🍫",
+        "🧁",
+        "🍰",
+        "🥂",
+        "🏆",
+        "🥇"
+      ]
+    },
+    {
+      "title": "Sparkles & Cheers",
+      "emojis": [
+        "✨",
+        "🌟",
+        "⭐",
+        "💫",
+        "🎉",
+        "🎊",
+        "🥳",
+        "☀️",
+        "🌈",
+        "💯"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🙏✨",
+      "title": "Thank you"
+    },
+    {
+      "text": "🙏💖🥰",
+      "title": "Thanks so much"
+    },
+    {
+      "text": "💐🫶😊",
+      "title": "Grateful"
+    },
+    {
+      "text": "🙇‍♀️🙏",
+      "title": "Deeply thankful"
+    },
+    {
+      "text": "🤗💕",
+      "title": "Thanks, hugs"
+    },
+    {
+      "text": "🎁🎀💝",
+      "title": "Thanks for the gift"
+    },
+    {
+      "text": "🥳🎉🙏",
+      "title": "Thanks for the wishes"
+    },
+    {
+      "text": "˚₊‧🌷🤍‧₊˚",
+      "title": "Soft thanks"
+    },
+    {
+      "text": "🤝😊👍",
+      "title": "Thanks, colleague"
+    },
+    {
+      "text": "💯🙌✨",
+      "title": "You're the best"
+    }
+  ],
+  "url": "https://emojiset.com/collection/thank-you-emoji"
+}

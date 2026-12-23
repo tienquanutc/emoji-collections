@@ -1,0 +1,174 @@
+{
+  "slug": "winter-emoji",
+  "name": "Winter",
+  "group": "seasons",
+  "cover": "❄️",
+  "description": "Winter emoji capture the coldest season: snowflakes, snowmen, scarves, gloves, hot cocoa, skiing, ice and that frozen blue face. Use them for snow days, holiday trips to the mountains, cozy nights indoors and every chilly message from December to February.",
+  "emojis": [
+    "❄️",
+    "☃️",
+    "⛄",
+    "🌨️",
+    "🧊",
+    "🏔️",
+    "🗻",
+    "🌬️",
+    "🌫️",
+    "☁️",
+    "🌲",
+    "🧣",
+    "🧤",
+    "🧥",
+    "🧦",
+    "👢",
+    "🥾",
+    "🧶",
+    "🎿",
+    "☕",
+    "🍵",
+    "🫖",
+    "🥛",
+    "🍫",
+    "🍪",
+    "🍲",
+    "🫕",
+    "🍜",
+    "🥣",
+    "🔥",
+    "🕯️",
+    "🛌",
+    "⛷️",
+    "🏂",
+    "⛸️",
+    "🏒",
+    "🥌",
+    "🛷",
+    "🥶",
+    "🤧",
+    "😶‍🌫️",
+    "🐧",
+    "🐻‍❄️",
+    "🦭",
+    "🦌",
+    "🐺",
+    "🦉"
+  ],
+  "sections": [
+    {
+      "title": "Snow & Ice",
+      "emojis": [
+        "❄️",
+        "☃️",
+        "⛄",
+        "🌨️",
+        "🧊",
+        "🏔️",
+        "🗻",
+        "🌬️",
+        "🌫️",
+        "☁️",
+        "🌲"
+      ]
+    },
+    {
+      "title": "Warm Clothes",
+      "emojis": [
+        "🧣",
+        "🧤",
+        "🧥",
+        "🧦",
+        "👢",
+        "🥾",
+        "🧶",
+        "🎿"
+      ]
+    },
+    {
+      "title": "Hot Drinks & Comfort",
+      "emojis": [
+        "☕",
+        "🍵",
+        "🫖",
+        "🥛",
+        "🍫",
+        "🍪",
+        "🍲",
+        "🫕",
+        "🍜",
+        "🥣",
+        "🔥",
+        "🕯️",
+        "🛌"
+      ]
+    },
+    {
+      "title": "Winter Sports",
+      "emojis": [
+        "⛷️",
+        "🏂",
+        "🎿",
+        "⛸️",
+        "🏒",
+        "🥌",
+        "🛷"
+      ]
+    },
+    {
+      "title": "Cold Faces & Animals",
+      "emojis": [
+        "🥶",
+        "🤧",
+        "😶‍🌫️",
+        "🐧",
+        "🐻‍❄️",
+        "🦭",
+        "🦌",
+        "🐺",
+        "🦉"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "❄️☃️❄️",
+      "title": "Let it snow"
+    },
+    {
+      "text": "🧣☕🕯️",
+      "title": "Cozy winter"
+    },
+    {
+      "text": "🥶🧊❄️",
+      "title": "Freezing"
+    },
+    {
+      "text": "⛷️🏔️🎿",
+      "title": "Ski trip"
+    },
+    {
+      "text": "˚❄️｡⋆☃️⋆｡❄️˚",
+      "title": "Winter aesthetic"
+    },
+    {
+      "text": "🌨️🏠🔥",
+      "title": "Snowed in"
+    },
+    {
+      "text": "⛸️❄️✨",
+      "title": "Ice skating"
+    },
+    {
+      "text": "🐧🐻‍❄️❄️",
+      "title": "Polar friends"
+    },
+    {
+      "text": "☕🍫🍪",
+      "title": "Hot cocoa"
+    },
+    {
+      "text": "🛷⛄🌲",
+      "title": "Snow day"
+    }
+  ],
+  "url": "https://emojiset.com/collection/winter-emoji"
+}

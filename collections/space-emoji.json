@@ -1,0 +1,169 @@
+{
+  "slug": "space-emoji",
+  "name": "Space",
+  "group": "lifestyle",
+  "cover": "🌌",
+  "description": "Space emoji bring the whole universe to your keyboard: galaxies, planets, rockets, astronauts, aliens and every phase of the moon. Use them to talk about astronomy, a rocket launch, a starry night or simply to say something is out of this world.",
+  "emojis": [
+    "🌌",
+    "✨",
+    "⭐",
+    "🌟",
+    "💫",
+    "🌠",
+    "☄️",
+    "☀️",
+    "🌞",
+    "🔆",
+    "🌃",
+    "🕳️",
+    "🌀",
+    "💥",
+    "🪐",
+    "🌍",
+    "🌎",
+    "🌏",
+    "🌑",
+    "🌒",
+    "🌓",
+    "🌔",
+    "🌕",
+    "🌖",
+    "🌗",
+    "🌘",
+    "🌙",
+    "🌚",
+    "🌛",
+    "🌜",
+    "🌝",
+    "🚀",
+    "🛰️",
+    "🧑‍🚀",
+    "👨‍🚀",
+    "👩‍🚀",
+    "🔭",
+    "📡",
+    "🌐",
+    "🧭",
+    "🛸",
+    "👽",
+    "👾",
+    "🤖",
+    "🔮",
+    "🔦"
+  ],
+  "sections": [
+    {
+      "title": "Galaxy & Stars",
+      "emojis": [
+        "🌌",
+        "✨",
+        "⭐",
+        "🌟",
+        "💫",
+        "🌠",
+        "☄️",
+        "☀️",
+        "🌞",
+        "🔆",
+        "🌃",
+        "🕳️",
+        "🌀",
+        "💥"
+      ]
+    },
+    {
+      "title": "Planets & Moon",
+      "emojis": [
+        "🪐",
+        "🌍",
+        "🌎",
+        "🌏",
+        "🌑",
+        "🌒",
+        "🌓",
+        "🌔",
+        "🌕",
+        "🌖",
+        "🌗",
+        "🌘",
+        "🌙",
+        "🌚",
+        "🌛",
+        "🌜",
+        "🌝"
+      ]
+    },
+    {
+      "title": "Space Travel",
+      "emojis": [
+        "🚀",
+        "🛰️",
+        "🧑‍🚀",
+        "👨‍🚀",
+        "👩‍🚀",
+        "🔭",
+        "📡",
+        "🌐",
+        "🧭",
+        "🛸"
+      ]
+    },
+    {
+      "title": "Aliens & UFOs",
+      "emojis": [
+        "👽",
+        "👾",
+        "🛸",
+        "🤖",
+        "🔮",
+        "🔦",
+        "🌀",
+        "🕳️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🚀🌕✨",
+      "title": "To the moon"
+    },
+    {
+      "text": "🌌✨🪐",
+      "title": "Galaxy vibes"
+    },
+    {
+      "text": "⋆｡˚🌙˚｡⋆",
+      "title": "Moonlight"
+    },
+    {
+      "text": "👽🛸💫",
+      "title": "Alien visit"
+    },
+    {
+      "text": "🧑‍🚀🚀🪐",
+      "title": "Astronaut"
+    },
+    {
+      "text": "🌑🌒🌓🌔🌕",
+      "title": "Moon phases"
+    },
+    {
+      "text": "🔭✨🌠",
+      "title": "Stargazing"
+    },
+    {
+      "text": "🌍🛰️🌙",
+      "title": "In orbit"
+    },
+    {
+      "text": "✧˖°🪐⋆｡˚",
+      "title": "Aesthetic space"
+    },
+    {
+      "text": "🌠💫⭐",
+      "title": "Make a wish"
+    }
+  ],
+  "url": "https://emojiset.com/collection/space-emoji"
+}

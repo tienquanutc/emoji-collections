@@ -1,0 +1,230 @@
+{
+  "slug": "sad-emoji",
+  "name": "Sad",
+  "group": "feelings",
+  "cover": "😢",
+  "description": "Sad emoji for the days when words feel too heavy: pensive and crying faces, a broken heart, a wilted rose and a rain cloud. This collection gathers every gloomy, heartbroken and lonely emoji in one place so you can show how you really feel and copy it in one tap.",
+  "emojis": [
+    "😔",
+    "😞",
+    "😟",
+    "🙁",
+    "☹️",
+    "😢",
+    "😭",
+    "🥹",
+    "🥺",
+    "🥲",
+    "😥",
+    "😓",
+    "😩",
+    "😫",
+    "😖",
+    "😣",
+    "😧",
+    "🫤",
+    "😮‍💨",
+    "😶‍🌫️",
+    "🫥",
+    "🫩",
+    "😿",
+    "🙀",
+    "🙍",
+    "💔",
+    "❤️‍🩹",
+    "❣️",
+    "❤️",
+    "🖤",
+    "🩶",
+    "🤍",
+    "💙",
+    "🥀",
+    "🌹",
+    "💌",
+    "💍",
+    "🩹",
+    "🫀",
+    "🪦",
+    "🌧️",
+    "☔",
+    "⛈️",
+    "🌩️",
+    "☁️",
+    "🌫️",
+    "🌁",
+    "💧",
+    "🌊",
+    "🌂",
+    "❄️",
+    "🌬️",
+    "🍂",
+    "🍃",
+    "🪾",
+    "🌚",
+    "🌙",
+    "🌃",
+    "👤",
+    "🚶",
+    "🎧",
+    "🎵",
+    "☕",
+    "🕯️",
+    "⏳",
+    "📱",
+    "💭",
+    "💨",
+    "💤",
+    "🛏️",
+    "🪹",
+    "🕳️",
+    "🔇",
+    "🔕",
+    "🧸",
+    "👋",
+    "🫂",
+    "🙏"
+  ],
+  "sections": [
+    {
+      "title": "Sad Faces",
+      "emojis": [
+        "😔",
+        "😞",
+        "😟",
+        "🙁",
+        "☹️",
+        "😢",
+        "😭",
+        "🥹",
+        "🥺",
+        "🥲",
+        "😥",
+        "😓",
+        "😩",
+        "😫",
+        "😖",
+        "😣",
+        "😧",
+        "🫤",
+        "😮‍💨",
+        "😶‍🌫️",
+        "🫥",
+        "🫩",
+        "😿",
+        "🙀",
+        "🙍"
+      ]
+    },
+    {
+      "title": "Broken Hearts",
+      "emojis": [
+        "💔",
+        "❤️‍🩹",
+        "❣️",
+        "❤️",
+        "🖤",
+        "🩶",
+        "🤍",
+        "💙",
+        "🥀",
+        "🌹",
+        "💌",
+        "💍",
+        "🩹",
+        "🫀",
+        "🪦"
+      ]
+    },
+    {
+      "title": "Rainy Days",
+      "emojis": [
+        "🌧️",
+        "☔",
+        "⛈️",
+        "🌩️",
+        "☁️",
+        "🌫️",
+        "🌁",
+        "💧",
+        "🌊",
+        "🌂",
+        "❄️",
+        "🌬️",
+        "🍂",
+        "🍃",
+        "🪾",
+        "🌚",
+        "🌙",
+        "🌃"
+      ]
+    },
+    {
+      "title": "Lonely Vibes",
+      "emojis": [
+        "👤",
+        "🚶",
+        "🎧",
+        "🎵",
+        "☕",
+        "🕯️",
+        "⏳",
+        "📱",
+        "💭",
+        "💨",
+        "💤",
+        "🛏️",
+        "🪹",
+        "🕳️",
+        "🔇",
+        "🔕",
+        "🧸",
+        "👋",
+        "🫂",
+        "🙏"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💔🥀",
+      "title": "Heartbroken"
+    },
+    {
+      "text": "😢💧",
+      "title": "Tears"
+    },
+    {
+      "text": "🥺💔",
+      "title": "Hurt feelings"
+    },
+    {
+      "text": "😔🌧️",
+      "title": "Gloomy day"
+    },
+    {
+      "text": "🖤🥀🕯️",
+      "title": "Dark mood"
+    },
+    {
+      "text": "˚‧｡⋆💔⋆｡‧˚",
+      "title": "Sad aesthetic"
+    },
+    {
+      "text": "😭😭😭",
+      "title": "Crying hard"
+    },
+    {
+      "text": "🎧🌙😔",
+      "title": "Late-night sad"
+    },
+    {
+      "text": "🥲👍",
+      "title": "I'm fine, I guess"
+    },
+    {
+      "text": "❤️‍🩹✨",
+      "title": "Healing"
+    }
+  ],
+  "url": "https://emojiset.com/collection/sad-emoji"
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "sleepy-emoji",
+  "name": "Sleepy",
+  "group": "feelings",
+  "cover": "😴",
+  "description": "Sleepy emoji for those moments when your eyes are closing on their own: the sleeping face, zzz, yawning face and the new face with bags under the eyes. Add a bed, a soft cloud or a strong coffee to say you are exhausted, need a nap or are barely awake before the first cup.",
+  "emojis": [
+    "😴",
+    "😪",
+    "🥱",
+    "🫩",
+    "😫",
+    "😩",
+    "😌",
+    "😔",
+    "😮‍💨",
+    "🫠",
+    "😵‍💫",
+    "😵",
+    "🤤",
+    "😶‍🌫️",
+    "😑",
+    "🥴",
+    "🫥",
+    "🙀",
+    "😚",
+    "💤",
+    "🌙",
+    "🌜",
+    "🌛",
+    "🌚",
+    "🌃",
+    "🌌",
+    "🌟",
+    "⭐",
+    "✨",
+    "☁️",
+    "💫",
+    "💭",
+    "🦉",
+    "⏳",
+    "🕰️",
+    "⏰",
+    "🛏️",
+    "🛌",
+    "🛋️",
+    "🧸",
+    "🕯️",
+    "🛀",
+    "🛁",
+    "🥛",
+    "🍵",
+    "💊",
+    "🪫",
+    "🎑",
+    "🐑",
+    "🦥",
+    "🐨",
+    "🐈",
+    "☕",
+    "🫖",
+    "🧋",
+    "🥤",
+    "🧉",
+    "🔋",
+    "⚡",
+    "🌞",
+    "🌅",
+    "🐓",
+    "🤕",
+    "🧟"
+  ],
+  "sections": [
+    {
+      "title": "Sleepy faces",
+      "emojis": [
+        "😴",
+        "😪",
+        "🥱",
+        "🫩",
+        "😫",
+        "😩",
+        "😌",
+        "😔",
+        "😮‍💨",
+        "🫠",
+        "😵‍💫",
+        "😵",
+        "🤤",
+        "😶‍🌫️",
+        "😑",
+        "🥴",
+        "🫥",
+        "🙀",
+        "😚"
+      ]
+    },
+    {
+      "title": "Zzz and night",
+      "emojis": [
+        "💤",
+        "🌙",
+        "🌜",
+        "🌛",
+        "🌚",
+        "🌃",
+        "🌌",
+        "🌟",
+        "⭐",
+        "✨",
+        "☁️",
+        "💫",
+        "💭",
+        "🦉",
+        "⏳",
+        "🕰️",
+        "⏰"
+      ]
+    },
+    {
+      "title": "Bedtime",
+      "emojis": [
+        "🛏️",
+        "🛌",
+        "🛋️",
+        "🧸",
+        "🕯️",
+        "🛀",
+        "🛁",
+        "🥛",
+        "🍵",
+        "💊",
+        "🪫",
+        "🎑",
+        "🐑",
+        "🦥",
+        "🐨",
+        "🐈"
+      ]
+    },
+    {
+      "title": "Coffee rescue",
+      "emojis": [
+        "☕",
+        "🫖",
+        "🧋",
+        "🥤",
+        "🧉",
+        "🔋",
+        "⚡",
+        "🌞",
+        "🌅",
+        "🐓",
+        "🤕",
+        "🧟"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "😴💤",
+      "title": "Sleeping"
+    },
+    {
+      "text": "🥱☕",
+      "title": "Need coffee"
+    },
+    {
+      "text": "🫩🪫🫠",
+      "title": "Running on empty"
+    },
+    {
+      "text": "🌙😴✨",
+      "title": "Good night"
+    },
+    {
+      "text": "🛏️💤💤",
+      "title": "Nap time"
+    },
+    {
+      "text": "😫😮‍💨",
+      "title": "So tired"
+    },
+    {
+      "text": "˚₊‧☁️😴☁️‧₊˚",
+      "title": "Dreamy nap"
+    },
+    {
+      "text": "⏰😩☕",
+      "title": "Early morning"
+    },
+    {
+      "text": "☾🐑🐑💤⋆",
+      "title": "Counting sheep"
+    },
+    {
+      "text": "🦥🛋️💤",
+      "title": "Lazy day"
+    }
+  ],
+  "url": "https://emojiset.com/collection/sleepy-emoji"
+}

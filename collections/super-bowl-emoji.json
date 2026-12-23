@@ -1,0 +1,235 @@
+{
+  "slug": "super-bowl-emoji",
+  "name": "Super Bowl",
+  "group": "regional",
+  "cover": "🏈",
+  "description": "The Super Bowl is the NFL championship game, played on a Sunday in February and watched by millions at home, in bars and at big watch parties. Grab emoji for American football, the trophy, the stadium, the halftime show, wings, pizza and cold drinks to cheer on your team.",
+  "emojis": [
+    "🏈",
+    "🏆",
+    "🏟️",
+    "🥇",
+    "🏅",
+    "👑",
+    "🇺🇸",
+    "⏱️",
+    "🎯",
+    "🏃",
+    "💪",
+    "💥",
+    "🔥",
+    "🧢",
+    "🚩",
+    "🏁",
+    "🙌",
+    "👏",
+    "📣",
+    "📢",
+    "🥳",
+    "🤩",
+    "😱",
+    "🤯",
+    "😭",
+    "💯",
+    "👍",
+    "✊",
+    "🤘",
+    "❤️",
+    "🤍",
+    "💙",
+    "📺",
+    "📡",
+    "🎥",
+    "🎬",
+    "🎤",
+    "🎙️",
+    "🎶",
+    "🎸",
+    "🔊",
+    "💃",
+    "🕺",
+    "🪩",
+    "🎆",
+    "✨",
+    "🍗",
+    "🌶️",
+    "🍕",
+    "🍔",
+    "🌭",
+    "🌮",
+    "🌯",
+    "🥑",
+    "🍟",
+    "🍿",
+    "🥨",
+    "🧀",
+    "🥓",
+    "🍖",
+    "🥜",
+    "🥣",
+    "🍺",
+    "🍻",
+    "🥤",
+    "🥃",
+    "🎉",
+    "🎊",
+    "🎈",
+    "🛋️",
+    "🏡",
+    "👥",
+    "📆",
+    "🔔",
+    "🥂",
+    "😋"
+  ],
+  "sections": [
+    {
+      "title": "Game Day",
+      "emojis": [
+        "🏈",
+        "🏆",
+        "🏟️",
+        "🥇",
+        "🏅",
+        "👑",
+        "🇺🇸",
+        "⏱️",
+        "🎯",
+        "🏃",
+        "💪",
+        "💥",
+        "🔥",
+        "🧢",
+        "🚩",
+        "🏁"
+      ]
+    },
+    {
+      "title": "Fans & Cheering",
+      "emojis": [
+        "🙌",
+        "👏",
+        "📣",
+        "📢",
+        "🥳",
+        "🤩",
+        "😱",
+        "🤯",
+        "😭",
+        "💯",
+        "👍",
+        "✊",
+        "🤘",
+        "❤️",
+        "🤍",
+        "💙"
+      ]
+    },
+    {
+      "title": "Halftime Show & TV",
+      "emojis": [
+        "📺",
+        "📡",
+        "🎥",
+        "🎬",
+        "🎤",
+        "🎙️",
+        "🎶",
+        "🎸",
+        "🔊",
+        "💃",
+        "🕺",
+        "🪩",
+        "🎆",
+        "✨"
+      ]
+    },
+    {
+      "title": "Snacks & Drinks",
+      "emojis": [
+        "🍗",
+        "🌶️",
+        "🍕",
+        "🍔",
+        "🌭",
+        "🌮",
+        "🌯",
+        "🥑",
+        "🍟",
+        "🍿",
+        "🥨",
+        "🧀",
+        "🥓",
+        "🍖",
+        "🥜",
+        "🥣",
+        "🍺",
+        "🍻",
+        "🥤",
+        "🥃"
+      ]
+    },
+    {
+      "title": "Watch Party",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🎈",
+        "🛋️",
+        "🏡",
+        "👥",
+        "📆",
+        "🔔",
+        "🥂",
+        "😋"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🏈🏆🔥",
+      "title": "Game day"
+    },
+    {
+      "text": "🏈📺🍕🍺",
+      "title": "Watch party"
+    },
+    {
+      "text": "🍗🌶️🏈",
+      "title": "Wings & football"
+    },
+    {
+      "text": "🏈🏟️📣",
+      "title": "Let's go!"
+    },
+    {
+      "text": "🎤🎶✨",
+      "title": "Halftime show"
+    },
+    {
+      "text": "🏆🥇🎉",
+      "title": "Champions"
+    },
+    {
+      "text": "🇺🇸🏈❤️🤍💙",
+      "title": "Super Bowl Sunday"
+    },
+    {
+      "text": "🙌🏈💯",
+      "title": "Touchdown!"
+    },
+    {
+      "text": "😱🏈⏱️",
+      "title": "Nail-biter"
+    },
+    {
+      "text": "🍿📺😂",
+      "title": "Super Bowl ads"
+    },
+    {
+      "text": "🌮🥑🍻",
+      "title": "Snack spread"
+    }
+  ],
+  "url": "https://emojiset.com/collection/super-bowl-emoji"
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "tanabata-emoji",
+  "name": "Tanabata",
+  "group": "regional",
+  "cover": "🎋",
+  "description": "Tanabata, the Japanese Star Festival on 7 July, celebrates the yearly meeting of the star lovers Orihime and Hikoboshi across the Milky Way. People write wishes on colorful paper strips and tie them to bamboo branches, then enjoy summer festivals in yukata. These bamboo, star and Milky Way emoji capture that dreamy night.",
+  "emojis": [
+    "🎋",
+    "📜",
+    "📝",
+    "✍️",
+    "🖊️",
+    "🎊",
+    "🎀",
+    "🙏",
+    "🤞",
+    "🍀",
+    "💖",
+    "🌈",
+    "🌌",
+    "⭐",
+    "🌟",
+    "✨",
+    "💫",
+    "🌠",
+    "🌃",
+    "🌙",
+    "🔭",
+    "🪐",
+    "👸",
+    "🤴",
+    "💑",
+    "👫",
+    "💕",
+    "💞",
+    "💌",
+    "🌉",
+    "🐦",
+    "🐄",
+    "🧵",
+    "🪡",
+    "🧶",
+    "👘",
+    "🎆",
+    "🎇",
+    "🏮",
+    "🎐",
+    "🪭",
+    "🍉",
+    "🍧",
+    "🍡",
+    "🍜",
+    "🎶",
+    "☔",
+    "🌧️",
+    "🇯🇵"
+  ],
+  "sections": [
+    {
+      "title": "Bamboo & Wishes",
+      "emojis": [
+        "🎋",
+        "📜",
+        "📝",
+        "✍️",
+        "🖊️",
+        "🎊",
+        "🎀",
+        "🙏",
+        "🤞",
+        "🍀",
+        "💖",
+        "🌈"
+      ]
+    },
+    {
+      "title": "Stars & Milky Way",
+      "emojis": [
+        "🌌",
+        "⭐",
+        "🌟",
+        "✨",
+        "💫",
+        "🌠",
+        "🌃",
+        "🌙",
+        "🔭",
+        "🪐"
+      ]
+    },
+    {
+      "title": "Star-Crossed Lovers",
+      "emojis": [
+        "👸",
+        "🤴",
+        "💑",
+        "👫",
+        "💕",
+        "💞",
+        "💌",
+        "🌉",
+        "🐦",
+        "🐄",
+        "🧵",
+        "🪡",
+        "🧶"
+      ]
+    },
+    {
+      "title": "Summer Festival",
+      "emojis": [
+        "👘",
+        "🎆",
+        "🎇",
+        "🏮",
+        "🎐",
+        "🪭",
+        "🍉",
+        "🍧",
+        "🍡",
+        "🍜",
+        "🎶",
+        "☔",
+        "🌧️",
+        "🇯🇵"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🎋✨🌌",
+      "title": "Happy Tanabata"
+    },
+    {
+      "text": "🎋📜🙏",
+      "title": "Make a wish"
+    },
+    {
+      "text": "⭐🌌⭐",
+      "title": "Milky Way"
+    },
+    {
+      "text": "👸🌉🤴",
+      "title": "Orihime & Hikoboshi"
+    },
+    {
+      "text": "˚₊‧🎋‧₊˚",
+      "title": "Bamboo aesthetic"
+    },
+    {
+      "text": "🌠💫✨",
+      "title": "Shooting stars"
+    },
+    {
+      "text": "👘🎆🍉",
+      "title": "Summer festival"
+    },
+    {
+      "text": "☔🌌🙏",
+      "title": "Hoping for clear skies"
+    },
+    {
+      "text": "💞⋆🌌⋆💞",
+      "title": "Starry love"
+    },
+    {
+      "text": "🎋🎐🌙",
+      "title": "Summer night"
+    }
+  ],
+  "url": "https://emojiset.com/collection/tanabata-emoji"
+}

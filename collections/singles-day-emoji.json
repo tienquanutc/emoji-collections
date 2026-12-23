@@ -1,0 +1,213 @@
+{
+  "slug": "singles-day-emoji",
+  "name": "Singles' Day",
+  "group": "regional",
+  "cover": "🛍️",
+  "description": "Singles' Day on 11 November (11.11) started in China as a playful holiday for single people, named after its four number ones. It has grown into the world's biggest online shopping festival, with flash sales, packed carts and nonstop deliveries. These shopping bag, sale, parcel and solo-life emoji fit every 11.11 moment.",
+  "emojis": [
+    "🛍️",
+    "🛒",
+    "👜",
+    "👛",
+    "👗",
+    "👟",
+    "👠",
+    "💄",
+    "🎧",
+    "⌚",
+    "📱",
+    "💻",
+    "🕶️",
+    "🧴",
+    "🏷️",
+    "💸",
+    "💰",
+    "💵",
+    "💳",
+    "🤑",
+    "🔥",
+    "⚡",
+    "⏰",
+    "⌛",
+    "🎯",
+    "📣",
+    "🚨",
+    "🉐",
+    "🈹",
+    "🆓",
+    "💯",
+    "🧾",
+    "📦",
+    "🚚",
+    "🛵",
+    "📬",
+    "📮",
+    "🏠",
+    "🚪",
+    "📲",
+    "✅",
+    "💨",
+    "🙋",
+    "🧍",
+    "🕺",
+    "💃",
+    "😎",
+    "🥳",
+    "🍿",
+    "📺",
+    "🎮",
+    "🍜",
+    "🧋",
+    "🍕",
+    "🛋️",
+    "🐈",
+    "😌",
+    "🙃",
+    "🤷",
+    "1️⃣",
+    "☝️",
+    "🥇",
+    "🏆",
+    "🥢",
+    "🕚",
+    "🔢",
+    "🎉"
+  ],
+  "sections": [
+    {
+      "title": "Shopping Spree",
+      "emojis": [
+        "🛍️",
+        "🛒",
+        "👜",
+        "👛",
+        "👗",
+        "👟",
+        "👠",
+        "💄",
+        "🎧",
+        "⌚",
+        "📱",
+        "💻",
+        "🕶️",
+        "🧴"
+      ]
+    },
+    {
+      "title": "Sales & Deals",
+      "emojis": [
+        "🏷️",
+        "💸",
+        "💰",
+        "💵",
+        "💳",
+        "🤑",
+        "🔥",
+        "⚡",
+        "⏰",
+        "⌛",
+        "🎯",
+        "📣",
+        "🚨",
+        "🉐",
+        "🈹",
+        "🆓",
+        "💯",
+        "🧾"
+      ]
+    },
+    {
+      "title": "Delivery",
+      "emojis": [
+        "📦",
+        "🚚",
+        "🛵",
+        "📬",
+        "📮",
+        "🏠",
+        "🚪",
+        "📲",
+        "✅",
+        "💨"
+      ]
+    },
+    {
+      "title": "Single Life",
+      "emojis": [
+        "🙋",
+        "🧍",
+        "🕺",
+        "💃",
+        "😎",
+        "🥳",
+        "🍿",
+        "📺",
+        "🎮",
+        "🍜",
+        "🧋",
+        "🍕",
+        "🛋️",
+        "🐈",
+        "😌",
+        "🙃",
+        "🤷"
+      ]
+    },
+    {
+      "title": "Number Ones",
+      "emojis": [
+        "1️⃣",
+        "☝️",
+        "🥇",
+        "🏆",
+        "🥢",
+        "🕚",
+        "🔢",
+        "🎉"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "1️⃣1️⃣·1️⃣1️⃣",
+      "title": "Double 11"
+    },
+    {
+      "text": "🛍️🛒💸",
+      "title": "Shopping spree"
+    },
+    {
+      "text": "🔥🏷️⚡",
+      "title": "Flash sale"
+    },
+    {
+      "text": "📦🚚💨",
+      "title": "On its way"
+    },
+    {
+      "text": "🙋☝️😎",
+      "title": "Single and proud"
+    },
+    {
+      "text": "🍿📺🛋️",
+      "title": "Solo night in"
+    },
+    {
+      "text": "🛒💳😅",
+      "title": "Cart full, wallet empty"
+    },
+    {
+      "text": "🤑🎉🛍️",
+      "title": "Big deals"
+    },
+    {
+      "text": "⏰⚡🛒",
+      "title": "Midnight countdown"
+    },
+    {
+      "text": "⋆˚🛍️˚⋆",
+      "title": "Haul aesthetic"
+    }
+  ],
+  "url": "https://emojiset.com/collection/singles-day-emoji"
+}

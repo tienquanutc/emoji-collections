@@ -1,0 +1,180 @@
+{
+  "slug": "remembrance-day-emoji",
+  "name": "Remembrance Day",
+  "group": "holidays",
+  "cover": "🌺",
+  "description": "Remembrance Day, also known as Armistice Day and as Veterans Day in the US, is observed on 11 November to honour those who served and died in war. Here you will find respectful emoji such as the red flower standing in for the poppy, the dove of peace, candles, a salute, military medals and national flags for messages of remembrance.",
+  "emojis": [
+    "🌺",
+    "🌹",
+    "🥀",
+    "💐",
+    "🏵️",
+    "🌷",
+    "🍂",
+    "🍁",
+    "🌾",
+    "🕊️",
+    "☮️",
+    "🕯️",
+    "🙏",
+    "🙇",
+    "🤍",
+    "🖤",
+    "❤️",
+    "🕚",
+    "🕰️",
+    "⏳",
+    "🌅",
+    "🌄",
+    "🌙",
+    "⭐",
+    "✨",
+    "🫡",
+    "🎖️",
+    "🏅",
+    "🪖",
+    "💂",
+    "🎺",
+    "🪦",
+    "🏛️",
+    "⚓",
+    "🛩️",
+    "🚢",
+    "📜",
+    "🔔",
+    "🗓️",
+    "🇬🇧",
+    "🇨🇦",
+    "🇦🇺",
+    "🇳🇿",
+    "🇺🇸",
+    "🇫🇷",
+    "🇧🇪",
+    "🇵🇱",
+    "🇿🇦",
+    "🇮🇳",
+    "🇮🇪",
+    "🇳🇱"
+  ],
+  "sections": [
+    {
+      "title": "Remembrance Flowers",
+      "emojis": [
+        "🌺",
+        "🌹",
+        "🥀",
+        "💐",
+        "🏵️",
+        "🌷",
+        "🍂",
+        "🍁",
+        "🌾"
+      ]
+    },
+    {
+      "title": "Peace & Reflection",
+      "emojis": [
+        "🕊️",
+        "☮️",
+        "🕯️",
+        "🙏",
+        "🙇",
+        "🤍",
+        "🖤",
+        "❤️",
+        "🕚",
+        "🕰️",
+        "⏳",
+        "🌅",
+        "🌄",
+        "🌙",
+        "⭐",
+        "✨"
+      ]
+    },
+    {
+      "title": "Service & Honour",
+      "emojis": [
+        "🫡",
+        "🎖️",
+        "🏅",
+        "🪖",
+        "💂",
+        "🎺",
+        "🪦",
+        "🏛️",
+        "⚓",
+        "🛩️",
+        "🚢",
+        "📜",
+        "🔔",
+        "🗓️"
+      ]
+    },
+    {
+      "title": "Flags",
+      "emojis": [
+        "🇬🇧",
+        "🇨🇦",
+        "🇦🇺",
+        "🇳🇿",
+        "🇺🇸",
+        "🇫🇷",
+        "🇧🇪",
+        "🇵🇱",
+        "🇿🇦",
+        "🇮🇳",
+        "🇮🇪",
+        "🇳🇱"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🌺🕊️🕯️",
+      "title": "Lest We Forget"
+    },
+    {
+      "text": "🫡🎖️",
+      "title": "We Honour You"
+    },
+    {
+      "text": "🌺🌺🌺",
+      "title": "Poppy Field"
+    },
+    {
+      "text": "🕚🤍🙏",
+      "title": "Two Minutes' Silence"
+    },
+    {
+      "text": "🕯️🙏",
+      "title": "In Memory"
+    },
+    {
+      "text": "🎖️🇺🇸🫡",
+      "title": "Veterans Day"
+    },
+    {
+      "text": "🌺🇬🇧",
+      "title": "UK Remembrance"
+    },
+    {
+      "text": "🌺🇨🇦",
+      "title": "Canada Remembers"
+    },
+    {
+      "text": "🕊️☮️🤍",
+      "title": "Peace"
+    },
+    {
+      "text": "🇵🇱🤍❤️",
+      "title": "11 November in Poland"
+    },
+    {
+      "text": "🎺🌅🌺",
+      "title": "The Last Post"
+    }
+  ],
+  "url": "https://emojiset.com/collection/remembrance-day-emoji"
+}

@@ -1,0 +1,245 @@
+{
+  "slug": "olympics-emoji",
+  "name": "Olympics",
+  "group": "sports",
+  "cover": "🏅",
+  "description": "Olympics emoji bring the Summer Games to your chats: gold, silver and bronze medals, the podium, runners, swimmers, gymnasts, ball sports and national flags. With Los Angeles hosting in July 2028, they are ready for cheering on athletes, medal counts and new events like flag football and cricket.",
+  "emojis": [
+    "🏅",
+    "🥇",
+    "🥈",
+    "🥉",
+    "🏆",
+    "🎖️",
+    "👑",
+    "🔥",
+    "🏟️",
+    "⏱️",
+    "🎉",
+    "✨",
+    "🏃",
+    "🏃‍♀️",
+    "🤸",
+    "🏋️",
+    "🤺",
+    "🥊",
+    "🤼",
+    "🥋",
+    "🧗",
+    "🏹",
+    "🎯",
+    "🚴",
+    "🚵",
+    "🏇",
+    "🛹",
+    "🏌️",
+    "🏊",
+    "🏊‍♀️",
+    "🤽",
+    "🚣",
+    "🛶",
+    "🏄",
+    "⛵",
+    "🌊",
+    "💦",
+    "⚽",
+    "🏀",
+    "🏐",
+    "🎾",
+    "🏓",
+    "🏸",
+    "🏑",
+    "🤾",
+    "⛹️",
+    "🏈",
+    "🏏",
+    "🥍",
+    "⚾",
+    "🥎",
+    "📣",
+    "🙌",
+    "👏",
+    "💪",
+    "🎊",
+    "🇺🇸",
+    "🇨🇳",
+    "🇯🇵",
+    "🇬🇧",
+    "🇫🇷",
+    "🇦🇺",
+    "🇩🇪",
+    "🇮🇹",
+    "🇳🇱",
+    "🇰🇷",
+    "🇧🇷",
+    "🇨🇦",
+    "🇯🇲",
+    "🇰🇪",
+    "🇮🇳",
+    "🇲🇽",
+    "🇪🇸",
+    "🌴",
+    "🎬",
+    "🌇",
+    "☀️",
+    "🏖️",
+    "🌉",
+    "🎟️"
+  ],
+  "sections": [
+    {
+      "title": "Medals & Podium",
+      "emojis": [
+        "🏅",
+        "🥇",
+        "🥈",
+        "🥉",
+        "🏆",
+        "🎖️",
+        "👑",
+        "🔥",
+        "🏟️",
+        "⏱️",
+        "🎉",
+        "✨"
+      ]
+    },
+    {
+      "title": "Athletics & Combat",
+      "emojis": [
+        "🏃",
+        "🏃‍♀️",
+        "🤸",
+        "🏋️",
+        "🤺",
+        "🥊",
+        "🤼",
+        "🥋",
+        "🧗",
+        "🏹",
+        "🎯",
+        "🚴",
+        "🚵",
+        "🏇",
+        "🛹",
+        "🏌️"
+      ]
+    },
+    {
+      "title": "Water Sports",
+      "emojis": [
+        "🏊",
+        "🏊‍♀️",
+        "🤽",
+        "🚣",
+        "🛶",
+        "🏄",
+        "⛵",
+        "🌊",
+        "💦"
+      ]
+    },
+    {
+      "title": "Ball Sports",
+      "emojis": [
+        "⚽",
+        "🏀",
+        "🏐",
+        "🎾",
+        "🏓",
+        "🏸",
+        "🏑",
+        "🤾",
+        "⛹️",
+        "🏈",
+        "🏏",
+        "🥍",
+        "⚾",
+        "🥎"
+      ]
+    },
+    {
+      "title": "Fans & Flags",
+      "emojis": [
+        "📣",
+        "🙌",
+        "👏",
+        "💪",
+        "🎊",
+        "🇺🇸",
+        "🇨🇳",
+        "🇯🇵",
+        "🇬🇧",
+        "🇫🇷",
+        "🇦🇺",
+        "🇩🇪",
+        "🇮🇹",
+        "🇳🇱",
+        "🇰🇷",
+        "🇧🇷",
+        "🇨🇦",
+        "🇯🇲",
+        "🇰🇪",
+        "🇮🇳",
+        "🇲🇽",
+        "🇪🇸"
+      ]
+    },
+    {
+      "title": "Los Angeles",
+      "emojis": [
+        "🇺🇸",
+        "🌴",
+        "🎬",
+        "🌇",
+        "☀️",
+        "🏖️",
+        "🌉",
+        "🎟️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🥇🥈🥉",
+      "title": "Podium"
+    },
+    {
+      "text": "🥇🔥🙌",
+      "title": "Gold medal"
+    },
+    {
+      "text": "🏃💨🏁",
+      "title": "Sprint finish"
+    },
+    {
+      "text": "🏊‍♀️💦🏅",
+      "title": "Swim champion"
+    },
+    {
+      "text": "🤸✨💯",
+      "title": "Perfect ten"
+    },
+    {
+      "text": "📣🎉🏟️",
+      "title": "Go team"
+    },
+    {
+      "text": "🔥🏅🌍",
+      "title": "Olympic spirit"
+    },
+    {
+      "text": "🏋️💪🥇",
+      "title": "Strong win"
+    },
+    {
+      "text": "🇺🇸🌴🏅",
+      "title": "LA Games"
+    },
+    {
+      "text": "🏐🏖️☀️",
+      "title": "Beach volleyball"
+    }
+  ],
+  "url": "https://emojiset.com/collection/olympics-emoji"
+}

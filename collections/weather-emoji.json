@@ -1,0 +1,199 @@
+{
+  "slug": "weather-emoji",
+  "name": "Weather",
+  "group": "lifestyle",
+  "cover": "🌦️",
+  "description": "Weather emoji for every forecast: ☀️ sun, ☁️ clouds, 🌧️ rain, ⛈️ storms, ❄️ snow, 🌬️ wind, 🌈 rainbows, 🌡️ thermometers and ☔ umbrellas. Copy them in one click to describe today's sky, warn friends about a storm or share how the season feels where you live.",
+  "emojis": [
+    "☀️",
+    "🌞",
+    "🌤️",
+    "⛅",
+    "🌥️",
+    "☁️",
+    "🌦️",
+    "🌫️",
+    "🌅",
+    "🌇",
+    "😎",
+    "🕶️",
+    "🌧️",
+    "⛈️",
+    "🌩️",
+    "⚡",
+    "☔",
+    "☂️",
+    "🌂",
+    "💧",
+    "💦",
+    "🌊",
+    "🌪️",
+    "🌀",
+    "🌈",
+    "⚠️",
+    "❄️",
+    "🌨️",
+    "☃️",
+    "⛄",
+    "🧊",
+    "🥶",
+    "🧣",
+    "🧤",
+    "🧥",
+    "⛷️",
+    "🏂",
+    "🌡️",
+    "🥵",
+    "🔥",
+    "🏜️",
+    "🍦",
+    "🪭",
+    "🌬️",
+    "💨",
+    "🍃",
+    "🪁",
+    "🎐",
+    "🌙",
+    "🌛",
+    "🌝",
+    "🌚",
+    "🌑",
+    "🌕",
+    "⭐",
+    "🌟",
+    "🌠",
+    "🌌",
+    "☄️",
+    "✨"
+  ],
+  "sections": [
+    {
+      "title": "Sun & Clouds",
+      "emojis": [
+        "☀️",
+        "🌞",
+        "🌤️",
+        "⛅",
+        "🌥️",
+        "☁️",
+        "🌦️",
+        "🌫️",
+        "🌅",
+        "🌇",
+        "😎",
+        "🕶️"
+      ]
+    },
+    {
+      "title": "Rain & Storms",
+      "emojis": [
+        "🌧️",
+        "⛈️",
+        "🌩️",
+        "⚡",
+        "☔",
+        "☂️",
+        "🌂",
+        "💧",
+        "💦",
+        "🌊",
+        "🌪️",
+        "🌀",
+        "🌈",
+        "⚠️"
+      ]
+    },
+    {
+      "title": "Snow & Cold",
+      "emojis": [
+        "❄️",
+        "🌨️",
+        "☃️",
+        "⛄",
+        "🧊",
+        "🥶",
+        "🧣",
+        "🧤",
+        "🧥",
+        "⛷️",
+        "🏂"
+      ]
+    },
+    {
+      "title": "Heat & Wind",
+      "emojis": [
+        "🌡️",
+        "🥵",
+        "🔥",
+        "🏜️",
+        "🍦",
+        "🪭",
+        "🌬️",
+        "💨",
+        "🍃",
+        "🪁",
+        "🎐"
+      ]
+    },
+    {
+      "title": "Sky & Night",
+      "emojis": [
+        "🌙",
+        "🌛",
+        "🌝",
+        "🌚",
+        "🌑",
+        "🌕",
+        "⭐",
+        "🌟",
+        "🌠",
+        "🌌",
+        "☄️",
+        "✨"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "☀️😎🕶️",
+      "title": "Sunny day"
+    },
+    {
+      "text": "🌧️☔🏠",
+      "title": "Rainy day in"
+    },
+    {
+      "text": "⛈️⚡🌩️",
+      "title": "Thunderstorm"
+    },
+    {
+      "text": "❄️☃️🧣",
+      "title": "Snow day"
+    },
+    {
+      "text": "🌦️🌈✨",
+      "title": "After the rain"
+    },
+    {
+      "text": "🥵🌡️🔥",
+      "title": "Heatwave"
+    },
+    {
+      "text": "🌬️🍃💨",
+      "title": "Windy day"
+    },
+    {
+      "text": "☁️˚₊‧🌙‧₊˚☁️",
+      "title": "Dreamy night sky"
+    },
+    {
+      "text": "🌪️🌀⚠️",
+      "title": "Storm warning"
+    },
+    {
+      "text": "🥶🧊❄️",
+      "title": "Freezing cold"
+    }
+  ],
+  "url": "https://emojiset.com/collection/weather-emoji"
+}

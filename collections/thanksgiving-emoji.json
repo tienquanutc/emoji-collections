@@ -1,0 +1,180 @@
+{
+  "slug": "thanksgiving-emoji",
+  "name": "Thanksgiving",
+  "group": "regional",
+  "cover": "🦃",
+  "description": "Thanksgiving is celebrated in the United States on the fourth Thursday of November, when families gather for turkey dinner, pumpkin pie and football while sharing what they are grateful for. These emoji bring together the turkey 🦃, pie, corn, autumn leaves, family and heartfelt thanks.",
+  "emojis": [
+    "🦃",
+    "🍗",
+    "🥧",
+    "🌽",
+    "🥔",
+    "🍠",
+    "🍞",
+    "🧈",
+    "🥗",
+    "🍲",
+    "🧀",
+    "🍷",
+    "☕",
+    "🍽️",
+    "😋",
+    "🍁",
+    "🍂",
+    "🍃",
+    "🎃",
+    "🌾",
+    "🍎",
+    "🍏",
+    "🍐",
+    "🍇",
+    "🌰",
+    "🍄",
+    "🥕",
+    "🌳",
+    "🧺",
+    "👪",
+    "🧑‍🧑‍🧒‍🧒",
+    "🫂",
+    "🏡",
+    "🙏",
+    "🫶",
+    "🥰",
+    "😇",
+    "🧡",
+    "🤎",
+    "💛",
+    "❤️",
+    "🕯️",
+    "✨",
+    "🏈",
+    "🏟️",
+    "📺",
+    "🏆",
+    "🛋️",
+    "🍿",
+    "🎈",
+    "🇺🇸",
+    "🇨🇦",
+    "🎉"
+  ],
+  "sections": [
+    {
+      "title": "Thanksgiving Dinner",
+      "emojis": [
+        "🦃",
+        "🍗",
+        "🥧",
+        "🌽",
+        "🥔",
+        "🍠",
+        "🍞",
+        "🧈",
+        "🥗",
+        "🍲",
+        "🧀",
+        "🍷",
+        "☕",
+        "🍽️",
+        "😋"
+      ]
+    },
+    {
+      "title": "Autumn Harvest",
+      "emojis": [
+        "🍁",
+        "🍂",
+        "🍃",
+        "🎃",
+        "🌾",
+        "🍎",
+        "🍏",
+        "🍐",
+        "🍇",
+        "🌰",
+        "🍄",
+        "🥕",
+        "🌳",
+        "🧺"
+      ]
+    },
+    {
+      "title": "Family & Gratitude",
+      "emojis": [
+        "👪",
+        "🧑‍🧑‍🧒‍🧒",
+        "🫂",
+        "🏡",
+        "🙏",
+        "🫶",
+        "🥰",
+        "😇",
+        "🧡",
+        "🤎",
+        "💛",
+        "❤️",
+        "🕯️",
+        "✨"
+      ]
+    },
+    {
+      "title": "Football & Parade",
+      "emojis": [
+        "🏈",
+        "🏟️",
+        "📺",
+        "🏆",
+        "🛋️",
+        "🍿",
+        "🎈",
+        "🇺🇸",
+        "🇨🇦",
+        "🎉"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🦃🥧🍁",
+      "title": "Happy Thanksgiving"
+    },
+    {
+      "text": "🙏🧡🍂",
+      "title": "So grateful"
+    },
+    {
+      "text": "🦃🍗🥧🍷",
+      "title": "Turkey dinner"
+    },
+    {
+      "text": "👪❤️🏡",
+      "title": "Family time"
+    },
+    {
+      "text": "🍁🍂🍃🎃",
+      "title": "Autumn vibes"
+    },
+    {
+      "text": "🏈📺🥧🏆",
+      "title": "Game day"
+    },
+    {
+      "text": "✧🍂˚₊‧🥧‧₊˚🤎✧",
+      "title": "Cozy aesthetic"
+    },
+    {
+      "text": "🌽🥧🍠😋",
+      "title": "Feast mode"
+    },
+    {
+      "text": "🫶✨💛",
+      "title": "Thankful"
+    },
+    {
+      "text": "🇺🇸🦃🎉",
+      "title": "American holiday"
+    }
+  ],
+  "url": "https://emojiset.com/collection/thanksgiving-emoji"
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "rainbow-emoji",
+  "name": "Rainbow",
+  "group": "aesthetic",
+  "cover": "🌈",
+  "description": "Rainbow emoji for colorful, happy and proud posts: the rainbow itself, hearts in every color from red to purple, colored circles and squares, the unicorn and the rainbow flag. Line them up in spectrum order to make a bright divider, a playful bio or a Pride message.",
+  "emojis": [
+    "🌈",
+    "🏳️‍🌈",
+    "🏳️‍⚧️",
+    "🦄",
+    "🌦️",
+    "⛅",
+    "✨",
+    "🌟",
+    "🌠",
+    "💫",
+    "🫧",
+    "🪩",
+    "❤️",
+    "🧡",
+    "💛",
+    "💚",
+    "🩵",
+    "💙",
+    "💜",
+    "🩷",
+    "🤎",
+    "🖤",
+    "🩶",
+    "🤍",
+    "🫶",
+    "🔴",
+    "🟠",
+    "🟡",
+    "🟢",
+    "🔵",
+    "🟣",
+    "🟤",
+    "⚫",
+    "⚪",
+    "🟥",
+    "🟧",
+    "🟨",
+    "🟩",
+    "🟦",
+    "🟪",
+    "🟫",
+    "⬛",
+    "⬜",
+    "🎨",
+    "🖍️",
+    "🖌️",
+    "🎈",
+    "🎉",
+    "🎊",
+    "🪁",
+    "🍭",
+    "🍬",
+    "🎠",
+    "🎡",
+    "🎪",
+    "🦜",
+    "🦚",
+    "🐠",
+    "🦋",
+    "🌺",
+    "🌷",
+    "🌻",
+    "💐"
+  ],
+  "sections": [
+    {
+      "title": "Rainbow and sky",
+      "emojis": [
+        "🌈",
+        "🏳️‍🌈",
+        "🏳️‍⚧️",
+        "🦄",
+        "🌦️",
+        "⛅",
+        "✨",
+        "🌟",
+        "🌠",
+        "💫",
+        "🫧",
+        "🪩"
+      ]
+    },
+    {
+      "title": "Hearts in every color",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💛",
+        "💚",
+        "🩵",
+        "💙",
+        "💜",
+        "🩷",
+        "🤎",
+        "🖤",
+        "🩶",
+        "🤍",
+        "🫶"
+      ]
+    },
+    {
+      "title": "Circles and squares",
+      "emojis": [
+        "🔴",
+        "🟠",
+        "🟡",
+        "🟢",
+        "🔵",
+        "🟣",
+        "🟤",
+        "⚫",
+        "⚪",
+        "🟥",
+        "🟧",
+        "🟨",
+        "🟩",
+        "🟦",
+        "🟪",
+        "🟫",
+        "⬛",
+        "⬜"
+      ]
+    },
+    {
+      "title": "Colorful fun",
+      "emojis": [
+        "🎨",
+        "🖍️",
+        "🖌️",
+        "🎈",
+        "🎉",
+        "🎊",
+        "🪁",
+        "🍭",
+        "🍬",
+        "🎠",
+        "🎡",
+        "🎪",
+        "🦜",
+        "🦚",
+        "🐠",
+        "🦋",
+        "🌺",
+        "🌷",
+        "🌻",
+        "💐"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "❤️🧡💛💚💙💜",
+      "title": "Rainbow hearts"
+    },
+    {
+      "text": "❤️🧡💛💚🩵💙💜🩷",
+      "title": "Full spectrum"
+    },
+    {
+      "text": "🔴🟠🟡🟢🔵🟣",
+      "title": "Rainbow dots"
+    },
+    {
+      "text": "🟥🟧🟨🟩🟦🟪",
+      "title": "Color blocks"
+    },
+    {
+      "text": "˚₊‧🌈‧₊˚",
+      "title": "Aesthetic rainbow"
+    },
+    {
+      "text": "🏳️‍🌈🌈❤️",
+      "title": "Happy Pride"
+    },
+    {
+      "text": "🦄🌈✨",
+      "title": "Unicorn magic"
+    },
+    {
+      "text": "🌧️🌈☀️",
+      "title": "After the rain"
+    },
+    {
+      "text": "🎨🌈🖌️",
+      "title": "Colorful art"
+    },
+    {
+      "text": "🎈🎉🌈🎊",
+      "title": "Rainbow party"
+    }
+  ],
+  "url": "https://emojiset.com/collection/rainbow-emoji"
+}

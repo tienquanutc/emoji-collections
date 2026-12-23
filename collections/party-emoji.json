@@ -1,0 +1,251 @@
+{
+  "slug": "party-emoji",
+  "name": "Party",
+  "group": "feelings",
+  "cover": "🥳",
+  "description": "Party emoji for any celebration, from birthdays and graduations to a night out with friends: the party face, party popper, disco ball, drinks, dancers, music, balloons and confetti. Copy them to hype up invitations, group chats and photo captions in one tap.",
+  "emojis": [
+    "🥳",
+    "🤩",
+    "😎",
+    "😂",
+    "😁",
+    "😆",
+    "😜",
+    "🤪",
+    "🥴",
+    "😸",
+    "🙌",
+    "👏",
+    "🎉",
+    "🎊",
+    "🎈",
+    "🎁",
+    "🎂",
+    "🎀",
+    "✨",
+    "🎆",
+    "🎇",
+    "🪩",
+    "🌟",
+    "💫",
+    "👑",
+    "🪅",
+    "🎪",
+    "🎟️",
+    "💃",
+    "🕺",
+    "👯",
+    "👯‍♂️",
+    "🎵",
+    "🎶",
+    "🎧",
+    "🎤",
+    "🎙️",
+    "🔊",
+    "🎸",
+    "🎷",
+    "🎺",
+    "🥁",
+    "🎹",
+    "🪇",
+    "📻",
+    "💿",
+    "🤘",
+    "🥂",
+    "🍾",
+    "🍸",
+    "🍹",
+    "🍺",
+    "🍻",
+    "🍷",
+    "🥃",
+    "🥤",
+    "🧋",
+    "🧊",
+    "🍕",
+    "🍔",
+    "🍟",
+    "🍿",
+    "🌭",
+    "🌮",
+    "🧁",
+    "🍩",
+    "🍬",
+    "🍭",
+    "🌃",
+    "🌆",
+    "🌉",
+    "🌌",
+    "🌙",
+    "🚖",
+    "📸",
+    "🕶️",
+    "👗",
+    "👠",
+    "🎩",
+    "💄",
+    "💎",
+    "🎲",
+    "🎰",
+    "🎮"
+  ],
+  "sections": [
+    {
+      "title": "Party Faces",
+      "emojis": [
+        "🥳",
+        "🤩",
+        "😎",
+        "😂",
+        "😁",
+        "😆",
+        "😜",
+        "🤪",
+        "🥴",
+        "😸",
+        "🙌",
+        "👏"
+      ]
+    },
+    {
+      "title": "Confetti & Balloons",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🎈",
+        "🎁",
+        "🎂",
+        "🎀",
+        "✨",
+        "🎆",
+        "🎇",
+        "🪩",
+        "🌟",
+        "💫",
+        "👑",
+        "🪅",
+        "🎪",
+        "🎟️"
+      ]
+    },
+    {
+      "title": "Music & Dancing",
+      "emojis": [
+        "💃",
+        "🕺",
+        "👯",
+        "👯‍♂️",
+        "🎵",
+        "🎶",
+        "🎧",
+        "🎤",
+        "🎙️",
+        "🔊",
+        "🎸",
+        "🎷",
+        "🎺",
+        "🥁",
+        "🎹",
+        "🪇",
+        "📻",
+        "💿",
+        "🤘"
+      ]
+    },
+    {
+      "title": "Drinks & Snacks",
+      "emojis": [
+        "🥂",
+        "🍾",
+        "🍸",
+        "🍹",
+        "🍺",
+        "🍻",
+        "🍷",
+        "🥃",
+        "🥤",
+        "🧋",
+        "🧊",
+        "🍕",
+        "🍔",
+        "🍟",
+        "🍿",
+        "🌭",
+        "🌮",
+        "🧁",
+        "🍩",
+        "🍬",
+        "🍭"
+      ]
+    },
+    {
+      "title": "Night Out",
+      "emojis": [
+        "🌃",
+        "🌆",
+        "🌉",
+        "🌌",
+        "🌙",
+        "🚖",
+        "📸",
+        "🕶️",
+        "👗",
+        "👠",
+        "🎩",
+        "💄",
+        "💎",
+        "🎲",
+        "🎰",
+        "🎮"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🥳🎉🎊",
+      "title": "Let's party"
+    },
+    {
+      "text": "🎉🍾🥂",
+      "title": "Cheers"
+    },
+    {
+      "text": "💃🕺🎶",
+      "title": "Dance floor"
+    },
+    {
+      "text": "🪩✨💃",
+      "title": "Disco night"
+    },
+    {
+      "text": "🎈🎁🎂",
+      "title": "Birthday party"
+    },
+    {
+      "text": "🍻🎉",
+      "title": "Drinks with friends"
+    },
+    {
+      "text": "🎶🔊🎧",
+      "title": "Turn it up"
+    },
+    {
+      "text": "🥂✨🌃",
+      "title": "Night out"
+    },
+    {
+      "text": "🍕🍿🥤",
+      "title": "Party snacks"
+    },
+    {
+      "text": "˚₊‧🪩‧₊˚",
+      "title": "Party aesthetic"
+    },
+    {
+      "text": "🙌🎉🙌",
+      "title": "Celebrate"
+    }
+  ],
+  "url": "https://emojiset.com/collection/party-emoji"
+}

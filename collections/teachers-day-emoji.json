@@ -1,0 +1,219 @@
+{
+  "slug": "teachers-day-emoji",
+  "name": "Teachers' Day",
+  "group": "regional",
+  "cover": "👩‍🏫",
+  "description": "Teachers' Day is when students thank the people who taught them, and the date depends on the country: 5 October for World Teachers' Day, 5 September in India, 20 November in Vietnam. This set brings together teacher, book, apple, pencil, flower and graduation emoji for heartfelt thank-you messages.",
+  "emojis": [
+    "🧑‍🏫",
+    "👩‍🏫",
+    "👨‍🏫",
+    "🧑‍🎓",
+    "👩‍🎓",
+    "👨‍🎓",
+    "🧒",
+    "👧",
+    "👦",
+    "🙋",
+    "🙋‍♀️",
+    "🙋‍♂️",
+    "📚",
+    "📖",
+    "📕",
+    "📗",
+    "📘",
+    "📙",
+    "📓",
+    "📒",
+    "📝",
+    "✏️",
+    "🖊️",
+    "🖋️",
+    "🖍️",
+    "📐",
+    "📏",
+    "✂️",
+    "📎",
+    "🎒",
+    "🧮",
+    "🏫",
+    "🍎",
+    "🔔",
+    "🌍",
+    "🗺️",
+    "🔬",
+    "🔭",
+    "🧪",
+    "💡",
+    "🧠",
+    "💯",
+    "🅰️",
+    "➕",
+    "➗",
+    "💐",
+    "🌹",
+    "🌷",
+    "🌸",
+    "🌻",
+    "🙏",
+    "🫶",
+    "❤️",
+    "💖",
+    "💝",
+    "💌",
+    "🎁",
+    "🥰",
+    "🤗",
+    "🎓",
+    "📜",
+    "🏆",
+    "🥇",
+    "🏅",
+    "🌟",
+    "⭐",
+    "✨",
+    "🎉",
+    "🎊",
+    "👏"
+  ],
+  "sections": [
+    {
+      "title": "Teachers",
+      "emojis": [
+        "🧑‍🏫",
+        "👩‍🏫",
+        "👨‍🏫",
+        "🧑‍🎓",
+        "👩‍🎓",
+        "👨‍🎓",
+        "🧒",
+        "👧",
+        "👦",
+        "🙋",
+        "🙋‍♀️",
+        "🙋‍♂️"
+      ]
+    },
+    {
+      "title": "Books and Supplies",
+      "emojis": [
+        "📚",
+        "📖",
+        "📕",
+        "📗",
+        "📘",
+        "📙",
+        "📓",
+        "📒",
+        "📝",
+        "✏️",
+        "🖊️",
+        "🖋️",
+        "🖍️",
+        "📐",
+        "📏",
+        "✂️",
+        "📎",
+        "🎒",
+        "🧮"
+      ]
+    },
+    {
+      "title": "School and Learning",
+      "emojis": [
+        "🏫",
+        "🍎",
+        "🔔",
+        "🌍",
+        "🗺️",
+        "🔬",
+        "🔭",
+        "🧪",
+        "💡",
+        "🧠",
+        "💯",
+        "🅰️",
+        "➕",
+        "➗"
+      ]
+    },
+    {
+      "title": "Flowers and Thanks",
+      "emojis": [
+        "💐",
+        "🌹",
+        "🌷",
+        "🌸",
+        "🌻",
+        "🙏",
+        "🫶",
+        "❤️",
+        "💖",
+        "💝",
+        "💌",
+        "🎁",
+        "🥰",
+        "🤗"
+      ]
+    },
+    {
+      "title": "Graduation and Success",
+      "emojis": [
+        "🎓",
+        "📜",
+        "🏆",
+        "🥇",
+        "🏅",
+        "🌟",
+        "⭐",
+        "✨",
+        "🎉",
+        "🎊",
+        "👏"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "👩‍🏫💐🙏",
+      "title": "Thank You, Teacher"
+    },
+    {
+      "text": "📚🍎✏️",
+      "title": "Back to Class"
+    },
+    {
+      "text": "🧑‍🏫💖🌷",
+      "title": "Best Teacher"
+    },
+    {
+      "text": "🎓📜🏆",
+      "title": "Graduation"
+    },
+    {
+      "text": "✏️˚₊‧📖‧₊˚🍎",
+      "title": "Study Aesthetic"
+    },
+    {
+      "text": "🙏📚💡",
+      "title": "Thanks for Teaching"
+    },
+    {
+      "text": "🏫🔔🎒",
+      "title": "School Days"
+    },
+    {
+      "text": "💯⭐👏",
+      "title": "Great Job"
+    },
+    {
+      "text": "💐🎁💌",
+      "title": "Gift for Teacher"
+    },
+    {
+      "text": "🍎♡📝♡",
+      "title": "With Love"
+    }
+  ],
+  "url": "https://emojiset.com/collection/teachers-day-emoji"
+}

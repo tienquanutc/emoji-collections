@@ -1,0 +1,221 @@
+{
+  "slug": "pride-emoji",
+  "name": "Pride Month",
+  "group": "holidays",
+  "cover": "🏳️‍🌈",
+  "description": "Pride Month takes place every June and celebrates LGBTQ+ people, their history and the fight for equal rights, with parades and events around the world. This collection brings together the rainbow and progress-style pride flags, rainbow hearts, same-sex couples and families, and parade emoji for posts that say love is love.",
+  "emojis": [
+    "🏳️‍🌈",
+    "🏳️‍⚧️",
+    "🌈",
+    "🦄",
+    "✨",
+    "💫",
+    "🌟",
+    "🫧",
+    "❤️",
+    "🧡",
+    "💛",
+    "💚",
+    "🩵",
+    "💙",
+    "💜",
+    "🩷",
+    "🤎",
+    "🖤",
+    "🩶",
+    "🤍",
+    "💖",
+    "💕",
+    "💞",
+    "💗",
+    "💘",
+    "👬",
+    "👭",
+    "👫",
+    "🧑‍🤝‍🧑",
+    "💑",
+    "👨‍❤️‍👨",
+    "👩‍❤️‍👩",
+    "💏",
+    "👨‍❤️‍💋‍👨",
+    "👩‍❤️‍💋‍👩",
+    "👨‍👨‍👦",
+    "👨‍👨‍👧",
+    "👨‍👨‍👧‍👦",
+    "👩‍👩‍👦",
+    "👩‍👩‍👧",
+    "👩‍👩‍👧‍👦",
+    "🫂",
+    "🎉",
+    "🎊",
+    "🥳",
+    "🪩",
+    "💃",
+    "🕺",
+    "🎶",
+    "🎤",
+    "📣",
+    "🪧",
+    "🎈",
+    "💅",
+    "👑",
+    "🎆",
+    "📸",
+    "✊",
+    "🤝",
+    "🫶",
+    "🙌",
+    "👏",
+    "💪",
+    "⚖️",
+    "🕊️",
+    "🤗",
+    "🥰",
+    "😍",
+    "😊",
+    "💯",
+    "🔥"
+  ],
+  "sections": [
+    {
+      "title": "Flags & rainbows",
+      "emojis": [
+        "🏳️‍🌈",
+        "🏳️‍⚧️",
+        "🌈",
+        "🦄",
+        "✨",
+        "💫",
+        "🌟",
+        "🫧"
+      ]
+    },
+    {
+      "title": "Rainbow hearts",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💛",
+        "💚",
+        "🩵",
+        "💙",
+        "💜",
+        "🩷",
+        "🤎",
+        "🖤",
+        "🩶",
+        "🤍",
+        "💖",
+        "💕",
+        "💞",
+        "💗",
+        "💘"
+      ]
+    },
+    {
+      "title": "Couples & families",
+      "emojis": [
+        "👬",
+        "👭",
+        "👫",
+        "🧑‍🤝‍🧑",
+        "💑",
+        "👨‍❤️‍👨",
+        "👩‍❤️‍👩",
+        "💏",
+        "👨‍❤️‍💋‍👨",
+        "👩‍❤️‍💋‍👩",
+        "👨‍👨‍👦",
+        "👨‍👨‍👧",
+        "👨‍👨‍👧‍👦",
+        "👩‍👩‍👦",
+        "👩‍👩‍👧",
+        "👩‍👩‍👧‍👦",
+        "🫂"
+      ]
+    },
+    {
+      "title": "Parade & party",
+      "emojis": [
+        "🎉",
+        "🎊",
+        "🥳",
+        "🪩",
+        "💃",
+        "🕺",
+        "🎶",
+        "🎤",
+        "📣",
+        "🪧",
+        "🎈",
+        "💅",
+        "👑",
+        "🎆",
+        "📸"
+      ]
+    },
+    {
+      "title": "Love & support",
+      "emojis": [
+        "✊",
+        "🤝",
+        "🫶",
+        "🙌",
+        "👏",
+        "💪",
+        "⚖️",
+        "🕊️",
+        "🤗",
+        "🥰",
+        "😍",
+        "😊",
+        "💯",
+        "🔥"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🏳️‍🌈❤️🧡💛💚💙💜",
+      "title": "Happy Pride"
+    },
+    {
+      "text": "🌈✨💖",
+      "title": "Love is love"
+    },
+    {
+      "text": "🏳️‍⚧️🩵🩷🤍",
+      "title": "Trans pride"
+    },
+    {
+      "text": "💖💜💙",
+      "title": "Bi pride"
+    },
+    {
+      "text": "👨‍❤️‍👨🏳️‍🌈👩‍❤️‍👩",
+      "title": "Love wins"
+    },
+    {
+      "text": "🪩💃🌈🕺",
+      "title": "Pride party"
+    },
+    {
+      "text": "📣🪧🏳️‍🌈✊",
+      "title": "Pride march"
+    },
+    {
+      "text": "🫶🌈🤗",
+      "title": "Proud ally"
+    },
+    {
+      "text": "🦄✨🌈",
+      "title": "Be yourself"
+    },
+    {
+      "text": "˚₊‧🌈‧₊˚♡",
+      "title": "Rainbow aesthetic"
+    }
+  ],
+  "url": "https://emojiset.com/collection/pride-emoji"
+}

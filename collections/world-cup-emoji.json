@@ -1,0 +1,223 @@
+{
+  "slug": "world-cup-emoji",
+  "name": "World Cup",
+  "group": "sports",
+  "cover": "🏆",
+  "description": "World Cup emoji have everything for football's biggest tournament: the ball, the trophy, goals, stadiums, cards, cheering fans and national flags. The 2030 FIFA World Cup is hosted by Spain, Portugal and Morocco, with centenary matches in Uruguay, Argentina and Paraguay.",
+  "emojis": [
+    "⚽",
+    "🏆",
+    "🥅",
+    "🏟️",
+    "👟",
+    "🧤",
+    "🟨",
+    "🟥",
+    "⏱️",
+    "🥇",
+    "🎯",
+    "🏃",
+    "📺",
+    "🍿",
+    "🍻",
+    "🌭",
+    "🍕",
+    "🎟️",
+    "📣",
+    "🥁",
+    "🎺",
+    "🔔",
+    "🗓️",
+    "📱",
+    "🙌",
+    "👏",
+    "🎉",
+    "🎊",
+    "🥳",
+    "😱",
+    "😭",
+    "🤯",
+    "😤",
+    "🙏",
+    "💪",
+    "🔥",
+    "🐐",
+    "💯",
+    "🇪🇸",
+    "🇵🇹",
+    "🇲🇦",
+    "🇺🇾",
+    "🇦🇷",
+    "🇵🇾",
+    "🇧🇷",
+    "🇫🇷",
+    "🇩🇪",
+    "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "🇮🇹",
+    "🇳🇱",
+    "🇧🇪",
+    "🇭🇷",
+    "🇲🇽",
+    "🇺🇸",
+    "🇨🇦",
+    "🇯🇵",
+    "🇰🇷",
+    "🇸🇳",
+    "🇳🇬",
+    "🇨🇴",
+    "🇪🇨",
+    "🇸🇦",
+    "🇶🇦",
+    "🇮🇷",
+    "🇦🇺",
+    "🇨🇭",
+    "🇩🇰",
+    "🇪🇬",
+    "🇩🇿",
+    "🇹🇳",
+    "🇬🇭",
+    "🇨🇲"
+  ],
+  "sections": [
+    {
+      "title": "Ball & Trophy",
+      "emojis": [
+        "⚽",
+        "🏆",
+        "🥅",
+        "🏟️",
+        "👟",
+        "🧤",
+        "🟨",
+        "🟥",
+        "⏱️",
+        "🥇",
+        "🎯",
+        "🏃"
+      ]
+    },
+    {
+      "title": "Match Day",
+      "emojis": [
+        "📺",
+        "🍿",
+        "🍻",
+        "🌭",
+        "🍕",
+        "🎟️",
+        "📣",
+        "🥁",
+        "🎺",
+        "🔔",
+        "🗓️",
+        "📱"
+      ]
+    },
+    {
+      "title": "Fan Reactions",
+      "emojis": [
+        "🙌",
+        "👏",
+        "🎉",
+        "🎊",
+        "🥳",
+        "😱",
+        "😭",
+        "🤯",
+        "😤",
+        "🙏",
+        "💪",
+        "🔥",
+        "🐐",
+        "💯"
+      ]
+    },
+    {
+      "title": "Host Nations",
+      "emojis": [
+        "🇪🇸",
+        "🇵🇹",
+        "🇲🇦",
+        "🇺🇾",
+        "🇦🇷",
+        "🇵🇾"
+      ]
+    },
+    {
+      "title": "Football Nations",
+      "emojis": [
+        "🇧🇷",
+        "🇫🇷",
+        "🇩🇪",
+        "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "🇮🇹",
+        "🇳🇱",
+        "🇧🇪",
+        "🇭🇷",
+        "🇲🇽",
+        "🇺🇸",
+        "🇨🇦",
+        "🇯🇵",
+        "🇰🇷",
+        "🇸🇳",
+        "🇳🇬",
+        "🇨🇴",
+        "🇪🇨",
+        "🇸🇦",
+        "🇶🇦",
+        "🇮🇷",
+        "🇦🇺",
+        "🇨🇭",
+        "🇩🇰",
+        "🇪🇬",
+        "🇩🇿",
+        "🇹🇳",
+        "🇬🇭",
+        "🇨🇲"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "⚽🥅🔥",
+      "title": "GOAL"
+    },
+    {
+      "text": "🏆🥇🎉",
+      "title": "Champions"
+    },
+    {
+      "text": "📺🍿⚽",
+      "title": "Match night"
+    },
+    {
+      "text": "🇪🇸🇵🇹🇲🇦",
+      "title": "2030 hosts"
+    },
+    {
+      "text": "🇺🇾🇦🇷🇵🇾💯",
+      "title": "Centenary"
+    },
+    {
+      "text": "🟨🟥😱",
+      "title": "Red card"
+    },
+    {
+      "text": "😭🙏⚽",
+      "title": "Penalty nerves"
+    },
+    {
+      "text": "🐐⚽👑",
+      "title": "GOAT"
+    },
+    {
+      "text": "📣🥁🎺",
+      "title": "Stadium chants"
+    },
+    {
+      "text": "⚽🌍✨",
+      "title": "Beautiful game"
+    }
+  ],
+  "url": "https://emojiset.com/collection/world-cup-emoji"
+}

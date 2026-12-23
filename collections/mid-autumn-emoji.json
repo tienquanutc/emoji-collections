@@ -1,0 +1,211 @@
+{
+  "slug": "mid-autumn-emoji",
+  "name": "Mid-Autumn Festival",
+  "group": "regional",
+  "cover": "🥮",
+  "description": "The Mid-Autumn Festival falls on the 15th day of the eighth lunar month, usually in September or early October, when the moon is at its fullest. Celebrated as Zhongqiu in China, Tết Trung Thu in Vietnam, Chuseok in Korea and Tsukimi in Japan, it is all about mooncakes, lanterns, the moon rabbit, tea and family reunions.",
+  "emojis": [
+    "🥮",
+    "🍡",
+    "🍵",
+    "🫖",
+    "🍙",
+    "🍘",
+    "🥟",
+    "🫘",
+    "🍯",
+    "🍶",
+    "🥢",
+    "🍖",
+    "🔥",
+    "🌕",
+    "🌝",
+    "🌙",
+    "🌛",
+    "🎑",
+    "🏮",
+    "🪔",
+    "⭐",
+    "🌟",
+    "✨",
+    "🌌",
+    "🌃",
+    "🎆",
+    "🎇",
+    "🐇",
+    "🐰",
+    "🧚‍♀️",
+    "🌳",
+    "🐉",
+    "🐲",
+    "🦁",
+    "🥁",
+    "🎭",
+    "🐟",
+    "🐸",
+    "🎎",
+    "👨‍👩‍👧‍👦",
+    "👵",
+    "👴",
+    "🧒",
+    "🏡",
+    "🍽️",
+    "🥰",
+    "🤗",
+    "🫶",
+    "🎁",
+    "🙇",
+    "❤️",
+    "🌾",
+    "🍂",
+    "🍁",
+    "🍃",
+    "🍐",
+    "🍇",
+    "🍊",
+    "🍎",
+    "🍈",
+    "🌰",
+    "🍠"
+  ],
+  "sections": [
+    {
+      "title": "Mooncakes & Treats",
+      "emojis": [
+        "🥮",
+        "🍡",
+        "🍵",
+        "🫖",
+        "🍙",
+        "🍘",
+        "🥟",
+        "🫘",
+        "🍯",
+        "🍶",
+        "🥢",
+        "🍖",
+        "🔥"
+      ]
+    },
+    {
+      "title": "Moon & Lanterns",
+      "emojis": [
+        "🌕",
+        "🌝",
+        "🌙",
+        "🌛",
+        "🎑",
+        "🏮",
+        "🪔",
+        "⭐",
+        "🌟",
+        "✨",
+        "🌌",
+        "🌃",
+        "🎆",
+        "🎇"
+      ]
+    },
+    {
+      "title": "Moon Rabbit & Legends",
+      "emojis": [
+        "🐇",
+        "🐰",
+        "🧚‍♀️",
+        "🌳",
+        "🐉",
+        "🐲",
+        "🦁",
+        "🥁",
+        "🎭",
+        "🐟",
+        "🐸",
+        "🎎"
+      ]
+    },
+    {
+      "title": "Family Reunion",
+      "emojis": [
+        "👨‍👩‍👧‍👦",
+        "👵",
+        "👴",
+        "🧒",
+        "🏡",
+        "🍽️",
+        "🥰",
+        "🤗",
+        "🫶",
+        "🎁",
+        "🙇",
+        "❤️"
+      ]
+    },
+    {
+      "title": "Autumn Harvest",
+      "emojis": [
+        "🌾",
+        "🍂",
+        "🍁",
+        "🍃",
+        "🍐",
+        "🍇",
+        "🍊",
+        "🍎",
+        "🍈",
+        "🌰",
+        "🍠"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🥮🍵🌕",
+      "title": "Happy Mid-Autumn"
+    },
+    {
+      "text": "🏮🌕🐇",
+      "title": "Lantern Night"
+    },
+    {
+      "text": "🌝🥮",
+      "title": "Full Moon & Mooncake"
+    },
+    {
+      "text": "🐇˚₊‧🌙‧₊˚🥮",
+      "title": "Moon Rabbit Aesthetic"
+    },
+    {
+      "text": "🦁🥁🏮",
+      "title": "Lion Dance"
+    },
+    {
+      "text": "👨‍👩‍👧‍👦🌕🏡",
+      "title": "Family Reunion"
+    },
+    {
+      "text": "🌕🍡🌾",
+      "title": "Chuseok"
+    },
+    {
+      "text": "🎑🍡🌕",
+      "title": "Tsukimi"
+    },
+    {
+      "text": "⭐🏮✨",
+      "title": "Star Lantern"
+    },
+    {
+      "text": "🍂🌙🫖",
+      "title": "Tea Under the Moon"
+    },
+    {
+      "text": "🔥🍖🍊",
+      "title": "Mid-Autumn BBQ"
+    },
+    {
+      "text": "🧚‍♀️🌕🌳",
+      "title": "Moon Legend"
+    }
+  ],
+  "url": "https://emojiset.com/collection/mid-autumn-emoji"
+}

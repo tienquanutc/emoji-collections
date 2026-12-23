@@ -1,0 +1,202 @@
+{
+  "slug": "money-emoji",
+  "name": "Money",
+  "group": "lifestyle",
+  "cover": "💰",
+  "description": "Money emoji for talking about cash, savings and success: 💰 money bag, 💵 banknotes, 🪙 coins, 💎 gems, 📈 rising charts, 🏆 trophies and 👑 crowns. Copy them in one click for payday messages, business wins, shopping sprees or simply wishing someone wealth and good fortune.",
+  "emojis": [
+    "💰",
+    "💵",
+    "💴",
+    "💶",
+    "💷",
+    "💸",
+    "🪙",
+    "💳",
+    "🧾",
+    "🏦",
+    "🏧",
+    "💲",
+    "💱",
+    "💹",
+    "🤑",
+    "👛",
+    "🐷",
+    "💎",
+    "💍",
+    "👑",
+    "⌚",
+    "🛥️",
+    "🏎️",
+    "🏰",
+    "🥂",
+    "🍾",
+    "🕶️",
+    "👠",
+    "🛍️",
+    "🎩",
+    "✨",
+    "🌟",
+    "📈",
+    "📊",
+    "🚀",
+    "🏆",
+    "🥇",
+    "🏅",
+    "🎖️",
+    "🎯",
+    "💯",
+    "🔥",
+    "💪",
+    "✅",
+    "🙌",
+    "😎",
+    "🤝",
+    "💼",
+    "🧠",
+    "🔝",
+    "🍀",
+    "🧧",
+    "🍊",
+    "🎰",
+    "🎲",
+    "🌈",
+    "⭐",
+    "🌠",
+    "🪄",
+    "🔮",
+    "🧿",
+    "🙏",
+    "🎋",
+    "🐉"
+  ],
+  "sections": [
+    {
+      "title": "Cash & Coins",
+      "emojis": [
+        "💰",
+        "💵",
+        "💴",
+        "💶",
+        "💷",
+        "💸",
+        "🪙",
+        "💳",
+        "🧾",
+        "🏦",
+        "🏧",
+        "💲",
+        "💱",
+        "💹",
+        "🤑",
+        "👛",
+        "🐷"
+      ]
+    },
+    {
+      "title": "Wealth & Luxury",
+      "emojis": [
+        "💎",
+        "💍",
+        "👑",
+        "⌚",
+        "🛥️",
+        "🏎️",
+        "🏰",
+        "🥂",
+        "🍾",
+        "🕶️",
+        "👠",
+        "🛍️",
+        "🎩",
+        "✨",
+        "🌟"
+      ]
+    },
+    {
+      "title": "Success & Growth",
+      "emojis": [
+        "📈",
+        "📊",
+        "🚀",
+        "🏆",
+        "🥇",
+        "🏅",
+        "🎖️",
+        "🎯",
+        "💯",
+        "🔥",
+        "💪",
+        "✅",
+        "🙌",
+        "😎",
+        "🤝",
+        "💼",
+        "🧠",
+        "🔝"
+      ]
+    },
+    {
+      "title": "Luck & Prosperity",
+      "emojis": [
+        "🍀",
+        "🧧",
+        "🍊",
+        "🎰",
+        "🎲",
+        "🌈",
+        "⭐",
+        "🌠",
+        "🪄",
+        "🔮",
+        "🧿",
+        "🙏",
+        "🎋",
+        "🐉"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💰💸🤑",
+      "title": "Cash flow"
+    },
+    {
+      "text": "💎👑✨",
+      "title": "Boss vibes"
+    },
+    {
+      "text": "📈🚀💰",
+      "title": "To the moon"
+    },
+    {
+      "text": "🍀💰🙏",
+      "title": "Wealth & luck"
+    },
+    {
+      "text": "🏆🥇💯",
+      "title": "Winner"
+    },
+    {
+      "text": "💳🛍️💸",
+      "title": "Shopping spree"
+    },
+    {
+      "text": "🗓️💵🥳",
+      "title": "Payday"
+    },
+    {
+      "text": "🐷🪙📈",
+      "title": "Savings"
+    },
+    {
+      "text": "🧧🍊✨",
+      "title": "Prosperity"
+    },
+    {
+      "text": "✧˚₊‧💸💎‧₊˚✧",
+      "title": "Abundance"
+    }
+  ],
+  "url": "https://emojiset.com/collection/money-emoji"
+}

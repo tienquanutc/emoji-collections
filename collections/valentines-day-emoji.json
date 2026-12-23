@@ -1,0 +1,214 @@
+{
+  "slug": "valentines-day-emoji",
+  "name": "Valentine's Day",
+  "group": "holidays",
+  "cover": "💘",
+  "description": "Valentine's Day on February 14 is the day for love notes, red roses, chocolate and romantic dinners. Find every Valentine emoji here — ❤️ hearts in every color, 😘 kissing faces, couples, cupid's arrow, love letters and sweet gifts — plus cute combos to tell someone how you feel.",
+  "emojis": [
+    "❤️",
+    "🩷",
+    "🧡",
+    "💜",
+    "🤍",
+    "💕",
+    "💞",
+    "💖",
+    "💗",
+    "💓",
+    "💘",
+    "💝",
+    "💟",
+    "❣️",
+    "❤️‍🔥",
+    "❤️‍🩹",
+    "♥️",
+    "💌",
+    "😍",
+    "🥰",
+    "😘",
+    "😗",
+    "😚",
+    "😙",
+    "😊",
+    "🥺",
+    "🤗",
+    "😻",
+    "😽",
+    "💋",
+    "🫶",
+    "🤟",
+    "🫰",
+    "💏",
+    "💑",
+    "👩‍❤️‍💋‍👨",
+    "👩‍❤️‍👨",
+    "👩‍❤️‍💋‍👩",
+    "👩‍❤️‍👩",
+    "👨‍❤️‍💋‍👨",
+    "👨‍❤️‍👨",
+    "👫",
+    "👭",
+    "👬",
+    "🫂",
+    "👼",
+    "🏹",
+    "🦢",
+    "💒",
+    "💍",
+    "🌹",
+    "💐",
+    "🌷",
+    "🍫",
+    "🍬",
+    "🎁",
+    "🧸",
+    "💎",
+    "🎀",
+    "💄",
+    "🎈",
+    "🍓",
+    "🍰",
+    "🍷",
+    "🥂",
+    "🍾",
+    "🕯️",
+    "🍽️",
+    "🍿",
+    "🎬"
+  ],
+  "sections": [
+    {
+      "title": "Hearts",
+      "emojis": [
+        "❤️",
+        "🩷",
+        "🧡",
+        "💜",
+        "🤍",
+        "💕",
+        "💞",
+        "💖",
+        "💗",
+        "💓",
+        "💘",
+        "💝",
+        "💟",
+        "❣️",
+        "❤️‍🔥",
+        "❤️‍🩹",
+        "♥️",
+        "💌"
+      ]
+    },
+    {
+      "title": "Love Faces & Gestures",
+      "emojis": [
+        "😍",
+        "🥰",
+        "😘",
+        "😗",
+        "😚",
+        "😙",
+        "😊",
+        "🥺",
+        "🤗",
+        "😻",
+        "😽",
+        "💋",
+        "🫶",
+        "🤟",
+        "🫰"
+      ]
+    },
+    {
+      "title": "Couples & Cupid",
+      "emojis": [
+        "💏",
+        "💑",
+        "👩‍❤️‍💋‍👨",
+        "👩‍❤️‍👨",
+        "👩‍❤️‍💋‍👩",
+        "👩‍❤️‍👩",
+        "👨‍❤️‍💋‍👨",
+        "👨‍❤️‍👨",
+        "👫",
+        "👭",
+        "👬",
+        "🫂",
+        "👼",
+        "🏹",
+        "🦢",
+        "💒",
+        "💍"
+      ]
+    },
+    {
+      "title": "Gifts & Date Night",
+      "emojis": [
+        "🌹",
+        "💐",
+        "🌷",
+        "🍫",
+        "🍬",
+        "🎁",
+        "🧸",
+        "💎",
+        "🎀",
+        "💄",
+        "🎈",
+        "🍓",
+        "🍰",
+        "🍷",
+        "🥂",
+        "🍾",
+        "🕯️",
+        "🍽️",
+        "🍿",
+        "🎬"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💘💝💖",
+      "title": "Be My Valentine"
+    },
+    {
+      "text": "🌹🍫💌",
+      "title": "Valentine's Gift"
+    },
+    {
+      "text": "😘💋❤️",
+      "title": "Kisses"
+    },
+    {
+      "text": "🥰💕",
+      "title": "In Love"
+    },
+    {
+      "text": "💑💞",
+      "title": "Couple Goals"
+    },
+    {
+      "text": "🕯️🍷🍽️",
+      "title": "Date Night"
+    },
+    {
+      "text": "˚₊‧💗‧₊˚",
+      "title": "Pink Heart Aesthetic"
+    },
+    {
+      "text": "♡🫶♡",
+      "title": "Love You"
+    },
+    {
+      "text": "❤️‍🔥😍",
+      "title": "Crush"
+    },
+    {
+      "text": "🧸🎀💕",
+      "title": "Cute Gift"
+    }
+  ],
+  "url": "https://emojiset.com/collection/valentines-day-emoji"
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "winter-olympics-emoji",
+  "name": "Winter Olympics",
+  "group": "sports",
+  "cover": "⛷️",
+  "description": "Winter Olympics emoji cover everything on snow and ice: skiing, snowboarding, figure skating, ice hockey, curling, sledding, medals and snowy peaks. The French Alps host the Games in February 2030, so these are ready for cheering on athletes and sharing downhill highlights.",
+  "emojis": [
+    "⛷️",
+    "🏂",
+    "🎿",
+    "🏔️",
+    "🗻",
+    "🚡",
+    "🎯",
+    "💨",
+    "⛸️",
+    "🏒",
+    "🥅",
+    "🥌",
+    "🧹",
+    "🛷",
+    "🧊",
+    "🏟️",
+    "🏅",
+    "🥇",
+    "🥈",
+    "🥉",
+    "🏆",
+    "🎖️",
+    "🔥",
+    "✨",
+    "👑",
+    "📣",
+    "🙌",
+    "👏",
+    "🎉",
+    "🇫🇷",
+    "🇳🇴",
+    "🇩🇪",
+    "🇺🇸",
+    "🇨🇦",
+    "🇨🇭",
+    "🇦🇹",
+    "🇸🇪",
+    "🇮🇹",
+    "🇳🇱",
+    "🇫🇮",
+    "🇯🇵",
+    "🇰🇷",
+    "🇨🇳",
+    "🇵🇱",
+    "❄️",
+    "☃️",
+    "🌨️",
+    "🥶",
+    "🧣",
+    "🧤",
+    "☕",
+    "🫕",
+    "🌲"
+  ],
+  "sections": [
+    {
+      "title": "Skiing & Snowboarding",
+      "emojis": [
+        "⛷️",
+        "🏂",
+        "🎿",
+        "🏔️",
+        "🗻",
+        "🚡",
+        "🎯",
+        "💨"
+      ]
+    },
+    {
+      "title": "Ice Sports",
+      "emojis": [
+        "⛸️",
+        "🏒",
+        "🥅",
+        "🥌",
+        "🧹",
+        "🛷",
+        "🧊",
+        "🏟️"
+      ]
+    },
+    {
+      "title": "Medals & Glory",
+      "emojis": [
+        "🏅",
+        "🥇",
+        "🥈",
+        "🥉",
+        "🏆",
+        "🎖️",
+        "🔥",
+        "✨",
+        "👑"
+      ]
+    },
+    {
+      "title": "Fans & Flags",
+      "emojis": [
+        "📣",
+        "🙌",
+        "👏",
+        "🎉",
+        "🇫🇷",
+        "🇳🇴",
+        "🇩🇪",
+        "🇺🇸",
+        "🇨🇦",
+        "🇨🇭",
+        "🇦🇹",
+        "🇸🇪",
+        "🇮🇹",
+        "🇳🇱",
+        "🇫🇮",
+        "🇯🇵",
+        "🇰🇷",
+        "🇨🇳",
+        "🇵🇱"
+      ]
+    },
+    {
+      "title": "Alpine Winter",
+      "emojis": [
+        "❄️",
+        "☃️",
+        "🌨️",
+        "🥶",
+        "🧣",
+        "🧤",
+        "☕",
+        "🫕",
+        "🌲"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "⛷️💨🏔️",
+      "title": "Downhill speed"
+    },
+    {
+      "text": "⛸️✨💫",
+      "title": "Figure skating"
+    },
+    {
+      "text": "🏒🥅🚨",
+      "title": "Hockey goal"
+    },
+    {
+      "text": "🥌🧹🎯",
+      "title": "Curling"
+    },
+    {
+      "text": "🏂🤘❄️",
+      "title": "Snowboard tricks"
+    },
+    {
+      "text": "🥇❄️🔥",
+      "title": "Winter gold"
+    },
+    {
+      "text": "🇫🇷🏔️🏅",
+      "title": "French Alps Games"
+    },
+    {
+      "text": "🛷💨🏁",
+      "title": "Sled race"
+    },
+    {
+      "text": "📣❄️🙌",
+      "title": "Cheer on"
+    },
+    {
+      "text": "˚❄️⋆⛸️⋆❄️˚",
+      "title": "Ice aesthetic"
+    }
+  ],
+  "url": "https://emojiset.com/collection/winter-olympics-emoji"
+}

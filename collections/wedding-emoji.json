@@ -1,0 +1,237 @@
+{
+  "slug": "wedding-emoji",
+  "name": "Wedding",
+  "group": "life",
+  "cover": "💍",
+  "description": "From the proposal to the last dance, weddings are full of moments worth sharing. This collection brings together engagement rings, brides and grooms, couples of every kind, chapels, bouquets, champagne and wedding cake, so you can announce the big news or congratulate the happy couple.",
+  "emojis": [
+    "💍",
+    "💎",
+    "🧎‍♂️",
+    "🧎‍♀️",
+    "💌",
+    "💝",
+    "💖",
+    "💘",
+    "💕",
+    "💞",
+    "😍",
+    "🥹",
+    "🥺",
+    "✨",
+    "👰",
+    "👰‍♀️",
+    "👰‍♂️",
+    "🤵",
+    "🤵‍♀️",
+    "💑",
+    "👩‍❤️‍👨",
+    "👨‍❤️‍👨",
+    "👩‍❤️‍👩",
+    "💏",
+    "👫",
+    "👬",
+    "👭",
+    "👗",
+    "🎩",
+    "👔",
+    "👠",
+    "👑",
+    "💄",
+    "💒",
+    "⛪",
+    "🕌",
+    "🕍",
+    "🛕",
+    "🏰",
+    "🏖️",
+    "🔔",
+    "🕊️",
+    "🦢",
+    "🕯️",
+    "📸",
+    "📹",
+    "💐",
+    "💮",
+    "🌹",
+    "🌷",
+    "🌸",
+    "🌼",
+    "🌺",
+    "🪷",
+    "🏵️",
+    "🎀",
+    "💟",
+    "🤍",
+    "🩷",
+    "🎈",
+    "🍾",
+    "🥂",
+    "🍷",
+    "🍰",
+    "🎂",
+    "🧁",
+    "🍽️",
+    "🎉",
+    "🎊",
+    "🕺",
+    "💃",
+    "🪩",
+    "🎶",
+    "🎆",
+    "🎁",
+    "📨",
+    "🗓️",
+    "✈️",
+    "🏝️"
+  ],
+  "sections": [
+    {
+      "title": "Rings & Proposal",
+      "emojis": [
+        "💍",
+        "💎",
+        "🧎‍♂️",
+        "🧎‍♀️",
+        "💌",
+        "💝",
+        "💖",
+        "💘",
+        "💕",
+        "💞",
+        "😍",
+        "🥹",
+        "🥺",
+        "✨"
+      ]
+    },
+    {
+      "title": "Bride & Groom",
+      "emojis": [
+        "👰",
+        "👰‍♀️",
+        "👰‍♂️",
+        "🤵",
+        "🤵‍♀️",
+        "💑",
+        "👩‍❤️‍👨",
+        "👨‍❤️‍👨",
+        "👩‍❤️‍👩",
+        "💏",
+        "👫",
+        "👬",
+        "👭",
+        "👗",
+        "🎩",
+        "👔",
+        "👠",
+        "👑",
+        "💄"
+      ]
+    },
+    {
+      "title": "Ceremony",
+      "emojis": [
+        "💒",
+        "⛪",
+        "🕌",
+        "🕍",
+        "🛕",
+        "🏰",
+        "🏖️",
+        "🔔",
+        "🕊️",
+        "🦢",
+        "🕯️",
+        "📸",
+        "📹"
+      ]
+    },
+    {
+      "title": "Flowers & Decor",
+      "emojis": [
+        "💐",
+        "💮",
+        "🌹",
+        "🌷",
+        "🌸",
+        "🌼",
+        "🌺",
+        "🪷",
+        "🏵️",
+        "🎀",
+        "💟",
+        "🤍",
+        "🩷",
+        "🎈"
+      ]
+    },
+    {
+      "title": "Reception & Party",
+      "emojis": [
+        "🍾",
+        "🥂",
+        "🍷",
+        "🍰",
+        "🎂",
+        "🧁",
+        "🍽️",
+        "🎉",
+        "🎊",
+        "🕺",
+        "💃",
+        "🪩",
+        "🎶",
+        "🎆",
+        "🎁",
+        "📨",
+        "🗓️",
+        "✈️",
+        "🏝️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "💍✨🥹",
+      "title": "We said yes!"
+    },
+    {
+      "text": "👰🤵💒",
+      "title": "Wedding day"
+    },
+    {
+      "text": "💍💐🤍",
+      "title": "Just married"
+    },
+    {
+      "text": "🥂🍾🎉",
+      "title": "Cheers to the couple"
+    },
+    {
+      "text": "💒🔔💞",
+      "title": "Wedding bells"
+    },
+    {
+      "text": "🤍˚₊‧💍‧₊˚🤍",
+      "title": "Forever"
+    },
+    {
+      "text": "🎂🥂💃🕺",
+      "title": "Reception party"
+    },
+    {
+      "text": "✈️🏝️💑",
+      "title": "Honeymoon"
+    },
+    {
+      "text": "🗓️💌💍",
+      "title": "Save the date"
+    },
+    {
+      "text": "💐🕊️💕",
+      "title": "Best wishes"
+    }
+  ],
+  "url": "https://emojiset.com/collection/wedding-emoji"
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "zodiac-emoji",
+  "name": "Zodiac",
+  "group": "lifestyle",
+  "cover": "♈",
+  "description": "Zodiac emoji cover all twelve star signs from Aries ♈ to Pisces ♓, plus Ophiuchus, the animal or symbol behind each sign, and astrology favorites like the crystal ball, moon and stars. Perfect for horoscope posts, birthday wishes and showing off your sun sign.",
+  "emojis": [
+    "♈",
+    "♉",
+    "♊",
+    "♋",
+    "♌",
+    "♍",
+    "♎",
+    "♏",
+    "♐",
+    "♑",
+    "♒",
+    "♓",
+    "⛎",
+    "🐏",
+    "🐂",
+    "🧑‍🤝‍🧑",
+    "👭",
+    "👬",
+    "🦀",
+    "🦁",
+    "👸",
+    "🌾",
+    "⚖️",
+    "🦂",
+    "🏹",
+    "🐐",
+    "🏺",
+    "🌊",
+    "🐟",
+    "🐠",
+    "🐍",
+    "🔮",
+    "🪬",
+    "🧿",
+    "🃏",
+    "🕯️",
+    "🪄",
+    "🧘",
+    "♾️",
+    "🪷",
+    "🌿",
+    "💎",
+    "🪶",
+    "⭐",
+    "🌟",
+    "✨",
+    "💫",
+    "🌠",
+    "🌌",
+    "🪐",
+    "☀️",
+    "🌞",
+    "🌙",
+    "🌕",
+    "🌑",
+    "🌛",
+    "🔭",
+    "☄️"
+  ],
+  "sections": [
+    {
+      "title": "Zodiac Signs",
+      "emojis": [
+        "♈",
+        "♉",
+        "♊",
+        "♋",
+        "♌",
+        "♍",
+        "♎",
+        "♏",
+        "♐",
+        "♑",
+        "♒",
+        "♓",
+        "⛎"
+      ]
+    },
+    {
+      "title": "Sign Animals & Symbols",
+      "emojis": [
+        "🐏",
+        "🐂",
+        "🧑‍🤝‍🧑",
+        "👭",
+        "👬",
+        "🦀",
+        "🦁",
+        "👸",
+        "🌾",
+        "⚖️",
+        "🦂",
+        "🏹",
+        "🐐",
+        "🏺",
+        "🌊",
+        "🐟",
+        "🐠",
+        "🐍"
+      ]
+    },
+    {
+      "title": "Astrology & Magic",
+      "emojis": [
+        "🔮",
+        "🪬",
+        "🧿",
+        "🃏",
+        "🕯️",
+        "🪄",
+        "🧘",
+        "♾️",
+        "🪷",
+        "🌿",
+        "💎",
+        "🪶"
+      ]
+    },
+    {
+      "title": "Sky & Stars",
+      "emojis": [
+        "⭐",
+        "🌟",
+        "✨",
+        "💫",
+        "🌠",
+        "🌌",
+        "🪐",
+        "☀️",
+        "🌞",
+        "🌙",
+        "🌕",
+        "🌑",
+        "🌛",
+        "🔭",
+        "☄️"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "♈♌♐🔥",
+      "title": "Fire signs"
+    },
+    {
+      "text": "♉♍♑🌿",
+      "title": "Earth signs"
+    },
+    {
+      "text": "♊♎♒💨",
+      "title": "Air signs"
+    },
+    {
+      "text": "♋♏♓💧",
+      "title": "Water signs"
+    },
+    {
+      "text": "🔮✨🌙",
+      "title": "Daily horoscope"
+    },
+    {
+      "text": "☽⋆｡🔮｡⋆☾",
+      "title": "Mystic vibes"
+    },
+    {
+      "text": "♌🦁☀️👑",
+      "title": "Leo season"
+    },
+    {
+      "text": "♏🦂🖤",
+      "title": "Scorpio energy"
+    },
+    {
+      "text": "🪐🔄😵‍💫",
+      "title": "Mercury retrograde"
+    },
+    {
+      "text": "🌕🔮🕯️",
+      "title": "Full moon ritual"
+    }
+  ],
+  "url": "https://emojiset.com/collection/zodiac-emoji"
+}

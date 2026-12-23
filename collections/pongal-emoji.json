@@ -1,0 +1,179 @@
+{
+  "slug": "pongal-emoji",
+  "name": "Pongal",
+  "group": "regional",
+  "cover": "🌾",
+  "description": "Pongal and Makar Sankranti are harvest festivals celebrated across India in mid-January, when the sun enters Capricorn. Families cook sweet rice in new clay pots, draw kolam patterns, honour cattle and fly kites, so this set brings together rice, cow, sun, kite, sweets and harvest emoji.",
+  "emojis": [
+    "🌾",
+    "🌽",
+    "🥬",
+    "🎋",
+    "🌿",
+    "🍃",
+    "🌱",
+    "🥕",
+    "🧑‍🌾",
+    "👨‍🌾",
+    "👩‍🌾",
+    "🚜",
+    "🍚",
+    "🍛",
+    "🥣",
+    "🫕",
+    "🍲",
+    "🥥",
+    "🍌",
+    "🍯",
+    "🥛",
+    "🍬",
+    "🧈",
+    "🫙",
+    "☀️",
+    "🌞",
+    "🌅",
+    "🌄",
+    "🌤️",
+    "🪁",
+    "🧵",
+    "🌈",
+    "🐄",
+    "🐂",
+    "🐃",
+    "🔔",
+    "🏡",
+    "🛖",
+    "🌳",
+    "🐓",
+    "🪔",
+    "🔥",
+    "🙏",
+    "🌺",
+    "🌼",
+    "🎨",
+    "🎉",
+    "🎊",
+    "🥁",
+    "🎶",
+    "✨",
+    "🇮🇳"
+  ],
+  "sections": [
+    {
+      "title": "Harvest",
+      "emojis": [
+        "🌾",
+        "🌽",
+        "🥬",
+        "🎋",
+        "🌿",
+        "🍃",
+        "🌱",
+        "🥕",
+        "🧑‍🌾",
+        "👨‍🌾",
+        "👩‍🌾",
+        "🚜"
+      ]
+    },
+    {
+      "title": "Pongal Pot and Food",
+      "emojis": [
+        "🍚",
+        "🍛",
+        "🥣",
+        "🫕",
+        "🍲",
+        "🥥",
+        "🍌",
+        "🍯",
+        "🥛",
+        "🍬",
+        "🧈",
+        "🫙"
+      ]
+    },
+    {
+      "title": "Sun and Kites",
+      "emojis": [
+        "☀️",
+        "🌞",
+        "🌅",
+        "🌄",
+        "🌤️",
+        "🪁",
+        "🧵",
+        "🌈"
+      ]
+    },
+    {
+      "title": "Cattle and Village",
+      "emojis": [
+        "🐄",
+        "🐂",
+        "🐃",
+        "🔔",
+        "🏡",
+        "🛖",
+        "🌳",
+        "🐓"
+      ]
+    },
+    {
+      "title": "Festive Touches",
+      "emojis": [
+        "🪔",
+        "🔥",
+        "🙏",
+        "🌺",
+        "🌼",
+        "🎨",
+        "🎉",
+        "🎊",
+        "🥁",
+        "🎶",
+        "✨",
+        "🇮🇳"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🌾☀️🍚",
+      "title": "Happy Pongal"
+    },
+    {
+      "text": "🪁☀️🌤️",
+      "title": "Happy Makar Sankranti"
+    },
+    {
+      "text": "🪁🧵🪁",
+      "title": "Kite Flying"
+    },
+    {
+      "text": "🐄🐂🔔",
+      "title": "Mattu Pongal"
+    },
+    {
+      "text": "🍯🍬🙏",
+      "title": "Til-Gul Sweets"
+    },
+    {
+      "text": "🔥🪔✨",
+      "title": "Bhogi Fire"
+    },
+    {
+      "text": "🌾˚₊‧🍚‧₊˚🌾",
+      "title": "Harvest Blessings"
+    },
+    {
+      "text": "🎨🌺🏡",
+      "title": "Kolam Art"
+    },
+    {
+      "text": "☀️🙏🌾",
+      "title": "Thanks to the Sun"
+    }
+  ],
+  "url": "https://emojiset.com/collection/pongal-emoji"
+}

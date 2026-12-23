@@ -1,0 +1,215 @@
+{
+  "slug": "st-patricks-day-emoji",
+  "name": "St. Patrick's Day",
+  "group": "regional",
+  "cover": "🍀",
+  "description": "St. Patrick's Day on March 17 honors the patron saint of Ireland and has grown into a worldwide celebration of Irish culture, with parades, music and everyone wearing green. This set gathers shamrocks, four-leaf clovers, rainbows, gold coins, the Irish flag, leprechaun-style hats and pub cheers.",
+  "emojis": [
+    "☘️",
+    "🍀",
+    "💚",
+    "🤞",
+    "🌿",
+    "🌱",
+    "🍃",
+    "🍏",
+    "📗",
+    "🟢",
+    "🟩",
+    "✨",
+    "🌟",
+    "🌈",
+    "🪙",
+    "💰",
+    "🪎",
+    "👑",
+    "💎",
+    "💛",
+    "🟡",
+    "☀️",
+    "🌦️",
+    "🌧️",
+    "💫",
+    "🧝",
+    "🧝‍♂️",
+    "🧝‍♀️",
+    "🧚",
+    "🎩",
+    "👞",
+    "🪄",
+    "🔮",
+    "😉",
+    "😁",
+    "🇮🇪",
+    "🪉",
+    "🏰",
+    "⛪",
+    "✝️",
+    "🐍",
+    "🐑",
+    "⛰️",
+    "🌊",
+    "🤍",
+    "🧡",
+    "🎻",
+    "🥁",
+    "🕺",
+    "💃",
+    "🍺",
+    "🍻",
+    "🥃",
+    "☕",
+    "🥂",
+    "🥔",
+    "🥬",
+    "🥕",
+    "🥩",
+    "🍲",
+    "🍞",
+    "🧈",
+    "🧁",
+    "🎉",
+    "🥳",
+    "🎶"
+  ],
+  "sections": [
+    {
+      "title": "Shamrocks & Luck",
+      "emojis": [
+        "☘️",
+        "🍀",
+        "💚",
+        "🤞",
+        "🌿",
+        "🌱",
+        "🍃",
+        "🍏",
+        "📗",
+        "🟢",
+        "🟩",
+        "✨",
+        "🌟"
+      ]
+    },
+    {
+      "title": "Rainbow & Gold",
+      "emojis": [
+        "🌈",
+        "🪙",
+        "💰",
+        "🪎",
+        "👑",
+        "💎",
+        "💛",
+        "🟡",
+        "☀️",
+        "🌦️",
+        "🌧️",
+        "💫"
+      ]
+    },
+    {
+      "title": "Leprechaun Magic",
+      "emojis": [
+        "🧝",
+        "🧝‍♂️",
+        "🧝‍♀️",
+        "🧚",
+        "🎩",
+        "👞",
+        "🪄",
+        "🔮",
+        "😉",
+        "😁"
+      ]
+    },
+    {
+      "title": "Ireland",
+      "emojis": [
+        "🇮🇪",
+        "🪉",
+        "🏰",
+        "⛪",
+        "✝️",
+        "🐍",
+        "🐑",
+        "⛰️",
+        "🌊",
+        "🤍",
+        "🧡",
+        "🎻",
+        "🥁",
+        "🕺",
+        "💃"
+      ]
+    },
+    {
+      "title": "Pub & Feast",
+      "emojis": [
+        "🍺",
+        "🍻",
+        "🥃",
+        "☕",
+        "🥂",
+        "🥔",
+        "🥬",
+        "🥕",
+        "🥩",
+        "🍲",
+        "🍞",
+        "🧈",
+        "🧁",
+        "🎉",
+        "🥳",
+        "🎶"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "☘️🍀💚",
+      "title": "Happy St. Patrick's Day"
+    },
+    {
+      "text": "🍀🤞✨",
+      "title": "Good luck"
+    },
+    {
+      "text": "🌈🪙💰",
+      "title": "Pot of gold"
+    },
+    {
+      "text": "🍺🍻☘️",
+      "title": "Sláinte!"
+    },
+    {
+      "text": "🇮🇪💚🤍🧡",
+      "title": "Irish pride"
+    },
+    {
+      "text": "🧝‍♂️🎩🍀",
+      "title": "Leprechaun"
+    },
+    {
+      "text": "💚˚₊‧☘️‧₊˚💚",
+      "title": "Green vibes"
+    },
+    {
+      "text": "🎻🥁💃",
+      "title": "Irish music"
+    },
+    {
+      "text": "🟩🍀🟩",
+      "title": "Wear green"
+    },
+    {
+      "text": "🥔🥬🍻",
+      "title": "Irish feast"
+    },
+    {
+      "text": "🌈🍀🌟",
+      "title": "Lucky day"
+    }
+  ],
+  "url": "https://emojiset.com/collection/st-patricks-day-emoji"
+}

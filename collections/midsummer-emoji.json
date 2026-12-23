@@ -1,0 +1,221 @@
+{
+  "slug": "midsummer-emoji",
+  "name": "Midsummer",
+  "group": "regional",
+  "cover": "☀️",
+  "description": "Midsummer is the Nordic celebration of the longest days of the year, held around June 20–26 with flower crowns, a maypole, folk dancing, strawberries and bright summer nights by the lake. These emoji capture the sun ☀️, wildflowers, strawberries, music and Scandinavian flags.",
+  "emojis": [
+    "☀️",
+    "🌞",
+    "🌅",
+    "🌄",
+    "🌤️",
+    "✨",
+    "🌟",
+    "🌙",
+    "🔥",
+    "🪵",
+    "😎",
+    "🌼",
+    "🌸",
+    "🌷",
+    "🌺",
+    "🌻",
+    "🌹",
+    "💐",
+    "🪻",
+    "💮",
+    "🌿",
+    "🍀",
+    "👑",
+    "🧚",
+    "🦋",
+    "🐝",
+    "🐞",
+    "🍓",
+    "🍒",
+    "🫐",
+    "🥔",
+    "🐟",
+    "🍞",
+    "🧀",
+    "🧈",
+    "🍰",
+    "🍦",
+    "🍺",
+    "🥂",
+    "🥃",
+    "🍹",
+    "🍽️",
+    "💃",
+    "🕺",
+    "🐸",
+    "🎶",
+    "🎻",
+    "🪗",
+    "🎸",
+    "🫂",
+    "💑",
+    "🥏",
+    "🪁",
+    "🤩",
+    "🌊",
+    "🛶",
+    "⛵",
+    "🚣",
+    "🎣",
+    "🏊",
+    "🧖",
+    "🏕️",
+    "🏡",
+    "🌳",
+    "🌲",
+    "🦟",
+    "🇸🇪",
+    "🇫🇮",
+    "🇳🇴",
+    "🇩🇰",
+    "🇮🇸",
+    "🇪🇪",
+    "🇱🇻"
+  ],
+  "sections": [
+    {
+      "title": "Sun & Light Nights",
+      "emojis": [
+        "☀️",
+        "🌞",
+        "🌅",
+        "🌄",
+        "🌤️",
+        "✨",
+        "🌟",
+        "🌙",
+        "🔥",
+        "🪵",
+        "😎"
+      ]
+    },
+    {
+      "title": "Flowers & Crowns",
+      "emojis": [
+        "🌼",
+        "🌸",
+        "🌷",
+        "🌺",
+        "🌻",
+        "🌹",
+        "💐",
+        "🪻",
+        "💮",
+        "🌿",
+        "🍀",
+        "👑",
+        "🧚",
+        "🦋",
+        "🐝",
+        "🐞"
+      ]
+    },
+    {
+      "title": "Midsummer Feast",
+      "emojis": [
+        "🍓",
+        "🍒",
+        "🫐",
+        "🥔",
+        "🐟",
+        "🍞",
+        "🧀",
+        "🧈",
+        "🍰",
+        "🍦",
+        "🍺",
+        "🥂",
+        "🥃",
+        "🍹",
+        "🍽️"
+      ]
+    },
+    {
+      "title": "Dancing & Games",
+      "emojis": [
+        "💃",
+        "🕺",
+        "🐸",
+        "🎶",
+        "🎻",
+        "🪗",
+        "🎸",
+        "🫂",
+        "💑",
+        "🥏",
+        "🪁",
+        "🤩"
+      ]
+    },
+    {
+      "title": "Lake & Nordic Nature",
+      "emojis": [
+        "🌊",
+        "🛶",
+        "⛵",
+        "🚣",
+        "🎣",
+        "🏊",
+        "🧖",
+        "🏕️",
+        "🏡",
+        "🌳",
+        "🌲",
+        "🦟",
+        "🇸🇪",
+        "🇫🇮",
+        "🇳🇴",
+        "🇩🇰",
+        "🇮🇸",
+        "🇪🇪",
+        "🇱🇻"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "text": "🌼☀️🇸🇪",
+      "title": "Happy Midsummer"
+    },
+    {
+      "text": "🌼🌸👑🌸🌼",
+      "title": "Flower crown"
+    },
+    {
+      "text": "🍓🍰🍓",
+      "title": "Strawberry season"
+    },
+    {
+      "text": "🐸🐸💃🎶",
+      "title": "Frog dance"
+    },
+    {
+      "text": "🌊🛶🌅🌲",
+      "title": "Summer night by the lake"
+    },
+    {
+      "text": "✿🌼˚₊‧☀️‧₊˚🌷✿",
+      "title": "Midsummer aesthetic"
+    },
+    {
+      "text": "🔥🪵🌅❤️",
+      "title": "Midsummer bonfire"
+    },
+    {
+      "text": "🥔🐟🍓🥂",
+      "title": "Midsummer feast"
+    },
+    {
+      "text": "🇸🇪🇫🇮🇳🇴🇩🇰🇮🇸",
+      "title": "Nordic countries"
+    }
+  ],
+  "url": "https://emojiset.com/collection/midsummer-emoji"
+}
